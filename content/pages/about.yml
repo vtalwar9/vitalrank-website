@@ -1,64 +1,42 @@
 seo_title: About Us | ViTalRank | AI-Driven SEO & Digital Services
-meta_description: Learn about ViTalRank — our journey, values, approach, and the team
-  of SEO experts behind 20 years of digital growth.
+meta_description: Learn about ViTalRank — the AI-powered SEO agency led by strategist Vishesh Talwar. Our journey, values, approach, and results across client programs.
 og_title: About Us | ViTalRank
-og_description: Learn about ViTalRank — our journey, values, approach, and the team
-  of SEO experts.
-hero_title: About Us
-hero_subtitle: Our journey, values, and the team behind ViTalRank.
-hero_image: /assets/img/about-hero.jpg
+og_description: Learn about ViTalRank — our journey, values, approach, and its founder.
+hero_title: About ViTalRank
+hero_subtitle: Our journey, values, and the founder behind ViTalRank.
+hero_image: /assets/img/about-hero.webp
 hero_image_alt: ViTalRank team collaborating around laptops
 journey_label: Our journey
 journey_title: It started with a simple but powerful idea
-journey_text: Over the years, we have grown from a small team of consultants to a
-  leading consulting firm, proudly serving clients across various industries and geographies.
-signature_image: /assets/img/about-signature.png
-signature_image_alt: Signature
+journey_text: ViTalRank began with one specialist and one belief — honest, data-driven SEO beats shortcuts, every time. That belief was built over 6+ years in the field — leading an SEO team for SaaS products, running search programs for 30+ clients at a New Jersey digital agency, heading AI-first SEO for a national telecom brand in the US, and consulting for fintech, local, and e-commerce brands along the way. ViTalRank brings all of it together in one founder-led practice, so every client gets senior-level strategy on their account — never a handoff to a junior.
 values_title: Our values
-values_text: At the heart of Consulting are our core values – integrity, excellence,
-  collaboration, and innovation. These values guide everything we do, from the way
-  we interact with clients and colleagues to the solutions we deliver.
+values_text: Four values guide every engagement at ViTalRank — integrity in how we work, excellence in what we deliver, collaboration with the clients we serve, and innovation in how we adapt as search changes. No black-hat shortcuts, no vanity metrics, no jargon to hide behind — just clear strategy, honest reporting, and work we are proud to put our name on. That transparency is deliberate — it brings our clients comfort and confidence, because they always know what is being done on their site, and why.
 approach_title: Our approach
-approach_text: We believe in taking the time to understand our clients' needs, challenges,
-  and objectives, and developing solutions that deliver tangible results. We work
-  hand-in-hand with our clients every step of the way to ensure success.
-office_image: /assets/img/about-office.jpg
+approach_text: Every engagement starts with understanding — your business, your customers, and how they actually search. Then we build in four stages. Discover — a full audit of your site, competitors, and search landscape, including how your brand shows up in AI-generated answers. Strategize — a custom plan built on entity-based content architecture and realistic forecasting. Optimize — on-page, technical, content, and Generative Engine Optimization (GEO), from FAQ and HowTo schema to Core Web Vitals. And Scale — continuous testing, GEO audits that track your brand's mentions across ChatGPT, Gemini, and Perplexity, and clear GA4 reporting tied to traffic, rankings, and revenue — not vanity metrics.
+office_image: /assets/img/about-office.webp
 office_image_alt: ViTalRank main office
 stats:
-- num: '20'
-  label: Years of activity
-- num: 10k
-  label: Happy customers
-- num: '5'
-  label: Awards won
-- num: '87'
-  label: Employees
-team_label: Our team
-team_title: Meet our team of experts
-team_text: Our greatest asset is our team of dedicated consultants, who bring a wealth
-  of expertise and passion to every project.
-team:
-- image: /assets/img/about-team-john-smith.jpg
-  image_alt: John Smith
-  name: John Smith
-  role: Chief Technology Officer
-- image: /assets/img/about-team-david-martinez.jpg
-  image_alt: David Martinez
-  name: David Martinez
-  role: Chief Operating Officer
-- image: /assets/img/home-journey-banner.jpg
-  image_alt: Mark Rodriguez
-  name: Mark Rodriguez
-  role: Founder & CEO
-- image: /assets/img/about-team-alex-wilson.jpg
-  image_alt: Alex Wilson
-  name: Alex Wilson
-  role: Chief Marketing Officer
-- image: /assets/img/about-team-ryan-johnson.jpg
-  image_alt: Ryan Johnson
-  name: Ryan Johnson
-  role: Chief Financial Officer
-- image: /assets/img/service-card-ecommerce-seo.jpg
-  image_alt: Michael Lewis
-  name: Michael Lewis
-  role: Managing Director
+- num: '6+'
+  label: Years of SEO experience
+- num: '50+'
+  label: Client programs led
+- num: '300%+'
+  label: Organic traffic growth delivered
+- num: '90%+'
+  label: Traffic retained through migrations
+team_label: Meet the founder
+team_title: The strategist behind ViTalRank
+team_text: ViTalRank is founder-led. Every strategy is designed and overseen by the
+  same specialist who has run SEO programs for brands in telecom, fintech,
+  e-commerce, and local services. You get both sides of the table — agency experience
+  across 30+ client programs and on-site, in-house experience running SEO inside a
+  national brand.
+founder_name: Vishesh Talwar
+founder_role: Founder & SEO Strategist
+founder_bio1: Vishesh Talwar is an SEO strategist with 6+ years of experience across agency, in-house, and freelance work. As SEO Manager at Lyca Mobile Group, he leads AI-first search strategy for the US market — work that drove a 1.6x increase in organic orders within three months. Before that, he ran SEO, GEO, and AEO programs for 30+ clients as an analyst at Conduit Digital, and led an SEO team for SaaS products at PRP Services. He founded ViTalRank to bring that same level of strategy to businesses of every size.
+founder_bio2: His specialty is where search is heading — optimizing for AI-driven results like Google AI Overviews, ChatGPT, Gemini, and Perplexity, on top of the technical SEO, schema markup, and entity-based content architecture that power traditional rankings. That approach has delivered 300%+ organic traffic growth across multiple client projects, plus first-page rankings for 70% of target terms, CTR up 35% through AI-driven meta optimization, 150% growth in client conversions, and 90%+ traffic retention through site migrations and Google core updates.
+founder_points:
+- text: SEO Manager — Lyca Mobile Group (US market)
+- text: 30+ client programs at Conduit Digital
+- text: 'Certified: GA4, SEMrush & Screaming Frog'
+- text: 'AI search: AI Overviews, ChatGPT, Gemini, Perplexity'

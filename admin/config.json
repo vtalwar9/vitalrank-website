@@ -273,6 +273,11 @@
        "required": false
       },
       {
+       "label": "Hero title line 2",
+       "name": "hero_title_line2",
+       "widget": "string"
+      },
+      {
        "label": "Hero button 1 label",
        "name": "hero_btn1",
        "widget": "string"
@@ -280,6 +285,11 @@
       {
        "label": "Hero button 2 label",
        "name": "hero_btn2",
+       "widget": "string"
+      },
+      {
+       "label": "Clients heading",
+       "name": "clients_title",
        "widget": "string"
       },
       {
@@ -293,9 +303,10 @@
          "widget": "string"
         },
         {
-         "label": "Logo SVG code",
-         "name": "icon",
-         "widget": "text"
+         "label": "Logo image (white version)",
+         "name": "image",
+         "widget": "image",
+         "required": false
         }
        ]
       },
@@ -665,18 +676,6 @@
        "widget": "text"
       },
       {
-       "label": "Signature image",
-       "name": "signature_image",
-       "widget": "image",
-       "required": false
-      },
-      {
-       "label": "Signature image alt",
-       "name": "signature_image_alt",
-       "widget": "string",
-       "required": false
-      },
-      {
        "label": "Values title",
        "name": "values_title",
        "widget": "string"
@@ -726,46 +725,49 @@
        ]
       },
       {
-       "label": "Team label",
+       "label": "Founder section label",
        "name": "team_label",
        "widget": "string"
       },
       {
-       "label": "Team title",
+       "label": "Founder section title",
        "name": "team_title",
        "widget": "string"
       },
       {
-       "label": "Team intro",
+       "label": "Founder section intro",
        "name": "team_text",
        "widget": "text"
       },
       {
-       "label": "Team members",
-       "name": "team",
+       "label": "Founder name",
+       "name": "founder_name",
+       "widget": "string"
+      },
+      {
+       "label": "Founder role",
+       "name": "founder_role",
+       "widget": "string"
+      },
+      {
+       "label": "Founder bio paragraph 1",
+       "name": "founder_bio1",
+       "widget": "text"
+      },
+      {
+       "label": "Founder bio paragraph 2",
+       "name": "founder_bio2",
+       "widget": "text"
+      },
+      {
+       "label": "Founder highlights",
+       "name": "founder_points",
        "widget": "list",
        "fields": [
         {
-         "label": "Name",
-         "name": "name",
+         "label": "Point",
+         "name": "text",
          "widget": "string"
-        },
-        {
-         "label": "Role",
-         "name": "role",
-         "widget": "string"
-        },
-        {
-         "label": "Photo",
-         "name": "image",
-         "widget": "image",
-         "required": false
-        },
-        {
-         "label": "Photo alt",
-         "name": "image_alt",
-         "widget": "string",
-         "required": false
         }
        ]
       }
@@ -1087,6 +1089,35 @@
        "widget": "text"
       },
       {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "Areas served (schema areaServed)",
+       "name": "area_served",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "City",
+         "name": "text",
+         "widget": "string"
+        }
+       ]
+      },
+      {
        "label": "Page content",
        "name": "body",
        "widget": "markdown"
@@ -1170,6 +1201,35 @@
        "label": "Sidebar CTA text",
        "name": "sidebar_cta_text",
        "widget": "text"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "Areas served (schema areaServed)",
+       "name": "area_served",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "City",
+         "name": "text",
+         "widget": "string"
+        }
+       ]
       },
       {
        "label": "Page content",
@@ -1257,6 +1317,35 @@
        "widget": "text"
       },
       {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "Areas served (schema areaServed)",
+       "name": "area_served",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "City",
+         "name": "text",
+         "widget": "string"
+        }
+       ]
+      },
+      {
        "label": "Page content",
        "name": "body",
        "widget": "markdown"
@@ -1340,6 +1429,35 @@
        "label": "Sidebar CTA text",
        "name": "sidebar_cta_text",
        "widget": "text"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "Areas served (schema areaServed)",
+       "name": "area_served",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "City",
+         "name": "text",
+         "widget": "string"
+        }
+       ]
       },
       {
        "label": "Page content",
@@ -1427,6 +1545,35 @@
        "widget": "text"
       },
       {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "Areas served (schema areaServed)",
+       "name": "area_served",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "City",
+         "name": "text",
+         "widget": "string"
+        }
+       ]
+      },
+      {
        "label": "Page content",
        "name": "body",
        "widget": "markdown"
@@ -1510,6 +1657,35 @@
        "label": "Sidebar CTA text",
        "name": "sidebar_cta_text",
        "widget": "text"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "Areas served (schema areaServed)",
+       "name": "area_served",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "City",
+         "name": "text",
+         "widget": "string"
+        }
+       ]
       },
       {
        "label": "Page content",

@@ -9,9 +9,9 @@ og_description: B2B SEO services designed for long sales cycles. Drive qualified
 hero_title: B2B SEO Services & Consulting
 hero_subtitle: B2B SEO services designed for long sales cycles. Drive qualified leads
   with strategic keyword targeting, content, and technical optimization.
-image: /assets/img/service-card-b2b-seo.jpg
+image: /assets/img/service-card-b2b-seo.webp
 image_alt: B2B SEO Services & Consulting
-hero_image: /assets/img/service-card-b2b-seo.jpg
+hero_image: /assets/img/service-card-b2b-seo.webp
 hero_image_alt: B2B SEO strategy review
 sidebar_title: What You Can Expect
 sidebar_points:
@@ -23,6 +23,23 @@ sidebar_points:
 sidebar_cta_title: Get Started With B2B SEO
 sidebar_cta_text: Request a B2B SEO Consultation today and start driving targeted
   leads.
+faqs:
+- q: How is B2B SEO different from B2C SEO?
+  a: B2B buyers research longer and search with different intent — fewer, higher-value searches, often from decision-makers
+    comparing vendors. B2B SEO targets the full journey, from problem-aware research to the vendor shortlist.
+- q: What is included in ViTalRank's B2B SEO services?
+  a: B2B keyword research and strategy, on-page and content optimization, technical SEO for B2B websites, link building
+    and authority growth, and AI-driven insights with reporting tied to leads.
+- q: Can SEO generate leads, not just traffic?
+  a: Yes — that is the point of B2B SEO done right. We target high-intent keywords and build content that answers
+    decision-makers' questions, so organic search feeds your pipeline, not just your pageview count.
+- q: How does AI search affect B2B buying?
+  a: Decision-makers increasingly ask ChatGPT and Google AI Overviews for vendor comparisons. Our GEO and AEO work
+    helps your brand get cited in those answers, so you make the shortlist before the first call.
+- q: How long does B2B SEO take to produce leads?
+  a: Early visibility gains often appear within the first few months, while consistent lead flow typically builds
+    over 4 to 6 months as authority and content depth grow. Timelines depend on how competitive your market is —
+    we forecast from data, not promises.
 ---
 
 ## SEO Solutions That Drive Leads and Revenue for B2B Companies

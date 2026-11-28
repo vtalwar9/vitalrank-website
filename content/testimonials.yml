@@ -1,17 +1,50 @@
 testimonials:
-  - quote: Their collaborative approach, attention to detail, and commitment to delivering
-      results set them apart from other consulting firms. I wouldn't hesitate to recommend.
-    name: Ryan Johnson
-    role: Tech Solutions
-  - quote: The impact of Consulting's work on our organization has been transformative.
-      Their dedication to our success have helped us achieve remarkable growth.
-    name: Alex Peterson
-    role: Thompson Industries
-  - quote: Their team's depth of knowledge, strategic thinking, and commitment to excellence
-      have been instrumental in helping us navigate complex challenges.
-    name: David Martinez
-    role: Johnson Enterprises
-  - quote: The team at Consulting exceeded our expectations in every way. We are grateful
-      for their partnership and the positive impact they've had on our business.
-    name: John Smith
-    role: JS Solutions
+- name: Chris Milholen
+  quote: I can confidently say he is one of the most dedicated and reliable professionals I've worked
+    with. Vishesh consistently demonstrated an exceptional work ethic, remarkable organization, and an
+    ability to execute with both speed and precision.
+  role: Social Media Manager, Lyca Mobile Group
+- name: Nicholas Salazar
+  quote: I've had the pleasure of working with Vishesh on multiple SEO projects, and he's one of the most
+    knowledgeable and forward-thinking strategists I've met. His deep understanding of search algorithms,
+    paired with an AI-driven approach, consistently led to measurable improvements in organic visibility
+    and traffic.
+  role: Founder, In Your Corner Marketing
+- name: Rob Burke
+  quote: With a deep understanding of technical SEO, keyword research, and content strategy, Vishesh consistently
+    delivered results that drove measurable growth for our clients. I highly recommend Vishesh to any
+    organization looking for a results-driven SEO professional.
+  role: Co-Founder, MoonSauce Agency
+- name: Jay Mcleod
+  quote: Vishesh consistently demonstrated an exceptional work ethic and a remarkable aptitude for navigating
+    complex SEO challenges. He possessed a unique blend of technical proficiency and analytical rigor.
+  role: VP of SEO, Conduit Digital
+- name: Gabrielle Puleo
+  quote: I can confidently say that he is a highly skilled, dedicated, and invaluable asset to any organization.
+    Vishesh is not only a talented SEO analyst but also a fantastic coworker.
+  role: Digital Marketer, Conduit
+- name: Robert Friedrich
+  quote: In less than a day he had the Google Search Console, Google Analytics 4, backlinks, and Meta
+    tags all completed. Amazing. I give Vishesh my strongest recommendation as a man of integrity who
+    can come in immediately and help you with your SEO needs.
+  role: Basketball Website Owner
+- name: Amit Parashar
+  quote: Vishesh is such a delightful person to have around. He is innovative, organized as well as helpful
+    and is always open to ideas and suggestions. His ability to work and develop new ways to achieve the
+    targets were always inspiring. It was a pleasure to work with him.
+  role: Lead Generation & Contact Centre Solutions
+- name: Rajneesh Dawar
+  quote: Vishesh has been a valuable asset to our organization. He is one of those employees that you
+    can rely on for consistency and assistance outside of his daily responsibilities. I highly recommend
+    Vishesh to any organization that is looking for a driven and dedicated professional.
+  role: Business Automation & Customer Engagement Solutions
+- name: Sujit Yadav
+  quote: I was impressed by Vishesh's ability to handle any situation calmly and patiently, even in the
+    toughest times. As a SEO Specialist he also possesses the knowledge of a Software Developer and he
+    has also helped me in the times when I was stuck in the web application development processes.
+  role: Software Engineer, Uneecops Technologies
+- name: Yatender Pal
+  quote: We've joined our hands on several projects, and Vishesh is one of the best people I had as a
+    partner. He is the most profound person I have met, and his ability to tackle any problem is remarkable
+    and with a warm smile. Vishesh would become an appreciated member of any team.
+  role: Performance Marketing Expert

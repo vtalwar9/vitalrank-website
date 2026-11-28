@@ -9,9 +9,9 @@ og_description: Technical SEO services to fix crawl issues, site speed, mobile S
 hero_title: Technical SEO Services & Audits
 hero_subtitle: Technical SEO services to fix crawl issues, site speed, mobile SEO,
   and indexing. Improve performance with AI driven technical SEO audits.
-image: /assets/img/home-service-card-technical-seo.jpg
+image: /assets/img/home-service-card-technical-seo.webp
 image_alt: Technical SEO Services & Audits
-hero_image: /assets/img/home-service-card-technical-seo.jpg
+hero_image: /assets/img/home-service-card-technical-seo.webp
 hero_image_alt: Technical SEO planning on a whiteboard
 sidebar_title: What You Can Expect
 sidebar_points:
@@ -22,6 +22,24 @@ sidebar_points:
 sidebar_cta_title: Get Started With Technical SEO
 sidebar_cta_text: Request a Technical SEO Audit today and unlock your site’s full
   potential.
+faqs:
+- q: What is technical SEO?
+  a: Technical SEO is the work that makes your website easy for search engines to crawl, index, and understand —
+    site speed, mobile usability, site architecture, canonical tags, structured data, and more. Without it, even
+    great content struggles to rank.
+- q: What is included in a technical SEO audit?
+  a: We check crawl errors, indexing issues, robots.txt and XML sitemap configuration, canonicalization, internal
+    linking, Core Web Vitals, mobile-first readiness, and structured data — then deliver a clear plan with every
+    fix prioritized by impact and effort.
+- q: How do I know if my site has technical SEO problems?
+  a: Common signs are sudden ranking drops, pages missing from Google's index, slow load times, or traffic falling
+    after a redesign or migration. A technical audit confirms exactly what is wrong and what to fix first.
+- q: Can technical SEO help with AI search visibility?
+  a: Yes. Clean crawlability, structured data, and a clear site architecture help AI answer engines understand and
+    cite your content — the technical foundation supports both traditional rankings and AI-driven search visibility.
+- q: Do you work with our developers?
+  a: Yes. Every recommendation comes as a clear, prioritized implementation plan your developers can execute, and
+    we validate the fixes once they are live so nothing is left half-done.
 ---
 
 ## Technical SEO That Powers Performance, Visibility, and Scale

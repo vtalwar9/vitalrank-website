@@ -1,11 +1,12 @@
 ---
 title: "Creating a culture of consistent learning and growth"
-date: 2022-01-12
+date: 2026-11-26
 description: "Discover how to build a culture of continuous learning that empowers employees and drives organizational innovation."
-image: "/assets/img/blog-card-learning-culture.jpg"
+image: "/assets/img/blog-card-learning-culture.webp"
 image_alt: "Team in a continuous learning and development session"
 card_alt: "Team learning and growth session"
 slug: "creating-a-culture-of-consistent-learning-and-growth"
+seo_title: "Creating a Culture of Consistent Learning | ViTalRank"
 ---
 
 ## Providing Accessible Learning Resources

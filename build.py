@@ -111,7 +111,7 @@ CHROME_CTA_FOOTER = """
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
 <template>
-<span class="fc-item"><span class="fc-label">{{label}}:</span> {{text}}</span>
+<span class="fc-item"><span class="fc-label">{{label}}:</span> <a href="{{href}}">{{text}}</a></span>
 </template>
 <!-- /cms -->
         </div>
@@ -676,7 +676,27 @@ def build_jsonld(kind, page_data, sdata, extra=None):
         img = _abs_url(page_data.get('image'))
         if img:
             svc['image'] = img
+        areas = []
+        for a in (page_data.get('area_served') or []):
+            if isinstance(a, dict):
+                a = a.get('text') or a.get('name')
+            if a:
+                areas.append(str(a))
+        if areas:
+            svc['areaServed'] = [
+                {'@type': 'City' if ',' in n else 'State', 'name': n}
+                for n in areas]
         nodes.append(svc)
+        faqs = [f for f in (page_data.get('faqs') or [])
+                if isinstance(f, dict) and f.get('q') and f.get('a')]
+        if faqs:
+            nodes.append({
+                '@type': 'FAQPage', '@id': page_url + '#faq',
+                'mainEntity': [
+                    {'@type': 'Question', 'name': f['q'],
+                     'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}}
+                    for f in faqs],
+            })
     elif kind == 'blog':
         nodes.append({
             '@type': 'ItemList',
@@ -752,7 +772,10 @@ def render_post(fm):
     meta = '<meta name="description" content="%s">' % htmlmod.escape(fm['description'], quote=True)
     hero = '<img class="hero-bg" src="%s" alt="%s">' % (
         htmlmod.escape(fm['image'], quote=True), htmlmod.escape(fm.get('image_alt', ''), quote=True))
-    out = PRE_TITLE + '<title>' + htmlmod.escape(fm['title']) + ' | ViTalRank</title>'
+    if fm.get('seo_title'):
+        out = PRE_TITLE + '<title>' + htmlmod.escape(str(fm['seo_title'])) + '</title>'
+    else:
+        out = PRE_TITLE + '<title>' + htmlmod.escape(fm['title']) + ' | ViTalRank</title>'
     mid = MID_TEMPLATE
     mid = mid.replace('{META_DESC_TAG}', meta)
     mid = mid.replace('{HERO_IMG_TAG}', hero)
@@ -883,8 +906,37 @@ def build_page(rel, content_path, sdata, posts):
                         {'path': _url_path(rel), 'posts': posts})
     html = apply_head_tags(html, _url_path(rel), page_data,
                            og_image=page_data.get('hero_image'), og_type='website')
-    open(html_path, 'w', encoding='utf-8').write(html)
+    open(html_path, 'w', encoding='utf-8').write(add_img_dims(html))
     print('built %s' % rel)
+
+_IMG_DIM_CACHE = {}
+def add_img_dims(html):
+    """Inject width/height into <img> tags that lack them (CLS prevention),
+    using each local raster image's natural size."""
+    def one(m):
+        tag = m.group(0)
+        if 'width=' in tag or 'height=' in tag:
+            return tag
+        sm = re.search(r'src="([^"]+)"', tag)
+        if not sm:
+            return tag
+        src = sm.group(1)
+        if not src.startswith('/assets/') or src.lower().endswith('.svg'):
+            return tag
+        if src not in _IMG_DIM_CACHE:
+            dims = None
+            try:
+                from PIL import Image
+                with Image.open(os.path.join(ROOT, src.lstrip('/'))) as im:
+                    dims = im.size
+            except Exception:
+                dims = None
+            _IMG_DIM_CACHE[src] = dims
+        dims = _IMG_DIM_CACHE[src]
+        if not dims:
+            return tag
+        return tag[:-1] + ' width="%d" height="%d">' % dims
+    return re.sub(r'<img [^>]*>', one, html)
 
 def build_service(md_path, sdata, posts):
     fm, body = load_service_md(md_path)
@@ -897,12 +949,27 @@ def build_service(md_path, sdata, posts):
     html = open(html_path, encoding='utf-8').read()
     html = inject_chrome(html, sdata, posts)
     html = apply_markers(html, page_data, sdata, posts)
+    html = re.sub(r'<div class="faq-sec">.*?</div>', '', html, flags=re.S)
+    faqs = [f for f in (fm.get('faqs') or [])
+            if isinstance(f, dict) and f.get('q') and f.get('a')]
+    if faqs:
+        items = ''.join(
+            '<details class="faq-item"><summary>%s</summary><p>%s</p></details>'
+            % (htmlmod.escape(str(f['q'])), htmlmod.escape(str(f['a'])))
+            for f in faqs)
+        section = ('<div class="faq-sec"><h2>Frequently Asked Questions</h2>'
+                   + items + '</div>')
+        anchor = html.find('cms:m:body')
+        close = html.find('<!-- /cms -->', anchor)
+        if anchor != -1 and close != -1:
+            end = close + len('<!-- /cms -->')
+            html = html[:end] + section + html[end:]
     html = apply_meta(html, fm)
     html = apply_schema(html, 'service', page_data, sdata,
                         {'path': '/services/%s/' % slug})
     html = apply_head_tags(html, '/services/%s/' % slug, fm,
                            og_image=fm.get('image'), og_type='website')
-    open(html_path, 'w', encoding='utf-8').write(html)
+    open(html_path, 'w', encoding='utf-8').write(add_img_dims(html))
     print('built services/%s/' % slug)
 
 def main():
@@ -928,7 +995,7 @@ def main():
                             {'path': '/blog/%s/' % fm['slug'], 'fm': fm})
         html = apply_head_tags(html, '/blog/%s/' % fm['slug'], dict(fm),
                                og_image=fm.get('image'), og_type='article')
-        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(html)
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(add_img_dims(html))
         print('wrote blog/%s/index.html' % fm['slug'])
 
     blog_data = load_yaml_file(os.path.join(ROOT, 'content', 'pages', 'blog.yml'))
@@ -939,7 +1006,7 @@ def main():
                         {'path': '/blog/', 'posts': posts})
     html = apply_head_tags(html, '/blog/', blog_data,
                            og_image=home_data.get('hero_image'), og_type='website')
-    open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(html)
+    open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(add_img_dims(html))
     print('wrote blog/index.html (%d posts)' % len(posts))
 
     build_sitemap(posts)

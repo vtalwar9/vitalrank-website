@@ -9,9 +9,9 @@ og_description: Expert SEO consulting services to boost rankings, traffic, and c
 hero_title: SEO Consulting Services for Growth
 hero_subtitle: Expert SEO consulting services to boost rankings, traffic, and conversions.
   Get data driven strategies, audits, and growth focused SEO solutions.
-image: /assets/img/home-service-card-seo-consulting.jpg
+image: /assets/img/home-service-card-seo-consulting.webp
 image_alt: SEO Consulting Services for Growth
-hero_image: /assets/img/home-service-card-seo-consulting.jpg
+hero_image: /assets/img/home-service-card-seo-consulting.webp
 hero_image_alt: SEO consulting session around a table
 sidebar_title: What You Can Expect
 sidebar_points:
@@ -21,6 +21,27 @@ sidebar_points:
 - text: SEO strategies built for long term results
 sidebar_cta_title: Get Started With SEO Consulting
 sidebar_cta_text: Talk to an SEO Consultant today and start building smarter SEO strategies.
+faqs:
+- q: What does an SEO consultant do that an in-house team may not?
+  a: An SEO consultant brings an outside, senior-level perspective — auditing your current strategy, spotting gaps
+    a team can be too close to see, and turning them into a clear, prioritized roadmap. At ViTalRank, consulting
+    is founder-led, so your strategy comes from the same specialist who has run SEO programs for 30+ clients and
+    a national telecom brand.
+- q: What is included in ViTalRank's SEO consulting services?
+  a: Strategy and roadmapping, website and content analysis, technical SEO guidance, competitor and market insights,
+    and AI-driven SEO insights — delivered as a prioritized plan your team can act on, not a generic audit document
+    that sits in a drawer.
+- q: Do you implement the changes, or only advise?
+  a: Consulting engagements are strategy-first — we diagnose, prioritize, and guide your team through implementation.
+    If you want hands-on execution as well, it can be layered in through our other SEO services.
+- q: How is AI changing what SEO consulting covers?
+  a: Search now includes AI Overviews, ChatGPT, and other answer engines, so modern consulting covers GEO and AEO
+    alongside traditional SEO — making sure your brand is cited in AI-generated answers, not just ranked in blue
+    links.
+- q: How soon will we see results from consulting recommendations?
+  a: Quick technical and on-page wins can show movement within weeks, while competitive keyword gains typically
+    build over 3 to 6 months of consistent execution. We set expectations from data and realistic forecasting, not
+    guarantees.
 ---
 
 ## Strategic SEO Consulting Built for Long Term Growth

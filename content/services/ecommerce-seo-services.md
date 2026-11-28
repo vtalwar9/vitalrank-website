@@ -9,9 +9,9 @@ og_description: Ecommerce SEO services to grow product visibility and sales. Opt
 hero_title: Ecommerce SEO Services That Convert
 hero_subtitle: Ecommerce SEO services to grow product visibility and sales. Optimize
   category pages, product SEO, and technical performance.
-image: /assets/img/service-card-ecommerce-seo.jpg
+image: /assets/img/service-card-ecommerce-seo.webp
 image_alt: Ecommerce SEO Services That Convert
-hero_image: /assets/img/service-card-ecommerce-seo.jpg
+hero_image: /assets/img/service-card-ecommerce-seo.webp
 hero_image_alt: Ecommerce SEO team reviewing analytics
 sidebar_title: What You Can Expect
 sidebar_points:
@@ -23,6 +23,23 @@ sidebar_points:
 sidebar_cta_title: Get Started With Ecommerce SEO
 sidebar_cta_text: Request an Ecommerce SEO Consultation today and unlock your store’s
   full potential.
+faqs:
+- q: How is ecommerce SEO different from regular SEO?
+  a: Ecommerce SEO targets product and category pages at scale, where search intent is transactional and the goal
+    is revenue, not just traffic. It also has to handle faceted navigation, duplicate product content, and large
+    catalogs.
+- q: What is included in ViTalRank's ecommerce SEO services?
+  a: Ecommerce keyword research and strategy, product and category page optimization, technical SEO for large catalogs,
+    content marketing and blog strategy, link building and authority growth, and AI-powered insights and analytics.
+- q: Can SEO help products with thin or duplicate descriptions?
+  a: Yes. We prioritize your highest-value products and categories, improve content depth and internal linking,
+    and use canonical and indexing controls so search engines focus on the pages that actually sell.
+- q: Do you optimize for AI shopping and answer engines?
+  a: Yes. Structured product data and clear, entity-based content help your products surface in Google AI Overviews
+    and AI-generated answers, alongside traditional rankings.
+- q: How do you measure ecommerce SEO success?
+  a: By revenue-focused metrics — organic conversions, product page rankings, and category visibility — reported
+    clearly through GA4, not just sessions and impressions.
 ---
 
 ## Drive Traffic, Sales, and Visibility for Your Online Store

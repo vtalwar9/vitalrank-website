@@ -44,10 +44,12 @@ def page_file(name, label, fields):
             'file': 'content/pages/%s.yml' % name, 'fields': fields}
 
 home_fields = seo_fields() + hero_fields() + [
+    S('Hero title line 2', 'hero_title_line2'),
     S('Hero button 1 label', 'hero_btn1'),
     S('Hero button 2 label', 'hero_btn2'),
+    S('Clients heading', 'clients_title'),
     LST('Client logos', 'client_logos', [
-        S('Name', 'name'), T('Logo SVG code', 'icon')]),
+        S('Name', 'name'), IMG('Logo image (white version)', 'image')]),
     S('Services section label', 'services_label'),
     S('Services section title', 'services_title'),
     T('Services intro', 'services_intro'),
@@ -104,8 +106,6 @@ about_fields = seo_fields() + hero_fields(with_subtitle=False) + [
     S('Journey label', 'journey_label'),
     S('Journey title', 'journey_title'),
     T('Journey text', 'journey_text'),
-    IMG('Signature image', 'signature_image'),
-    S('Signature image alt', 'signature_image_alt', required=False),
     S('Values title', 'values_title'),
     T('Values text', 'values_text'),
     S('Approach title', 'approach_title'),
@@ -113,12 +113,14 @@ about_fields = seo_fields() + hero_fields(with_subtitle=False) + [
     IMG('Office image', 'office_image'),
     S('Office image alt', 'office_image_alt', required=False),
     LST('Stats', 'stats', [S('Number', 'num'), S('Label', 'label')]),
-    S('Team label', 'team_label'),
-    S('Team title', 'team_title'),
-    T('Team intro', 'team_text'),
-    LST('Team members', 'team', [
-        S('Name', 'name'), S('Role', 'role'),
-        IMG('Photo', 'image'), S('Photo alt', 'image_alt', required=False)]),
+    S('Founder section label', 'team_label'),
+    S('Founder section title', 'team_title'),
+    T('Founder section intro', 'team_text'),
+    S('Founder name', 'founder_name'),
+    S('Founder role', 'founder_role'),
+    T('Founder bio paragraph 1', 'founder_bio1'),
+    T('Founder bio paragraph 2', 'founder_bio2'),
+    LST('Founder highlights', 'founder_points', [S('Point', 'text')]),
 ]
 
 services_fields = seo_fields() + hero_fields(with_subtitle=False) + [
@@ -160,6 +162,8 @@ def service_file(slug, label):
                 LST('Sidebar points', 'sidebar_points', [T('Point', 'text')]),
                 S('Sidebar CTA title', 'sidebar_cta_title'),
                 T('Sidebar CTA text', 'sidebar_cta_text'),
+                LST('FAQs', 'faqs', [S('Question', 'q'), T('Answer', 'a')]),
+                LST('Areas served (schema areaServed)', 'area_served', [S('City', 'text')]),
                 M('Page content', 'body'),
             ]}
 

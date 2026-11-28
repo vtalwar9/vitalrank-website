@@ -1,39 +1,38 @@
-seo_title: Services | ViTalRank | AI-Driven SEO & Digital Services
+seo_title: AI-Powered SEO Services | ViTalRank
 meta_description: 'Explore ViTalRank''s SEO services: SEO consulting, technical SEO
   audits, enterprise SEO, B2B SEO, local SEO, and ecommerce SEO.'
-og_title: Services | ViTalRank
+og_title: AI-Powered SEO Services That Drive Real Growth | ViTalRank
 og_description: Explore ViTalRank's SEO services — consulting, technical, enterprise,
   B2B, local, and ecommerce SEO.
-hero_title: Services
+hero_title: AI-Powered SEO Services That Drive Real Growth
 hero_subtitle: Comprehensive SEO services to help your business grow organically.
-hero_image: /assets/img/services-hero.jpg
+hero_image: /assets/img/services-hero.webp
 hero_image_alt: Consultant writing on a whiteboard
 services_label: Our services
 services_title: We offer a wide range of services
-services_intro: By combining our industry knowledge with cutting-edge tools and methodologies,
-  we develop strategies that drive measurable results.
+services_intro: "ViTalRank's SEO services are built for how people search today — on Google, in AI Overviews, and inside tools like ChatGPT. Every engagement starts with a technical audit and a keyword strategy mapped to revenue, then moves into the specialist work your site actually needs: SEO consulting, technical SEO, enterprise SEO for large websites, local SEO that wins the map pack, ecommerce SEO that sells, and B2B SEO built for long sales cycles. Layered on top is GEO and AEO — optimizing your brand to be cited by AI answers, not just ranked by blue links. No generic packages and no vanity metrics: you get a prioritized roadmap, transparent reporting, and SEO services measured by rankings, traffic, and conversions that matter to your business."
 service_cards:
 - url: /services/seo-consulting-services/
-  image: /assets/img/home-service-card-seo-consulting.jpg
+  image: /assets/img/home-service-card-seo-consulting.webp
   image_alt: SEO consulting session
   title: SEO Consulting Services for Growth
 - url: /services/technical-seo-services/
-  image: /assets/img/home-service-card-technical-seo.jpg
+  image: /assets/img/home-service-card-technical-seo.webp
   image_alt: Technical SEO planning on a whiteboard
   title: Technical SEO Services & Audits
 - url: /services/enterprise-seo-services-for-large-sites/
-  image: /assets/img/home-service-card-enterprise-seo.jpg
+  image: /assets/img/home-service-card-enterprise-seo.webp
   image_alt: Enterprise SEO consultation
   title: Enterprise SEO Services for Large Sites
 - url: /services/b2b-seo-services/
-  image: /assets/img/service-card-b2b-seo.jpg
+  image: /assets/img/service-card-b2b-seo.webp
   image_alt: B2B SEO strategy meeting
   title: B2B SEO Services & Consulting
 - url: /services/local-seo-services/
-  image: /assets/img/service-card-local-seo.jpg
+  image: /assets/img/service-card-local-seo.webp
   image_alt: Local SEO for businesses
   title: Local SEO Services for Businesses
 - url: /services/ecommerce-seo-services/
-  image: /assets/img/service-card-ecommerce-seo.jpg
+  image: /assets/img/service-card-ecommerce-seo.webp
   image_alt: Ecommerce SEO optimization
   title: Ecommerce SEO Services That Convert

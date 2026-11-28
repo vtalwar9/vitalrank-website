@@ -9,9 +9,9 @@ og_description: Local SEO services to increase local rankings, map visibility, a
 hero_title: Local SEO Services for Businesses
 hero_subtitle: Local SEO services to increase local rankings, map visibility, and
   traffic. Ideal for multi location and service based businesses.
-image: /assets/img/service-card-local-seo.jpg
+image: /assets/img/service-card-local-seo.webp
 image_alt: Local SEO Services for Businesses
-hero_image: /assets/img/service-card-local-seo.jpg
+hero_image: /assets/img/service-card-local-seo.webp
 hero_image_alt: Local business owner using a smartphone
 sidebar_title: What You Can Expect
 sidebar_points:
@@ -22,6 +22,36 @@ sidebar_points:
 - text: Sustainable local SEO strategies
 sidebar_cta_title: Get Started With Local SEO
 sidebar_cta_text: Request a Local SEO Consultation today and increase your local visibility.
+faqs:
+- q: What is local SEO?
+  a: Local SEO helps your business show up when nearby customers search — in Google Maps, the local pack, and near-me
+    searches. It centers on your Google Business Profile, local keyword targeting, citations, and reviews.
+- q: What is included in ViTalRank's local SEO services?
+  a: Local keyword research and strategy, Google Business Profile optimization, on-page and local content optimization,
+    citation management across local listings, and review and reputation management.
+- q: Why does my Google Business Profile matter so much?
+  a: Your profile is often the first thing local customers see — hours, reviews, photos, and directions in one place.
+    A complete, accurate, well-reviewed profile is one of the strongest signals for Google Maps and local pack rankings.
+- q: How do reviews affect local rankings?
+  a: Review quantity, quality, and freshness influence both rankings and customer trust. We help you build a steady,
+    ethical review strategy and keep your reputation monitored — no fake reviews, ever.
+- q: How long does local SEO take to work?
+  a: Google Business Profile and citation fixes can improve visibility within weeks, while competitive local pack
+    rankings typically build over 2 to 4 months of consistent work.
+area_served:
+- East Windsor, NJ
+- Hightstown, NJ
+- Cranbury, NJ
+- Princeton, NJ
+- West Windsor, NJ
+- Plainsboro, NJ
+- Robbinsville, NJ
+- Hamilton Township, NJ
+- Monroe Township, NJ
+- South Brunswick, NJ
+- Trenton, NJ
+- Freehold, NJ
+- New Jersey
 ---
 
 ## Boost Your Local Visibility and Drive More Customers
