@@ -74,6 +74,11 @@
        "widget": "string"
       },
       {
+       "label": "Nav: Tools",
+       "name": "nav_tools",
+       "widget": "string"
+      },
+      {
        "label": "Nav: Blog",
        "name": "nav_blog",
        "widget": "string"
@@ -185,7 +190,7 @@
        "label": "Footer copyright",
        "name": "footer_copyright",
        "widget": "string",
-       "hint": "Bottom line of the footer, e.g. © 2026 ViTalRank. All rights reserved."
+       "hint": "Bottom line of the footer, e.g. © 2026 VitalRank. All rights reserved."
       },
       {
        "label": "Contact info",
@@ -273,9 +278,30 @@
        "required": false
       },
       {
-       "label": "Hero title line 2",
+       "label": "Hero H2 (line 2)",
        "name": "hero_title_line2",
        "widget": "string"
+      },
+      {
+       "label": "Glass kicker",
+       "name": "hero_glass_kicker",
+       "widget": "string"
+      },
+      {
+       "label": "Glass value line 1",
+       "name": "hero_glass_value",
+       "widget": "string"
+      },
+      {
+       "label": "Glass value line 2",
+       "name": "hero_glass_value2",
+       "widget": "string"
+      },
+      {
+       "label": "Glass label",
+       "name": "hero_glass_label",
+       "widget": "text",
+       "required": false
       },
       {
        "label": "Hero button 1 label",
@@ -1001,6 +1027,1374 @@
        "label": "Blog intro",
        "name": "blog_lead",
        "widget": "text"
+      }
+     ]
+    },
+    {
+     "name": "tools",
+     "label": "Free SEO Tools",
+     "file": "content/pages/tools.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Section label",
+       "name": "tools_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tools_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "Coming-soon note",
+       "name": "tools_note",
+       "widget": "text"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "faq-schema-generator",
+     "label": "FAQ Schema Generator",
+     "file": "content/pages/faq-schema-generator.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "geo-question-keyword-generator",
+     "label": "GEO Question Keyword Generator",
+     "file": "content/pages/geo-question-keyword-generator.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "ai-citation-score",
+     "label": "AI Citation Score",
+     "file": "content/pages/ai-citation-score.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "voice-search-checker",
+     "label": "Voice Search Checker",
+     "file": "content/pages/voice-search-checker.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "meta-title-description-checker",
+     "label": "Meta Title & Description Checker",
+     "file": "content/pages/meta-title-description-checker.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "ai-crawler-checker",
+     "label": "AI Crawler Checker",
+     "file": "content/pages/ai-crawler-checker.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "llms-txt-generator",
+     "label": "llms.txt Generator",
+     "file": "content/pages/llms-txt-generator.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "ai-overview-readiness-checker",
+     "label": "AI Overview Readiness Checker",
+     "file": "content/pages/ai-overview-readiness-checker.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "seo-roi-calculator",
+     "label": "SEO ROI Calculator",
+     "file": "content/pages/seo-roi-calculator.yml",
+     "fields": [
+      {
+       "label": "SEO title",
+       "name": "seo_title",
+       "widget": "string",
+       "hint": "Shown in browser tab and Google results"
+      },
+      {
+       "label": "Meta description",
+       "name": "meta_description",
+       "widget": "text",
+       "hint": "150-160 characters for Google"
+      },
+      {
+       "label": "OG title",
+       "name": "og_title",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "OG description",
+       "name": "og_description",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "label": "Hero title",
+       "name": "hero_title",
+       "widget": "string"
+      },
+      {
+       "label": "Hero subtitle",
+       "name": "hero_subtitle",
+       "widget": "text"
+      },
+      {
+       "label": "Hero image",
+       "name": "hero_image",
+       "widget": "image",
+       "required": false
+      },
+      {
+       "label": "Hero image alt text",
+       "name": "hero_image_alt",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "label": "Page title",
+       "name": "title",
+       "widget": "string"
+      },
+      {
+       "label": "Section label",
+       "name": "tool_label",
+       "widget": "string"
+      },
+      {
+       "label": "Section title",
+       "name": "tool_title",
+       "widget": "string"
+      },
+      {
+       "label": "Intro",
+       "name": "intro_text",
+       "widget": "text"
+      },
+      {
+       "label": "How-to title",
+       "name": "how_title",
+       "widget": "string"
+      },
+      {
+       "label": "How-to text",
+       "name": "how_text",
+       "widget": "text"
+      },
+      {
+       "label": "Method title",
+       "name": "method_title",
+       "widget": "string"
+      },
+      {
+       "label": "Method text",
+       "name": "method_text",
+       "widget": "text"
+      },
+      {
+       "label": "Honesty note",
+       "name": "note_text",
+       "widget": "text"
+      },
+      {
+       "label": "Questions answered",
+       "name": "qa",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
+      },
+      {
+       "label": "CTA headline",
+       "name": "cta_title",
+       "widget": "string"
+      },
+      {
+       "label": "CTA button",
+       "name": "cta_button",
+       "widget": "string"
+      },
+      {
+       "label": "FAQs",
+       "name": "faqs",
+       "widget": "list",
+       "fields": [
+        {
+         "label": "Question",
+         "name": "q",
+         "widget": "string"
+        },
+        {
+         "label": "Answer",
+         "name": "a",
+         "widget": "text"
+        }
+       ]
       }
      ]
     }

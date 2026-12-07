@@ -1,4 +1,4 @@
-# Netlify deploy settings for the ViTalRank static site.
+# Netlify deploy settings for the VitalRank static site.
 # The build step regenerates HTML from content/** (Decap CMS at /admin/),
 # then publishes the site root.
 

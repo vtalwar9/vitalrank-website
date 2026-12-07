@@ -1,4 +1,11 @@
-/* ViTalRank — faithful static recreation of the Framer site */
+/* Self-hosted Figtree (was Google Fonts) — removes the render-blocking
+   third-party request flagged by PageSpeed Insights. */
+@font-face{font-family:'Figtree';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/figtree-400.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/figtree-500.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/figtree-600.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/figtree-700.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/figtree-800.woff2) format('woff2')}
+/* VitalRank — faithful static recreation of the Framer site */
 :root{
   --blue:#3399FE;
   --link:#0099FF;
@@ -7,6 +14,7 @@
   --gray:#F5F6F8;
   --navy:#0A1B3D;
   --white:#FFFFFF;
+  --line:#E4E8F0;
   --radius:24px;
   --font:'Figtree','Figtree Placeholder',-apple-system,'Segoe UI',sans-serif;
 }
@@ -60,8 +68,8 @@ h2.section-title{font-size:clamp(34px,4.4vw,54px);margin-bottom:20px}
 .hero-split{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
 .hero-split .hero-copy{grid-column:2}
 .hero-copy h1{font-size:clamp(42px,5.6vw,76px);color:var(--ink);margin-bottom:24px}
-.hero-copy h1 .h1-line2{display:block;font-size:.56em;font-weight:700;color:var(--blue);margin-top:12px;letter-spacing:.01em}
-.hero-home .hero-copy h1 .h1-line2{color:#7db9ff;text-shadow:0 2px 20px rgba(8,12,26,.5)}
+.hero-copy .h1-line2{display:block;font-size:clamp(24px,3.1vw,42px);font-weight:700;color:var(--blue);margin:-16px 0 24px;letter-spacing:.01em}
+.hero-home .hero-copy .h1-line2{color:#7db9ff;text-shadow:0 2px 20px rgba(8,12,26,.5)}
 .hero-copy p{font-size:18px;color:#2c2b30;max-width:560px;margin-bottom:36px}
 .hero-home .hero-copy h1{color:#fff;text-shadow:0 2px 26px rgba(8,12,26,.45)}
 .hero-home .hero-copy p{color:rgba(255,255,255,.93);text-shadow:0 1px 12px rgba(8,12,26,.5)}
@@ -181,7 +189,7 @@ h2.section-title{font-size:clamp(34px,4.4vw,54px);margin-bottom:20px}
 .social{display:flex;gap:12px}
 .social a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;color:#fff;transition:background .25s}
 .social a:hover{background:rgba(255,255,255,.18)}
-.footer-col h4{font-size:17px;margin-bottom:20px;font-weight:600}
+.footer-col h3{font-size:17px;margin-bottom:20px;font-weight:600}
 .footer-col a{display:block;color:rgba(255,255,255,.85);padding:7px 0;font-size:15.5px}
 .footer-col a:hover{color:#fff;text-decoration:underline}
 .footer-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px 28px;flex-wrap:wrap;margin-top:44px;padding-top:26px;border-top:1px solid rgba(255,255,255,.18)}
@@ -202,7 +210,7 @@ h2.section-title{font-size:clamp(34px,4.4vw,54px);margin-bottom:20px}
 .detail-body{display:grid;grid-template-columns:330px 1fr;gap:64px;align-items:start}
 .sidebar{background:var(--gray);border-radius:var(--radius);padding:38px 34px;position:sticky;top:110px}
 .sidebar .side-cta{margin-top:18px;width:100%;justify-content:center}
-.sidebar h4{font-size:19px;margin-bottom:16px}
+.sidebar h3{font-size:19px;margin-bottom:16px}
 .sidebar ul{list-style:none;display:grid;gap:12px;margin-bottom:34px}
 .sidebar ul li{position:relative;padding-left:22px;font-size:15.5px;color:#3a3940}
 .sidebar ul li::before{content:"";position:absolute;left:2px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
@@ -262,7 +270,7 @@ h2.section-title{font-size:clamp(34px,4.4vw,54px);margin-bottom:20px}
 /* ---------- reveal animation ---------- */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.6,.2,1)}
 .reveal.visible{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.marquee-track,.t-track{animation:none}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.marquee-track,.t-track,.kw-track{animation:none}}
 
 /* ---------- hero entrance + parallax ---------- */
 .hero-home .hero-bg{transform:scale(1.15);will-change:transform}
@@ -333,10 +341,38 @@ h2.section-title{font-size:clamp(34px,4.4vw,54px);margin-bottom:20px}
 
 /* ---------- blog article (single column) ---------- */
 .date-pill-hero{display:inline-block;background:var(--blue);color:#fff;font-weight:600;font-size:15px;padding:10px 22px;border-radius:999px;margin-bottom:26px;box-shadow:0 8px 24px rgba(51,153,254,.35)}
+.post-author{color:#fff;opacity:.88;font-size:16px;margin-top:20px}
+.author-box{margin-top:48px;padding:28px 32px;background:var(--gray);border:1px solid var(--line);border-radius:16px}
+.author-box-title{font-weight:700;color:var(--navy);margin-bottom:8px}
+.author-box p:last-child{margin-bottom:0}
 .article-single{max-width:780px;margin:0 auto}
 .article-single h2{font-size:clamp(22px,2.6vw,28px);margin:44px 0 18px;letter-spacing:-.01em}
-.article-single h2:first-child{margin-top:0}
+/* First h2 of the article keeps no top margin now that sections are wrapped
+   in .post-sec divs (Dec 7, 2026 blog motion). */
+.article-single>.post-sec:first-child>h2:first-child{margin-top:0}
 .article-single p{font-size:17.5px;line-height:1.85;color:#2c2b30;margin-bottom:20px}
+
+/* ---------- blog post motion (Dec 7, 2026) — same reveal system as the site ---------- */
+/* Blog hero entrance (blog hero only): date pill + author line rise in after
+   the H1 mask-split reveal. transform/opacity only; heroRise is the shared
+   keyframe from the homepage hero entrance. */
+@media (prefers-reduced-motion:no-preference){
+  .hero.tall-dark .date-pill-hero{opacity:0;transform:translateY(18px);animation:heroRise .8s cubic-bezier(.2,.6,.2,1) .05s forwards}
+  .hero.tall-dark .post-author{opacity:0;transform:translateY(18px);animation:heroRise .8s cubic-bezier(.2,.6,.2,1) .55s forwards}
+}
+/* "Check our tools" list: items cascade in once the list reveals.
+   Same component/class on service + tool pages, so they get it too. */
+html.js .other-tools-list li{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.6,.2,1)}
+html.js .other-tools-list.visible li{opacity:1;transform:none}
+html.js .other-tools-list.visible li:nth-child(1){transition-delay:.03s}
+html.js .other-tools-list.visible li:nth-child(2){transition-delay:.08s}
+html.js .other-tools-list.visible li:nth-child(3){transition-delay:.13s}
+html.js .other-tools-list.visible li:nth-child(4){transition-delay:.18s}
+html.js .other-tools-list.visible li:nth-child(5){transition-delay:.23s}
+html.js .other-tools-list.visible li:nth-child(6){transition-delay:.28s}
+html.js .other-tools-list.visible li:nth-child(7){transition-delay:.33s}
+html.js .other-tools-list.visible li:nth-child(8){transition-delay:.38s}
+html.js .other-tools-list.visible li:nth-child(9){transition-delay:.43s}
 
 /* ---------- cinematic motion pack (site-wide template) ---------- */
 /* Particle canvas: injected into every .hero by script.js */
@@ -352,9 +388,10 @@ html.js .mask-split .wword{transform:translateY(112%)}
 /* Homepage hero glass stat card — sits in the empty grid column on desktop,
    stacks in normal flow below the buttons on mobile (never overlaps copy) */
 .hero-home .hero-visual{grid-column:1;grid-row:1;position:relative;z-index:2;display:flex;align-items:center;justify-content:center}
-.glass-stat{background:rgba(13,20,38,.42);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:20px;padding:26px 30px;max-width:320px;color:#fff;box-shadow:0 24px 60px rgba(3,7,18,.45)}
+.glass-stat{background:rgba(13,20,38,.42);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:20px;padding:26px 30px;max-width:430px;color:#fff;box-shadow:0 24px 60px rgba(3,7,18,.45)}
 .gs-kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#9db4d8;margin-bottom:10px}
-.gs-value{font-size:32px;font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+.gs-value{font-size:26px;font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+.gs-value .gs-line{display:block}
 .gs-label{font-size:14px;line-height:1.55;color:rgba(255,255,255,.82);margin:0}
 
 /* Float cards go glass (positions unchanged — no new overlaps) */
@@ -372,7 +409,7 @@ html.js .process.visible .p-card:hover{transform:translateY(-4px);transition-del
 
 /* CTA band: soft top glow (subtle, site-wide component) */
 .cta-band{position:relative;overflow:hidden}
-.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(640px 320px at 50% -60px,rgba(255,255,255,.20),transparent 70%);pointer-events:none}
+.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(640px 340px at var(--mx,50%) var(--my,-60px),rgba(255,255,255,.22),transparent 70%);pointer-events:none}
 .cta-band>*{position:relative}
 
 @media(max-width:1024px){
@@ -383,5 +420,221 @@ html.js .process.visible .p-card:hover{transform:translateY(-4px);transition-del
 @media (prefers-reduced-motion:reduce){
   html.js .process .p-card{opacity:1;transform:none;transition:none}
   .mask-split .wword{animation:none;transform:none}
-  .hero-particles,.cta-band::before{display:none}
+  .hero-particles,.cta-band::before,.cta-band::after{display:none}
+  .process-cards::before{transform:scaleX(1);transition:none}
+  html.js .other-tools-list li{opacity:1;transform:none;transition:none}
 }
+
+/* ===== Immersive pack (Nov 28, 2026) — transform/opacity only, no layout cost ===== */
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--blue),#7db9ff);transform:scaleX(0);transform-origin:left;z-index:1200;pointer-events:none}
+.cta-band::after{content:"";position:absolute;inset:-20%;background:radial-gradient(420px 260px at 18% 30%,rgba(125,185,255,.35),transparent 70%),radial-gradient(520px 300px at 82% 75%,rgba(0,255,200,.13),transparent 70%),radial-gradient(300px 200px at 65% 12%,rgba(170,130,255,.15),transparent 70%);pointer-events:none;animation:aurora 16s ease-in-out infinite alternate}
+.cta-band>*{z-index:1}
+@keyframes aurora{from{transform:translate3d(-2.5%,-1.5%,0) rotate(0deg)}to{transform:translate3d(2.5%,2%,0) rotate(2deg)}}
+.mark{position:relative;overflow:clip}
+.mark::after{content:attr(data-mark);position:absolute;top:2px;right:3%;font-size:clamp(120px,21vw,290px);font-weight:800;letter-spacing:.01em;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(10,27,61,.07);pointer-events:none;z-index:0}
+.mark>*{position:relative;z-index:1}
+.kw-ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#FBFCFE;padding:16px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.kw-track{display:flex;width:max-content;animation:marquee 30s linear infinite}
+.kw-track span{font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);padding:0 22px;white-space:nowrap}
+.kw-track i{color:var(--blue);font-style:normal;align-self:center}
+.process-cards{position:relative}
+.process-cards::before{content:"";position:absolute;top:-26px;left:1%;right:1%;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--blue),#7db9ff);transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.22,.8,.3,1) .15s}
+html.js .process.visible .process-cards::before{transform:scaleX(1)}
+@media(max-width:720px){.process-cards::before{display:none}}
+.photo-card.tilting{transition:transform .12s ease-out;will-change:transform}
+.photo-card.tilt-off{transition:transform .45s ease}
+img.lz{filter:blur(12px);opacity:.55;transition:filter .7s ease,opacity .7s ease}
+img.lz.done{filter:blur(0);opacity:1}
+
+/* ===== Option D hero: aurora background + live search demo (homepage) ===== */
+.hero-demo{background:#08142C}
+.hero-demo::before{content:"";position:absolute;inset:-25%;background:radial-gradient(560px 300px at 82% 8%,rgba(51,153,254,.50),transparent 70%),radial-gradient(520px 300px at 8% 96%,rgba(0,190,180,.30),transparent 70%),radial-gradient(420px 240px at 45% 0%,rgba(150,120,255,.28),transparent 70%),radial-gradient(380px 260px at 25% 30%,rgba(30,110,220,.32),transparent 70%);animation:aurora 18s ease-in-out infinite alternate;pointer-events:none;z-index:0}
+.hero-demo::after{background:linear-gradient(90deg,rgba(8,16,34,.42) 0%,rgba(8,16,34,0) 55%)}
+.hero-demo .hero-inner{position:relative;z-index:2}
+.demo-win{background:#fff;border-radius:18px;box-shadow:0 34px 80px rgba(2,6,18,.5);max-width:500px;width:100%;padding-bottom:16px;color:var(--ink);text-align:left}
+.demo-bar{display:flex;align-items:center;gap:14px;background:#F0F2F6;border-radius:18px 18px 0 0;padding:10px 16px}
+.demo-dots{display:inline-flex;gap:7px}
+.demo-dots i{width:11px;height:11px;border-radius:50%;background:#FF5F56}
+.demo-dots i:nth-child(2){background:#FFBD2E}
+.demo-dots i:nth-child(3){background:#27C93F}
+.demo-url{flex:1;background:#fff;border-radius:99px;font-size:12.5px;color:var(--muted);text-align:center;padding:4px 10px}
+.demo-search{margin:16px 20px 4px;border:1.5px solid #E4E8F0;border-radius:99px;padding:11px 18px;display:flex;align-items:center;gap:9px;color:#9AA0AA;font-size:16px;min-height:47px}
+.demo-q{color:var(--ink)}
+.demo-caret{width:2px;height:22px;background:var(--blue);flex:none;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{opacity:0}}
+.demo-ai-wrap{display:grid;grid-template-rows:0fr}
+.demo-ai{overflow:hidden;opacity:0;min-height:0}
+.demo-ai-in{margin:12px 20px 2px;background:#F4F8FF;border:1px solid #BED2F5;border-radius:14px;padding:13px 16px;position:relative}
+.demo-ai-head{display:flex;align-items:center;gap:7px;color:#466EC8;font-weight:600;font-size:13.5px;margin-bottom:7px}
+.demo-ai p{font-size:13.5px;line-height:1.5;color:#282C36;margin:0;padding-right:118px}
+.demo-cite{position:absolute;right:12px;bottom:10px;background:#E1ECFF;color:#3264C8;font-size:11px;font-weight:600;border-radius:99px;padding:4px 10px}
+.demo-results{padding:8px 12px 0 20px;position:relative}
+.demo-row{display:block;padding:7px 10px 9px;margin-bottom:6px;border-radius:12px;position:relative;background:#fff}
+.demo-win.live .demo-row{opacity:0}
+.demo-rurl{display:block;font-size:12px;color:#5B5A60}
+.demo-vr .demo-rurl{color:#1E6E3C}
+.demo-rtitle{display:block;font-size:16.5px;font-weight:600;color:#1A3CA0;margin:1px 0 7px}
+.demo-rtitle.dim{color:#5A6482}
+.demo-rbar{display:block;height:8px;width:62%;background:#E5E8EF;border-radius:99px}
+.demo-rbar.wide{width:88%}
+.demo-win.static .demo-ai-wrap{grid-template-rows:1fr}
+.demo-win.static .demo-ai{opacity:1}
+.demo-win.static .demo-caret{display:none}
+@media(max-width:560px){.demo-rtitle{font-size:15px}.demo-search{font-size:14.5px;margin:14px 14px 2px}.demo-results{padding:8px 6px 0 14px}.demo-ai-in{margin:12px 14px 2px}.demo-ai p{padding-right:0;padding-bottom:26px}}
+@media (prefers-reduced-motion:reduce){.demo-caret{animation:none}.hero-demo::before{animation:none}}
+
+/* ===== Spatial depth layers (homepage hero) ===== */
+.hero-visual{position:relative}
+.depth-panel{position:absolute;border-radius:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);z-index:0;pointer-events:none}
+.dp1{inset:-16px -14px -10px -18px;transform:rotate(-3.5deg)}
+.dp2{inset:-8px -22px -18px -8px;transform:rotate(2.5deg);background:rgba(255,255,255,.04)}
+.hero-demo .demo-win{position:relative;z-index:1;animation:winfloat 7s ease-in-out infinite alternate}
+@keyframes winfloat{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
+.chip-wrap{position:absolute;z-index:3;pointer-events:none}
+.cw1{top:-22px;left:-26px}
+.cw2{bottom:-20px;right:-18px}
+.cw3{top:-30px;right:34px}
+.demo-chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.95);color:var(--navy);font-weight:600;font-size:14.5px;padding:11px 18px 11px 14px;border-radius:99px;box-shadow:0 18px 40px rgba(2,6,18,.35);white-space:nowrap;animation:bob 5.2s ease-in-out infinite alternate}
+.cw2 .demo-chip{animation-duration:6.4s;animation-delay:.6s}
+.cw3 .demo-chip{animation-duration:7.3s;animation-delay:1.1s}
+.demo-chip i{width:11px;height:11px;border-radius:50%;background:var(--blue);flex:none}
+@keyframes bob{from{transform:translateY(-5px)}to{transform:translateY(6px)}}
+@media(max-width:560px){.cw1{left:-6px}.cw2{right:-4px}.cw3{right:8px}.demo-chip{font-size:13px;padding:9px 14px 9px 12px}}
+@media (prefers-reduced-motion:reduce){.hero-demo .demo-win,.demo-chip{animation:none}}
+
+/* ---- Free SEO tools (/tools/) ---- */
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.tool-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;text-decoration:none;color:var(--ink);display:block;transition:border-color .25s,box-shadow .25s}
+.tool-card:hover{border-color:var(--blue);box-shadow:0 14px 34px rgba(20,35,70,.08)}
+.tool-card h3{font-size:24px;margin:14px 0 10px}
+.tool-card p{color:var(--muted);margin:0 0 18px}
+.tool-tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:rgba(51,153,254,.1);border-radius:999px;padding:6px 14px}
+.tool-link{font-weight:700;color:var(--blue)}
+.tool-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.tool-actions .btn{cursor:pointer}
+.tool-msg{margin:18px 0 0;min-height:1.4em;font-weight:600}
+.tool-note{margin-top:24px;font-size:15px;color:var(--muted)}
+.tool-field{display:block;font-weight:600;margin:22px 0 8px;text-align:left}
+.tool-field:first-child{margin-top:0}
+.tool-output{white-space:pre-wrap;word-break:break-word;background:#0e1626;color:#e8f0ff;border-radius:16px;padding:24px;font-size:14px;line-height:1.6;max-height:420px;overflow:auto;text-align:left;margin-top:20px}
+.qa-row{border:1px solid #e2e5ea;border-radius:20px;padding:20px;margin-bottom:16px;background:#fff}
+.qa-row label{display:block;font-weight:600;margin-bottom:8px;text-align:left}
+.qa-row textarea{min-height:90px}
+.qa-row .qa-remove{margin-top:14px}
+.q-group h3{font-size:21px;margin:28px 0 8px}
+.q-group ul{margin:0}
+.q-group li{margin-bottom:6px}
+@media(max-width:720px){.tool-grid{grid-template-columns:1fr}.form-card{padding:32px 22px}}
+
+/* ---------- Mobile fixes (Dec 7, 2026 audit) ---------- */
+/* ROI mode toggle: the two pill buttons are 297px at desktop padding, wider
+   than the 268px form-card content at 360px — slim the padding so the pill
+   fits inside the card at every phone width (still 2 equal halves). */
+@media(max-width:720px){
+  .mode-toggle .mode-btn{padding:11px 12px;font-size:15px}
+}
+/* Long buttons are white-space:nowrap; at 320px a few exceed the content
+   width (e.g. "Check AI Overview readiness" 281px vs 228px). Let buttons
+   wrap to two lines only on very small phones — no effect at 360px+. */
+@media(max-width:360px){
+  .form-card .btn,.cta-band .btn,.hero-actions .btn{white-space:normal;text-align:center}
+}
+
+/* ---- AI Citation Score ---- */
+.score-box{text-align:center;background:#0e1626;border-radius:16px;padding:28px 20px;margin-top:20px}
+.score-num{font-size:56px;font-weight:800;color:#fff;line-height:1}
+.score-num .score-of{font-size:22px;color:rgba(255,255,255,.65);font-weight:600}
+.score-band{color:rgba(255,255,255,.9);margin:10px 0 0;font-size:17px}
+.check-row{display:flex;gap:14px;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-top:12px;background:#fff}
+.check-row>div{min-width:0;overflow-wrap:anywhere}
+.check-row .check-mark{font-size:22px;font-weight:800;flex:none;width:28px;text-align:center}
+.check-row.pass .check-mark{color:#0a7a3d}
+.check-row.fail .check-mark{color:#b3261e}
+.check-row p{margin:6px 0 0;color:var(--muted);font-size:15px}
+
+/* ---- Tool meta line: last-updated date (no personal byline) ---- */
+
+/* ---- Meta Title & Description Checker: SERP preview ---- */
+.serp-label{font-weight:700;margin-top:28px}
+.serp-preview{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:12px;text-align:left}
+.serp-preview .serp-url{color:#0a7a3d;font-size:14px;word-break:break-all}
+.serp-preview .serp-title{color:#1a0dab;font-size:20px;line-height:1.3;margin:4px 0;word-break:break-word}
+.serp-preview .serp-desc{color:#4d5156;font-size:14px;line-height:1.5;margin:0;word-break:break-word}
+.serp-preview.mobile{max-width:380px}
+
+/* ---- Meta Title Checker: formula-based suggestions (not AI output) ---- */
+.suggest-row{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-top:10px;background:#fff;text-align:left}
+.suggest-row .suggest-text{flex:1;word-break:break-word}
+.suggest-row .suggest-count{font-size:13px;color:var(--muted);white-space:nowrap}
+.suggest-row .suggest-copy{flex:none}
+
+/* ---- AI Crawler Checker: per-crawler rows ---- */
+.crawl-row{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-top:10px;background:#fff;text-align:left}
+.crawl-row .crawl-name{font-weight:700;min-width:150px}
+.crawl-row .crawl-detail{flex:1;min-width:0;color:var(--muted);font-size:15px;overflow-wrap:anywhere}
+.crawl-row .crawl-status{font-weight:700;white-space:nowrap}
+.crawl-row.allowed .crawl-status{color:#0a7a3d}
+.other-tools-list{list-style:none;padding:0;margin:24px 0 0}
+.other-tools-list li{margin:12px 0}
+.crawl-row.blocked .crawl-status{color:#b3261e}
+
+/* ---------- Free tools: tasteful motion (transform/opacity only) ---------- */
+@keyframes toolFadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes resultReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes copyPop{0%{transform:scale(1)}35%{transform:scale(1.06)}100%{transform:scale(1)}}
+.form-card{animation:toolFadeIn .5s ease both}
+.score-box,.check-row,.serp-preview,.suggest-row,.crawl-row,.roi-row,.tool-output{animation:resultReveal .45s ease both}
+.form-card .btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease}
+.form-card .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(10,27,61,.14)}
+.form-card .btn:active{transform:translateY(0)}
+.cta-band .btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease}
+.cta-band .btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(2,6,18,.35)}
+.btn.is-copied{animation:copyPop .35s ease}
+@media (prefers-reduced-motion: reduce){
+  .form-card,.score-box,.check-row,.serp-preview,.suggest-row,.crawl-row,.tool-output{animation:none !important}
+  .form-card .btn{transition:none}
+  .form-card .btn:hover{transform:none;box-shadow:none}
+  .cta-band .btn{transition:none}
+  .cta-band .btn:hover{transform:none;box-shadow:none}
+  .btn.is-copied{animation:none}
+  .tool-hero::before{animation:none}
+  .mode-toggle .mode-pill{transition:none}
+  .mode-toggle .mode-btn{transition:none}
+}
+
+/* ---------- Free tools: motion pack 2 (Dec 7, 2026) ---------- */
+/* Score ring: circular progress around the score number on the 3 score tools.
+   Ring fill is driven by JS (stroke-dashoffset); colour follows the band. */
+.score-ring-wrap{position:relative;width:220px;height:220px;margin:0 auto;display:flex;align-items:center;justify-content:center}
+.score-ring{position:absolute;inset:0;width:220px;height:220px;transform:rotate(-90deg);pointer-events:none}
+.score-ring-bg{fill:none;stroke:rgba(255,255,255,.14);stroke-width:10}
+.score-ring-fg{fill:none;stroke:#1a7f37;stroke-width:10;stroke-linecap:round;stroke-dasharray:596.9;stroke-dashoffset:596.9}
+.score-ring-wrap .score-num{position:relative}
+
+/* Mode toggle: sliding pill behind the active ROI mode button (transform only). */
+.tool-actions.mode-toggle{position:relative;gap:0;padding:4px;background:#eef1f6;border-radius:99px;isolation:isolate}
+.mode-toggle .mode-pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:var(--navy);border-radius:99px;transition:transform .35s cubic-bezier(.2,.6,.2,1);pointer-events:none;z-index:0}
+.mode-toggle.mode-existing .mode-pill{transform:translateX(100%)}
+.mode-toggle .mode-btn{position:relative;z-index:1;flex:1;background:transparent;border:none;box-shadow:none;color:var(--navy);transition:color .25s ease}
+.mode-toggle .mode-btn:hover{transform:none;background:transparent;box-shadow:none}
+.mode-toggle .mode-btn.is-active{color:#fff}
+
+/* Hero aurora on tool pages: same slow blue glow as the homepage hero.
+   Desktop only; the hero clips it, so it can never cause page overflow. */
+@media (min-width:721px){
+  .tool-hero::before{content:"";position:absolute;inset:-25%;background:radial-gradient(560px 300px at 82% 8%,rgba(51,153,254,.45),transparent 70%),radial-gradient(520px 300px at 8% 96%,rgba(0,190,180,.28),transparent 70%),radial-gradient(420px 240px at 45% 0%,rgba(150,120,255,.25),transparent 70%);animation:aurora 18s ease-in-out infinite alternate;pointer-events:none;z-index:0}
+}
+
+.roi-row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--hatch-widget-border,#e5e8f0)}
+.roi-row:last-child{border-bottom:none}
+.roi-label{color:inherit}
+.roi-value{font-weight:700;white-space:nowrap}
+.ctr-table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 4px}
+.ctr-table th,.ctr-table td{padding:5px 8px;text-align:left;border-bottom:1px solid var(--hatch-widget-border,#e5e8f0)}
+.ctr-table th{font-weight:700}
+
+/* ---- SEO ROI Calculator: dropdowns, slider, field tooltips ---- */
+.form-card select{width:100%;border:1px solid #e2e5ea;border-radius:50px;padding:17px 26px;font-family:var(--font);font-size:16px;background:#fff;color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}
+.form-card select:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(51,153,254,.14)}
+.form-card input[type=range]{padding:0;border:none;border-radius:0;box-shadow:none;accent-color:var(--blue)}
+.field-tip{font-size:13px;color:var(--muted);margin:2px 0 10px;text-align:left;line-height:1.5}

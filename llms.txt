@@ -1,0 +1,36 @@
+# VitalRank
+
+> VitalRank is an AI-powered SEO agency helping businesses rank higher, win AI search visibility, and turn organic traffic into revenue. The agency is founder-led by SEO strategist Vishesh Talwar, with 6+ years of experience across agency, in-house, and freelance work, including AI-first search strategy for Lyca Mobile Group in the US market and SEO, GEO, and AEO programs for 30+ clients at Conduit Digital.
+
+## Services
+
+- [AI-Powered SEO Services](https://www.vitalrankdigital.com/services/): Explore VitalRank's SEO services: SEO consulting, technical SEO audits, enterprise SEO, B2B SEO, local SEO, and ecommerce SEO.
+- [SEO Consulting Services for Growth](https://www.vitalrankdigital.com/services/seo-consulting-services/): Expert SEO consulting services to boost rankings, traffic, and conversions. Get data driven strategies, audits, and growth focused SEO solutions.
+- [Technical SEO Services & Audits](https://www.vitalrankdigital.com/services/technical-seo-services/): Technical SEO services to fix crawl issues, site speed, mobile SEO, and indexing. Improve performance with AI driven technical SEO audits.
+- [Enterprise SEO Services for Large Sites](https://www.vitalrankdigital.com/services/enterprise-seo-services-for-large-sites/): Scalable enterprise SEO services for complex websites. Improve visibility with international SEO, multi location SEO, and AI powered strategies.
+- [B2B SEO Services & Consulting](https://www.vitalrankdigital.com/services/b2b-seo-services/): B2B SEO services designed for long sales cycles. Drive qualified leads with strategic keyword targeting, content, and technical optimization.
+- [Local SEO Services for Businesses](https://www.vitalrankdigital.com/services/local-seo-services/): Local SEO services to increase local rankings, map visibility, and traffic. Ideal for multi location and service based businesses.
+- [Ecommerce SEO Services That Convert](https://www.vitalrankdigital.com/services/ecommerce-seo-services/): Ecommerce SEO services to grow product visibility and sales. Optimize category pages, product SEO, and technical performance.
+
+## Free SEO Tools
+
+- [Free SEO Tools](https://www.vitalrankdigital.com/tools/): Free SEO tools from VitalRank — FAQ schema, GEO questions, AI citation and overview scores, voice search, meta titles, robots.txt, and llms.txt. Free, in-browser, no sign-up.
+- [Free FAQ Schema Generator](https://www.vitalrankdigital.com/tools/faq-schema-generator/): Turn questions and answers into valid FAQPage JSON-LD that helps Google and AI answers understand your content.
+- [GEO Question Keyword Generator](https://www.vitalrankdigital.com/tools/geo-question-keyword-generator/): Turn one seed keyword into the conversational questions people ask AI search.
+- [AI Citation Score](https://www.vitalrankdigital.com/tools/ai-citation-score/): Check whether your content has the signals AI answers cite — direct answers, stats, quotes, freshness. A readiness score, not a verified citation.
+- [Free Voice Search Checker](https://www.vitalrankdigital.com/tools/voice-search-checker/): Check whether your content is written for voice search — conversational language, short sentences, and question answers. A readiness score, not a verified result.
+- [Meta Title & Description Checker](https://www.vitalrankdigital.com/tools/meta-title-description-checker/): Check title and meta description length, estimated pixel width, and a Google search preview for desktop and mobile.
+- [Free AI Crawler Checker](https://www.vitalrankdigital.com/tools/ai-crawler-checker/): Check whether GPTBot, ChatGPT, Perplexity, Claude, and Google AI crawlers can access your site via robots.txt.
+- [Free llms.txt Generator](https://www.vitalrankdigital.com/tools/llms-txt-generator/): Build an llms.txt file that tells AI crawlers what your site is about and which pages to cite.
+- [Free AI Overview Readiness Checker](https://www.vitalrankdigital.com/tools/ai-overview-readiness-checker/): Check whether your content has the structure Google AI Overviews lift — direct answers, headings, short passages, and lists. A readiness score, not a verified appearance.
+- [Free SEO ROI Calculator](https://www.vitalrankdigital.com/tools/seo-roi-calculator/): Forecast SEO revenue, ROI %, and payback month from your traffic or keywords. A forecast, not a guarantee.
+
+## Company
+
+- [About VitalRank](https://www.vitalrankdigital.com/about-us/): Learn about VitalRank — the AI-powered SEO agency led by strategist Vishesh Talwar. Our journey, values, approach, and results across client programs.
+- [Contact VitalRank](https://www.vitalrankdigital.com/contact/): Contact VitalRank to request an SEO audit or consultation. Tell us about your website and goals — get a clear, data-driven plan for organic growth.
+- [Blog](https://www.vitalrankdigital.com/blog/): Explore insights from the VitalRank team — SEO best practices, strategy, and digital growth topics.
+
+## Blog
+
+- [Creating a Culture of Consistent Learning](https://www.vitalrankdigital.com/blog/creating-a-culture-of-consistent-learning-and-growth/): Discover how to build a culture of continuous learning that empowers employees and drives organizational innovation.

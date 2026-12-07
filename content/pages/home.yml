@@ -1,20 +1,20 @@
-seo_title: AI-Powered SEO Agency | ViTalRank
-meta_description: ViTalRank is an AI-powered SEO agency helping businesses rank higher, win AI search visibility, and turn organic traffic into revenue.
-og_title: AI-Powered SEO Agency | ViTalRank
+seo_title: AI-Powered SEO Agency | VitalRank
+meta_description: VitalRank is an AI-powered SEO agency helping businesses rank higher, win AI search visibility, and turn organic traffic into revenue.
+og_title: AI-Powered SEO Agency | VitalRank
 og_description: Advanced SEO consulting services, AI-driven SEO strategies, and digital
   growth solutions.
 hero_title: AI-powered SEO Agency
 hero_title_line2: AI-Driven SEO & Digital Services
-hero_subtitle: ViTalRank is an AI-powered SEO agency and your trusted partner for advanced SEO consulting services,
-  AI-driven SEO strategies, and digital growth solutions. We help businesses improve
-  search rankings, drive targeted traffic, and maximize ROI using data driven SEO,
-  GEO, AEO, and AI led strategies built for modern search engines.
+hero_subtitle: VitalRank is an AI-powered SEO agency and your trusted partner for advanced SEO consulting services,
+  AI-driven SEO strategies, and digital growth solutions. Your rankings improve, your traffic grows,
+  and your ROI goes up with data driven SEO, GEO, AEO, and AI led strategies built for modern search engines.
 hero_image: /assets/img/home-hero-blur.webp
 hero_image_alt: SEO analytics dashboards with rising search rankings and AI search network
 hero_btn1: Contact Us
 hero_btn2: Our services
-hero_glass_kicker: Why ViTalRank
-hero_glass_value: AI-Driven Search Engine Optimization Strategy
+hero_glass_kicker: Why VitalRank
+hero_glass_value: AI-Driven Search
+hero_glass_value2: Engine Optimization Strategy
 hero_glass_label: Smart, data-backed strategies built for the way search works today.
 clients_title: Worked on/with
 client_logos:
@@ -33,9 +33,9 @@ client_logos:
 - name: GLD
   image: /assets/clients/gld.png
 services_label: Our services
-services_title: Boost Your Online Visibility with ViTalRank
-services_intro: We provide comprehensive **SEO consulting services** to help your
-  business grow organically. From audits to strategy planning, our team ensures your
+services_title: Boost Your Online Visibility with VitalRank
+services_intro: You get comprehensive [**SEO consulting services**](/services/seo-consulting-services/) to grow your
+  business organically. From [audits](/services/technical-seo-services/) to strategy planning, your
   website performs at its best in search results.
 service_cards:
 - css_class: photo-card tall
@@ -61,69 +61,67 @@ approach_fc_label: Sales this month
 approach_fc_value: +30%
 approach_label: Our approach
 approach_title: Innovative approach to consulting
-approach_lead: At ViTalRank, SEO is not guesswork. We combine human expertise with
-  AI powered analysis to create strategies aligned with search intent, algorithms,
+approach_lead: At VitalRank, SEO is not guesswork. You get human expertise combined with
+  [AI powered analysis](/services/seo-consulting-services/) and [strategies](/services/) aligned with search intent, algorithms,
   and business outcomes. Every decision is backed by data, testing, and continuous
   optimization.
 approach_points:
-- text: We believe in fostering long-term partnerships
-- text: We develop actionable plans to achieve your goals
+- text: A long-term partnership built around your goals
+- text: You get actionable plans to achieve your goals
 banner_image: /assets/img/home-journey-banner.webp
 banner_image_alt: Business partners shaking hands over signed documents
-banner_title: Our journey began with a simple goal — SEO that actually works
+banner_title: A journey that began with a simple goal — SEO that actually works
 banner_link: Read our story
 why_label: Why choose us
-why_title: We strive to deliver value to our clients
-why_lead: ViTalRank partners with growth focused businesses that want more than rankings.
-  We deliver intelligent, scalable SEO strategies designed for long term visibility
-  and real business impact.
+why_title: Delivering value to our clients
+why_lead: VitalRank partners with growth focused businesses that want more than rankings.
+  You get [SEO strategies](/services/) built on 6+ years of hands-on work.
 why_cards:
 - url: /about-us/
   icon: <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor"
     stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path
     d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
   title: AI Powered SEO
-  text: We blend advanced AI insights with hands on SEO expertise to drive smarter
+  text: You get advanced AI insights blended with hands on SEO expertise for smarter
     optimization.
   link_text: Our track record
 - url: /about-us/
   icon: <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor"
     stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>
   title: Data Driven Decisions
-  text: Every SEO action is guided by analytics, intent signals, and performance insights.
+  text: Every SEO action for your site is guided by analytics, intent signals, and performance insights.
   link_text: Our process
 - url: /services/
   icon: <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor"
     stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
   title: Future Ready Execution
-  text: Our SEO strategies are built for modern search, including GEO, AEO, and AI
+  text: Your SEO strategy is built for modern search, including GEO, AEO, and AI
     driven results.
   link_text: Our solutions
 process_title: Our process
-process_text: We developed an innovative and flexible process that allows us to understand
-  your business better
-process_btn: Learn more
+process_text: An innovative, flexible process built around understanding your business better
+process_btn: Learn more about VitalRank
 process_steps:
 - url: /about-us/
   num: '01.'
   title: Discover
-  text: We analyze your website, competitors, keywords, and search landscape to uncover
+  text: Your website, competitors, keywords, and search landscape are analyzed to uncover
     growth opportunities and technical gaps.
 - url: /about-us/
   num: '02.'
   title: Strategize
-  text: A customized SEO plan is built using AI insights, intent mapping, and realistic
+  text: Your customized SEO plan is built using AI insights, intent mapping, and realistic
     forecasting aligned with your business goals.
 - url: /about-us/
   num: '03.'
   title: Optimize
-  text: We implement on page, technical, content, and Generative Engine Optimization
-    (GEO) to improve visibility, rankings, and conversions.
+  text: On page, technical, content, and Generative Engine Optimization
+    (GEO) are implemented to improve your visibility, rankings, and conversions.
 - url: /about-us/
   num: '04.'
   title: Scale
-  text: We refine strategies, track performance, and scale what works using continuous
-    testing and AI driven improvements.
+  text: Your strategies are refined, performance is tracked, and what works is scaled using
+    continuous testing and AI driven improvements.
 commit_image: /assets/img/home-commitment.webp
 commit_image_alt: Businessman adjusting his cuff
 commit_fc1_value: 30%
@@ -132,11 +130,9 @@ commit_fc2_value: 25%
 commit_fc2_label: Cost savings
 commit_label: Our commitment
 commit_title: Real Results. Ethical SEO. Long Term Growth.
-commit_lead: ViTalRank is committed to delivering sustainable SEO growth using ethical,
-  future ready strategies. We focus on quality, transparency, and measurable impact,
-  ensuring your brand stays visible across traditional search, AI answers, and evolving
-  search experiences. And because we explain every step in plain language, our clients
-  feel comfortable and confident that their growth is in expert hands.
+commit_lead: VitalRank is committed to delivering sustainable SEO growth using ethical,
+  future ready strategies. Your brand stays visible across [traditional search](/services/technical-seo-services/), [AI answers](/services/seo-consulting-services/), and evolving
+  search experiences — with quality, transparency, and measurable impact. And because we explain every step in plain language, you always know what is happening with your growth.
 commit_btn: Request an audit
 testi_label: Testimonials
 testi_title: What Our Clients Say
@@ -144,5 +140,26 @@ testi_text: Real recommendations from clients and colleagues Vishesh has
   worked with — in-house, agency-side, and as an independent consultant.
 blog_label: Our blog
 blog_title: Explore insights and stay ahead
-blog_lead: Our blog features insights from our team of consultants, who share their
+blog_lead: The blog features insights from our team of consultants, who share their
   best practices on a wide range of topics.
+faqs:
+- q: What does VitalRank do?
+  a: VitalRank is a founder-led, AI-powered SEO agency with 6+ years of experience. We help
+    businesses improve search rankings, traffic and revenue with consulting, technical audits,
+    local and ecommerce work, and B2B and enterprise programs — plus free tools you can use
+    yourself.
+- q: How long does SEO take to see results?
+  a: Early movement typically shows in 3 to 6 months, and meaningful, measurable growth usually
+    takes 6 to 12 months — it depends on your competition and starting point. We set expectations
+    from your data, not guarantees.
+- q: How much does SEO cost?
+  a: SEO costs depend on the scope of the work. Most clients work with us on a monthly retainer,
+    and we tailor the scope and price after a quick audit of your site. There is no fixed package
+    price — request an audit through the contact page and we will send a tailored proposal.
+- q: What is GEO and AEO?
+  a: GEO (generative engine optimization) is getting your brand cited in AI answers from ChatGPT,
+    Perplexity and Google AI Overviews. AEO (answer engine optimization) is optimizing your content
+    for direct answers. VitalRank does both alongside classic SEO.
+- q: Do you work with small businesses?
+  a: Yes — VitalRank is a founder-led practice working with businesses of every size, from small
+    local businesses to larger companies.

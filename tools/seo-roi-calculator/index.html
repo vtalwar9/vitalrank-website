@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free SEO ROI Calculator | VitalRank</title>
+<meta name="description" content="Free SEO ROI calculator: forecast revenue, ROI % and payback month from your traffic or keyword targets. In-browser, no sign-up.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.vitalrankdigital.com/#organization",
+      "name": "VitalRank",
+      "url": "https://www.vitalrankdigital.com/",
+      "description": "AI-Driven SEO & Digital Services",
+      "logo": "https://www.vitalrankdigital.com/assets/logo.svg",
+      "contactPoint": {
+        "email": "vishesh@vitalrankdigital.com",
+        "@type": "ContactPoint",
+        "contactType": "customer service"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.vitalrankdigital.com/tools/seo-roi-calculator/#webpage",
+      "url": "https://www.vitalrankdigital.com/tools/seo-roi-calculator/",
+      "name": "Free SEO ROI Calculator | VitalRank",
+      "isPartOf": {
+        "@id": "https://www.vitalrankdigital.com/#organization"
+      },
+      "description": "Free SEO ROI calculator: forecast revenue, ROI % and payback month from your traffic or keyword targets. In-browser, no sign-up."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.vitalrankdigital.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free SEO Tools",
+          "item": "https://www.vitalrankdigital.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Free SEO ROI Calculator",
+          "item": "https://www.vitalrankdigital.com/tools/seo-roi-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.vitalrankdigital.com/tools/seo-roi-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I use the SEO ROI calculator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pick New site or Existing site, choose a value from each dropdown, and click Calculate ROI. You get current and projected revenue, ROI %, and a break-even month \u2014 plus every step of the math, so you can check it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you calculate SEO ROI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Take the extra revenue SEO brings in, subtract what SEO costs, divide by the cost, and multiply by 100. In symbols: (extra revenue \u2212 SEO cost) \u00f7 SEO cost \u00d7 100. This calculator does that for you from your own traffic or keyword numbers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the SEO ROI formula?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ROI % = (revenue from SEO \u2212 cost of SEO) \u00f7 cost of SEO \u00d7 100. Use extra revenue \u2014 the revenue SEO adds on top of what you already earn \u2014 not total revenue. If you know your gross margin, apply it first so ROI reflects profit, not just sales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good SEO ROI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your industry. First Page Sage's published client data shows 3-year averages from 317% for eCommerce to 702% for B2B SaaS and 1,389% for real estate \u2014 and 748% for its thought-leadership SEO tier. Those are one agency's client averages, not a market median, so use them as a rough guide and judge your own campaign on your own numbers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does SEO take to pay for itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Break-even often lands around month 4\u20137 for a well-run campaign, though it varies widely \u2014 First Page Sage's industry data runs from 5 months (construction) to 14 months (legal services). Meaningful ROI usually takes 6\u201318 months. This calculator estimates your break-even month from your own numbers using a 12-month ramp; it is an estimate, not a promise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is SEO worth it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your numbers: if the extra revenue from organic traffic comfortably covers the cost over a year, it usually is \u2014 especially because organic traffic keeps working after you stop paying per click. Run your own figures through this calculator, and compare with what the same budget would buy in paid ads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I track SEO revenue in GA4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In GA4, use the Traffic acquisition report filtered to Organic Search, and set up conversions with a value \u2014 ecommerce revenue or a value per lead. Tie revenue to the organic channel, not to all traffic, and compare against the period before SEO work started."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I include in SEO costs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Include everything SEO costs you: agency fees or staff time, tools, and content production. Do not include unrelated marketing spend. Undercounting costs inflates ROI \u2014 if you leave out team time, the return looks bigger than it is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is SEO better than PPC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For the long term, usually yes: SEO keeps bringing traffic after you stop paying, while PPC stops the moment you stop spending \u2014 First Page Sage's data puts B2B SEO at 748% over three years against 36% for B2B PPC over a comparable window. PPC still wins for speed and testing. Most businesses run both: PPC for fast results, SEO for compounding returns."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my input sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The calculation runs entirely in your browser. Nothing you pick leaves your device."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.vitalrankdigital.com/tools/seo-roi-calculator/#tool",
+      "name": "Free SEO ROI Calculator",
+      "url": "https://www.vitalrankdigital.com/tools/seo-roi-calculator/",
+      "applicationCategory": "SEO",
+      "operatingSystem": "Web browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.vitalrankdigital.com/#organization"
+      }
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://www.vitalrankdigital.com/tools/seo-roi-calculator/">
+<meta property="og:title" content="Free SEO ROI Calculator | VitalRank">
+<meta property="og:description" content="Free SEO ROI calculator — forecast revenue, ROI %, and break-even month from your own numbers. A forecast, not a guarantee.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.vitalrankdigital.com/tools/seo-roi-calculator/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free SEO ROI Calculator | VitalRank">
+<meta name="twitter:description" content="Free SEO ROI calculator — forecast revenue, ROI %, and break-even month from your own numbers. A forecast, not a guarantee.">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-bar">
+    <a class="logo" href="/" aria-label="VitalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="VitalRank" width="740" height="99"><!-- /cms --></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/"><!-- cms:s:site.nav_home -->Home<!-- /cms --></a>
+      <a href="/about-us/"><!-- cms:s:site.nav_about -->About<!-- /cms --></a>
+      <a href="/services/"><!-- cms:s:site.nav_services -->Services<!-- /cms --></a>
+      <a href="/tools/"><!-- cms:s:site.nav_tools -->Tools<!-- /cms --></a>
+      <a href="/blog/"><!-- cms:s:site.nav_blog -->Blog<!-- /cms --></a>
+      <a href="/contact/" class="nav-contact-link"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
+    </nav>
+    <a class="btn btn-outline-d" href="/contact/"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<section class="hero tall-dark tool-hero" style="min-height:72svh">
+  <div class="hero-inner">
+    <div class="container">
+      <div class="hero-center">
+        <h1><!-- cms:s:hero_title -->Free SEO ROI Calculator<!-- /cms --></h1>
+        <p><!-- cms:t:hero_subtitle -->Forecast SEO revenue, ROI, and payback — free, in your browser.<!-- /cms --></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="label reveal"><!-- cms:s:tool_label -->Free tool<!-- /cms --></div>
+    <h2 class="section-title reveal"><!-- cms:s:tool_title -->What will SEO return for you?<!-- /cms --></h2>
+    <p class="lead reveal"><!-- cms:mi:intro_text -->Pick a mode below and this free SEO ROI calculator forecasts what SEO could return — monthly and yearly revenue, ROI %, and the month it pays for itself. New site mode starts from how many keywords you want to target (assuming 1,000 average monthly searches per keyword); Existing site mode starts from your current organic visitors and expected growth. Every field is a dropdown — no typing — and every step of the math is shown, so you can check it. It is the same return-on-investment thinking behind our <a href="/services/seo-consulting-services/">SEO consulting</a> work — and it pairs with the <a href="/tools/ai-citation-score/">AI citation score</a> when you also want to check whether AI answers will cite you. See all <a href="/tools/">free SEO tools</a>.<!-- /cms --></p>
+
+    <div class="form-card reveal" style="text-align:left">
+      <div class="tool-actions mode-toggle" id="roi-mode-toggle" role="group" aria-label="Calculator mode">
+        <span class="mode-pill" aria-hidden="true"></span>
+        <button class="btn mode-btn is-active" type="button" id="roi-mode-new">New site</button>
+        <button class="btn mode-btn" type="button" id="roi-mode-existing">Existing site</button>
+      </div>
+      <div id="roi-new-fields">
+        <label class="tool-field" for="roi-kw-count">How many keywords do you want to target?</label>
+        <p class="field-tip">How many keyword groups you plan to target. Pick a number you can realistically cover with pages and content.</p>
+        <select id="roi-kw-count" aria-label="Keywords to target">
+          <option value="5">5 keywords</option>
+          <option value="10">10 keywords</option>
+          <option value="25" selected>25 keywords</option>
+          <option value="50">50 keywords</option>
+          <option value="100">100 keywords</option>
+        </select>
+        <label class="tool-field" for="roi-position">Target position</label>
+        <p class="field-tip">Where you aim to rank. The table below shows the average share of clicks each position gets (Backlinko, about 4 million results).</p>
+        <select id="roi-position" aria-label="Target position">
+          <option value="1" selected>Position 1</option>
+          <option value="2">Position 2</option>
+          <option value="3">Position 3</option>
+          <option value="4">Position 4</option>
+          <option value="5">Position 5</option>
+          <option value="6">Position 6</option>
+          <option value="7">Position 7</option>
+          <option value="8">Position 8</option>
+          <option value="9">Position 9</option>
+          <option value="10">Position 10</option>
+        </select>
+        <table class="ctr-table" aria-label="Average organic click-through rate by position">
+          <tr><th>Position</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
+          <tr><td>CTR</td><td>27.6%</td><td>15.8%</td><td>11.0%</td><td>8.4%</td><td>6.3%</td><td>4.9%</td><td>3.9%</td><td>3.3%</td><td>2.7%</td><td>2.4%</td></tr>
+        </table>
+        <p class="field-tip">Average organic click-through rate by position — Backlinko's analysis of about 4 million Google search results (updated April 2025). Averages across all query types, before AI Overviews — your own Search Console data beats any benchmark.</p>
+        <label class="tool-field" for="roi-ncr">Conversion rate</label>
+        <p class="field-tip">Share of visitors who become a lead or order. Find it in GA4 or your store: conversions ÷ visitors × 100.</p>
+        <select id="roi-ncr" aria-label="Conversion rate">
+          <option value="0.5">0.5%</option>
+          <option value="1">1%</option>
+          <option value="2" selected>2%</option>
+          <option value="3">3%</option>
+          <option value="5">5%</option>
+        </select>
+        <label class="tool-field" for="roi-naov">Average order value</label>
+        <p class="field-tip">Average value of one order or lead. Find it in your store or CRM: total revenue ÷ number of orders.</p>
+        <select id="roi-naov" aria-label="Average order value">
+          <option value="50">$50</option>
+          <option value="100" selected>$100</option>
+          <option value="250">$250</option>
+          <option value="500">$500</option>
+          <option value="1000">$1,000</option>
+          <option value="5000">$5,000</option>
+        </select>
+        <label class="tool-field" for="roi-ncost">Monthly SEO cost (optional)</label>
+        <p class="field-tip">What you pay for SEO each month — agency, tools, content. Pick “I don't know yet” to see revenue only, without ROI %.</p>
+        <select id="roi-ncost" aria-label="Monthly SEO cost">
+          <option value="" selected>I don't know yet</option>
+          <option value="500">$500 a month</option>
+          <option value="1000">$1,000 a month</option>
+          <option value="2000">$2,000 a month</option>
+          <option value="3000">$3,000 a month</option>
+          <option value="5000">$5,000 a month</option>
+          <option value="10000">$10,000 a month</option>
+        </select>
+        <label class="tool-field" for="roi-nmargin">Gross margin % (optional)</label>
+        <p class="field-tip">Gross margin is revenue minus the cost of delivering your product or service, as a percentage. Find it in your accounts. With it, ROI is shown on profit, not revenue.</p>
+        <select id="roi-nmargin" aria-label="Gross margin percent">
+          <option value="" selected>No margin entered</option>
+          <option value="25">25%</option>
+          <option value="40">40%</option>
+          <option value="50">50%</option>
+          <option value="75">75%</option>
+          <option value="100">100%</option>
+        </select>
+      </div>
+      <div id="roi-existing-fields" style="display:none">
+        <label class="tool-field" for="roi-visitors">Monthly organic visitors</label>
+        <p class="field-tip">Monthly sessions from organic search. Find it in GA4 → Reports → Traffic acquisition → Organic Search sessions.</p>
+        <select id="roi-visitors" aria-label="Monthly organic visitors">
+          <option value="500">500 visitors</option>
+          <option value="1000">1,000 visitors</option>
+          <option value="5000">5,000 visitors</option>
+          <option value="10000" selected>10,000 visitors</option>
+          <option value="25000">25,000 visitors</option>
+          <option value="50000">50,000 visitors</option>
+          <option value="100000">100,000+ visitors</option>
+        </select>
+        <label class="tool-field" for="roi-ecr">Conversion rate</label>
+        <p class="field-tip">Share of visitors who become a lead or order. Find it in GA4 or your store: conversions ÷ visitors × 100.</p>
+        <select id="roi-ecr" aria-label="Conversion rate">
+          <option value="0.5">0.5%</option>
+          <option value="1">1%</option>
+          <option value="2" selected>2%</option>
+          <option value="3">3%</option>
+          <option value="5">5%</option>
+        </select>
+        <label class="tool-field" for="roi-eaov">Average order value</label>
+        <p class="field-tip">Average value of one order or lead. Find it in your store or CRM: total revenue ÷ number of orders.</p>
+        <select id="roi-eaov" aria-label="Average order value">
+          <option value="50">$50</option>
+          <option value="100" selected>$100</option>
+          <option value="250">$250</option>
+          <option value="500">$500</option>
+          <option value="1000">$1,000</option>
+          <option value="5000">$5,000</option>
+        </select>
+        <label class="tool-field" for="roi-growth">Expected traffic growth: <span id="roi-growth-val">50%</span></label>
+        <p class="field-tip">How much you expect organic traffic to grow. 25% is cautious, 100% doubles it — pick what your budget and competition allow.</p>
+        <input type="range" id="roi-growth" min="0" max="200" step="25" value="50" aria-label="Expected traffic growth percent">
+        <label class="tool-field" for="roi-ecost">Monthly SEO cost (optional)</label>
+        <p class="field-tip">What you pay for SEO each month — agency, tools, content. Pick “I don't know yet” to see revenue only, without ROI %.</p>
+        <select id="roi-ecost" aria-label="Monthly SEO cost">
+          <option value="" selected>I don't know yet</option>
+          <option value="500">$500 a month</option>
+          <option value="1000">$1,000 a month</option>
+          <option value="2000">$2,000 a month</option>
+          <option value="3000">$3,000 a month</option>
+          <option value="5000">$5,000 a month</option>
+          <option value="10000">$10,000 a month</option>
+        </select>
+        <label class="tool-field" for="roi-emargin">Gross margin % (optional)</label>
+        <p class="field-tip">Gross margin is revenue minus the cost of delivering your product or service, as a percentage. Find it in your accounts. With it, ROI is shown on profit, not revenue.</p>
+        <select id="roi-emargin" aria-label="Gross margin percent">
+          <option value="" selected>No margin entered</option>
+          <option value="25">25%</option>
+          <option value="40">40%</option>
+          <option value="50">50%</option>
+          <option value="75">75%</option>
+          <option value="100">100%</option>
+        </select>
+      </div>
+      <div class="tool-actions">
+        <button class="btn btn-solid" type="button" id="roi-calc">Calculate ROI</button>
+        <button class="btn btn-outline-d" type="button" id="roi-example">Try an example</button>
+      </div>
+      <p class="tool-msg" id="roi-msg" role="status"></p>
+      <div id="roi-results" style="display:none">
+        <div class="roi-row"><span class="roi-label">Current monthly revenue</span><span class="roi-value" id="roi-cur-rev">–</span></div>
+        <div class="roi-row"><span class="roi-label">Projected visits / month</span><span class="roi-value" id="roi-proj-visits">–</span></div>
+        <div class="roi-row"><span class="roi-label">Projected conversions / month</span><span class="roi-value" id="roi-proj-conv">–</span></div>
+        <div class="roi-row"><span class="roi-label">Projected revenue / month</span><span class="roi-value" id="roi-proj-rev">–</span></div>
+        <div class="roi-row"><span class="roi-label">Projected revenue / year</span><span class="roi-value" id="roi-proj-year">–</span></div>
+        <div class="roi-row"><span class="roi-label">Extra revenue / month</span><span class="roi-value" id="roi-extra-month">–</span></div>
+        <div class="roi-row"><span class="roi-label">Extra revenue / year</span><span class="roi-value" id="roi-extra-year">–</span></div>
+        <div class="roi-row"><span class="roi-label">Monthly ROI % (at full projection)</span><span class="roi-value" id="roi-pct-month">–</span></div>
+        <div class="roi-row"><span class="roi-label">Year-1 ROI % (12-month ramp)</span><span class="roi-value" id="roi-pct-year">–</span></div>
+        <div class="roi-row"><span class="roi-label">Break-even month</span><span class="roi-value" id="roi-breakeven">–</span></div>
+        <h3 style="margin-top:28px">How the numbers work</h3>
+        <div class="tool-output" id="roi-steps"></div>
+        <p class="tool-note" id="roi-cost-note" style="display:none">Add a monthly SEO cost to see ROI % and break-even — revenue is shown without it.</p>
+        <div class="tool-actions">
+          <button class="btn btn-solid" type="button" id="roi-copy">Copy report</button>
+          <button class="btn btn-outline-d" type="button" id="roi-download">Download .txt</button>
+        </div>
+        <p class="tool-note"><!-- cms:t:note_text -->This is a forecast from the numbers you picked, not a measurement or a guarantee. SEO results vary by competition, budget, and starting position — no tool can promise a return.<!-- /cms --></p>
+      </div>
+    </div>
+
+    <h2 class="section-title reveal" style="margin-top:64px"><!-- cms:s:how_title -->How to use it<!-- /cms --></h2>
+    <p class="reveal"><!-- cms:t:how_text -->1. Pick New site (you are starting from scratch) or Existing site (you already get organic traffic). 2. Choose a value from each dropdown — each field has a short note saying what the number is and where to find it. 3. Click Calculate ROI. You get current and projected revenue, extra revenue, ROI %, and a break-even month — with every step shown.<!-- /cms --></p>
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+        
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <div class="qa-sec">
+    <h2 class="section-title reveal" style="margin-top:64px">How do you calculate SEO ROI?</h2>
+    <p class="reveal">Take the extra revenue SEO brings in, subtract what SEO costs, divide by the cost, and multiply by 100. In symbols: (extra revenue − SEO cost) ÷ SEO cost × 100. This calculator does that for you from your own traffic or keyword numbers.</p>
+    <h2 class="section-title reveal" style="margin-top:64px">What is a good SEO ROI?</h2>
+    <p class="reveal">It depends on your industry. First Page Sage&#x27;s published client data shows 3-year averages from 317% for eCommerce to 702% for B2B SaaS and 1,389% for real estate — and 748% for its thought-leadership SEO tier. Those are one agency&#x27;s client averages, not a market median, so use them as a rough guide and judge your own campaign on your own numbers.</p>
+    <h2 class="section-title reveal" style="margin-top:64px">How long does SEO take to pay for itself?</h2>
+    <p class="reveal">Break-even often lands around month 4–7 for a well-run campaign, though it varies widely — First Page Sage&#x27;s industry data runs from 5 months (construction) to 14 months (legal services). Meaningful ROI usually takes 6–18 months. This calculator estimates your break-even month from your own numbers using a 12-month ramp; it is an estimate, not a promise.</p>
+    <h2 class="section-title reveal" style="margin-top:64px">Is SEO worth it?</h2>
+    <p class="reveal">It depends on your numbers: if the extra revenue from organic traffic comfortably covers the cost over a year, it usually is — especially because organic traffic keeps working after you stop paying per click. Run your own figures through this calculator, and compare with what the same budget would buy in paid ads.</p>
+    <h2 class="section-title reveal" style="margin-top:64px">Is SEO better than PPC?</h2>
+    <p class="reveal">For the long term, usually yes: SEO keeps bringing traffic after you stop paying, while PPC stops the moment you stop spending — First Page Sage&#x27;s data puts B2B SEO at 748% over three years against 36% for B2B PPC over a comparable window. PPC still wins for speed and testing. Most businesses run both: PPC for fast results, SEO for compounding returns.</p>
+    </div>
+
+        <h2 class="section-title reveal" style="margin-top:64px"><!-- cms:s:method_title -->How this tool works<!-- /cms --></h2>
+    <p class="reveal"><!-- cms:t:method_text -->The calculator runs entirely in your browser. New site mode multiplies your keyword count by 1,000 average monthly searches per keyword (a fixed assumption), then by the click-through rate for your target position (Backlinko's published curve), then by conversion rate and order value. Existing site mode multiplies your visitors by conversion rate and order value, then grows the traffic by the percentage you pick. ROI % is (extra revenue − cost) ÷ cost × 100, on profit when you enter a gross margin. Break-even uses a 12-month ramp: revenue builds gradually from current to projected, and the first month cumulative extra profit covers cumulative cost is the break-even month. Nothing is sent to a server.<!-- /cms --></p>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How do I use the SEO ROI calculator?</summary><p>Pick New site or Existing site, choose a value from each dropdown, and click Calculate ROI. You get current and projected revenue, ROI %, and a break-even month — plus every step of the math, so you can check it.</p></details><details class="faq-item"><summary>How do you calculate SEO ROI?</summary><p>Take the extra revenue SEO brings in, subtract what SEO costs, divide by the cost, and multiply by 100. In symbols: (extra revenue − SEO cost) ÷ SEO cost × 100. This calculator does that for you from your own traffic or keyword numbers.</p></details><details class="faq-item"><summary>What is the SEO ROI formula?</summary><p>ROI % = (revenue from SEO − cost of SEO) ÷ cost of SEO × 100. Use extra revenue — the revenue SEO adds on top of what you already earn — not total revenue. If you know your gross margin, apply it first so ROI reflects profit, not just sales.</p></details><details class="faq-item"><summary>What is a good SEO ROI?</summary><p>It depends on your industry. First Page Sage&#x27;s published client data shows 3-year averages from 317% for eCommerce to 702% for B2B SaaS and 1,389% for real estate — and 748% for its thought-leadership SEO tier. Those are one agency&#x27;s client averages, not a market median, so use them as a rough guide and judge your own campaign on your own numbers.</p></details><details class="faq-item"><summary>How long does SEO take to pay for itself?</summary><p>Break-even often lands around month 4–7 for a well-run campaign, though it varies widely — First Page Sage&#x27;s industry data runs from 5 months (construction) to 14 months (legal services). Meaningful ROI usually takes 6–18 months. This calculator estimates your break-even month from your own numbers using a 12-month ramp; it is an estimate, not a promise.</p></details><details class="faq-item"><summary>Is SEO worth it?</summary><p>It depends on your numbers: if the extra revenue from organic traffic comfortably covers the cost over a year, it usually is — especially because organic traffic keeps working after you stop paying per click. Run your own figures through this calculator, and compare with what the same budget would buy in paid ads.</p></details><details class="faq-item"><summary>How do I track SEO revenue in GA4?</summary><p>In GA4, use the Traffic acquisition report filtered to Organic Search, and set up conversions with a value — ecommerce revenue or a value per lead. Tie revenue to the organic channel, not to all traffic, and compare against the period before SEO work started.</p></details><details class="faq-item"><summary>What should I include in SEO costs?</summary><p>Include everything SEO costs you: agency fees or staff time, tools, and content production. Do not include unrelated marketing spend. Undercounting costs inflates ROI — if you leave out team time, the return looks bigger than it is.</p></details><details class="faq-item"><summary>Is SEO better than PPC?</summary><p>For the long term, usually yes: SEO keeps bringing traffic after you stop paying, while PPC stops the moment you stop spending — First Page Sage&#x27;s data puts B2B SEO at 748% over three years against 36% for B2B PPC over a comparable window. PPC still wins for speed and testing. Most businesses run both: PPC for fast results, SEO for compounding returns.</p></details><details class="faq-item"><summary>Is my input sent to a server?</summary><p>No. The calculation runs entirely in your browser. Nothing you pick leaves your device.</p></details></div>
+    <p class="reveal" style="margin-top:40px">Also check whether AI answers will cite your content with the <a href="/tools/ai-citation-score/">AI citation score</a>, or plan the wider work with our <a href="/services/seo-consulting-services/">SEO consulting</a> — browse all <a href="/tools/">free SEO tools</a>.</p>
+    <div class="other-tools">
+    <h2 class="section-title reveal" style="margin-top:64px">Check our other tools as well</h2>
+    <ul class="other-tools-list reveal">
+      <li><a href="/tools/faq-schema-generator/">Free FAQ Schema Generator</a> — Turn questions and answers into valid FAQPage JSON-LD.</li>
+      <li><a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a> — Turn one keyword into the questions people ask AI search.</li>
+      <li><a href="/tools/ai-citation-score/">AI Citation Score</a> — Check whether your content has the signals AI answers cite.</li>
+      <li><a href="/tools/voice-search-checker/">Free Voice Search Checker</a> — Check whether your content is written for voice search.</li>
+      <li><a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a> — Check title and description length, width, and the Google preview.</li>
+      <li><a href="/tools/ai-crawler-checker/">Free AI Crawler Checker</a> — Check whether AI crawlers can reach your site.</li>
+      <li><a href="/tools/llms-txt-generator/">Free llms.txt Generator</a> — Generate an llms.txt file for your site.</li>
+      <li><a href="/tools/ai-overview-readiness-checker/">Free AI Overview Readiness Checker</a> — Check whether your content is structured for Google AI Overviews.</li>
+      </ul>
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </div>
+</section>
+<div class="band" style="padding-bottom:24px">
+  <section class="cta-band">
+    <h2 class="reveal"><!-- cms:s:cta_title -->Numbers tell the story — want us to turn your SEO into revenue you can measure?<!-- /cms --></h2>
+    <a class="btn btn-outline-w reveal" href="/contact/"><!-- cms:s:cta_button -->Get Revenue-Focused SEO<!-- /cms --></a>
+    <hr class="cta-divider">
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
+          <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
+          <div class="social">
+<!-- cms:list:site.social -->
+<template>
+<a href="{{url}}" aria-label="{{label}}">{{{icon}}}</a>
+</template><a href="https://www.facebook.com/facebook" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7z"/></svg></a>
+<a href="https://twitter.com" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 4h2.6l-5.7 6.6L21.3 20h-5.3l-4.1-5.4L7.1 20H4.5l6.1-7L4 4h5.4l3.7 4.9zm-.9 14.4h1.4L8.6 5.5H7.1z"/></svg></a>
+<a href="https://www.instagram.com/instagram/" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.youtube.com/youtube" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.5 12 5.5 12 5.5s-6 0-7.9.6A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.6 7.9.6 7.9.6s6 0 7.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.4 12 31 31 0 0 0 22 8.2zM10 15V9l5.2 3z"/></svg></a><!-- /cms -->
+</div>
+        </div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h3>
+<!-- cms:list:site.footer_col1 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/">Home</a>
+<a href="/about-us/">About Us</a>
+<a href="/services/">Services</a><!-- /cms -->
+</div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
+<!-- cms:list:site.footer_col2 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/tools/">Free SEO Tools</a>
+<a href="/tools/faq-schema-generator/">FAQ Schema Generator</a>
+<a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a>
+<a href="/tools/ai-citation-score/">AI Citation Score</a>
+<a href="/tools/voice-search-checker/">Voice Search Checker</a>
+<a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a>
+<a href="/tools/ai-crawler-checker/">AI Crawler Checker</a>
+<a href="/tools/llms-txt-generator/">llms.txt Generator</a>
+<a href="/tools/ai-overview-readiness-checker/">AI Overview Readiness Checker</a>
+<a href="/tools/seo-roi-calculator/">SEO ROI Calculator</a>
+<a href="/blog/">Blog</a>
+<a href="/contact/">Contact</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/terms-of-service/">Terms of Service</a>
+<a href="/cookie-policy/">Cookie Policy</a><!-- /cms -->
+</div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
+<!-- cms:list:site.footer_col3 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/services/seo-consulting-services/">SEO Consulting Services for Growth</a>
+<a href="/services/technical-seo-services/">Technical SEO Services &amp; Audits</a>
+<a href="/services/enterprise-seo-services-for-large-sites/">Enterprise SEO Services for Large Sites</a>
+<a href="/services/local-seo-services/">Local SEO Services for Businesses</a>
+<a href="/services/ecommerce-seo-services/">Ecommerce SEO Services That Convert</a>
+<a href="/services/b2b-seo-services/">B2B SEO Services &amp; Consulting</a><!-- /cms -->
+</div>
+      </div>
+      <div class="footer-bottom">
+        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <div class="footer-contact">
+<!-- cms:list:site.contact_info -->
+<template>
+<span class="fc-item"><span class="fc-label">{{label}}:</span> <a href="{{href}}">{{text}}</a></span>
+</template><span class="fc-item"><span class="fc-label">Email:</span> <a href="mailto:vishesh@vitalrankdigital.com">vishesh@vitalrankdigital.com</a></span><!-- /cms -->
+        </div>
+      </div>
+    </footer>
+  </section>
+</div>
+<script src="/script.js"></script>
+<script>
+(function () {
+  var CTR = {1: 27.6, 2: 15.8, 3: 11.0, 4: 8.4, 5: 6.3, 6: 4.9, 7: 3.9, 8: 3.3, 9: 2.7, 10: 2.4};
+  var AVG_VOLUME = 1000; // fixed assumption: average monthly searches per keyword (new site mode)
+  var mode = 'new';
+  var lastReport = '';
+  var modeNewBtn = document.getElementById('roi-mode-new');
+  var modeExistingBtn = document.getElementById('roi-mode-existing');
+  var newFields = document.getElementById('roi-new-fields');
+  var existingFields = document.getElementById('roi-existing-fields');
+  var kwCountEl = document.getElementById('roi-kw-count');
+  var posEl = document.getElementById('roi-position');
+  var ncrEl = document.getElementById('roi-ncr');
+  var naovEl = document.getElementById('roi-naov');
+  var ncostEl = document.getElementById('roi-ncost');
+  var nmarginEl = document.getElementById('roi-nmargin');
+  var visitorsEl = document.getElementById('roi-visitors');
+  var ecrEl = document.getElementById('roi-ecr');
+  var eaovEl = document.getElementById('roi-eaov');
+  var growthEl = document.getElementById('roi-growth');
+  var growthValEl = document.getElementById('roi-growth-val');
+  var ecostEl = document.getElementById('roi-ecost');
+  var emarginEl = document.getElementById('roi-emargin');
+  var msgEl = document.getElementById('roi-msg');
+  var resultsEl = document.getElementById('roi-results');
+  var stepsEl = document.getElementById('roi-steps');
+  var costNoteEl = document.getElementById('roi-cost-note');
+  var curRevEl = document.getElementById('roi-cur-rev');
+  var projVisitsEl = document.getElementById('roi-proj-visits');
+  var projConvEl = document.getElementById('roi-proj-conv');
+  var projRevEl = document.getElementById('roi-proj-rev');
+  var projYearEl = document.getElementById('roi-proj-year');
+  var extraMonthEl = document.getElementById('roi-extra-month');
+  var extraYearEl = document.getElementById('roi-extra-year');
+  var pctMonthEl = document.getElementById('roi-pct-month');
+  var pctYearEl = document.getElementById('roi-pct-year');
+  var breakevenEl = document.getElementById('roi-breakeven');
+  function copiedFeedback(btn) {
+    if (typeof btn === 'string') { btn = document.getElementById(btn); }
+    if (!btn) { return; }
+    var label = btn.textContent;
+    btn.textContent = 'Copied \u2713';
+    if (btn.className.indexOf('is-copied') === -1) { btn.className += ' is-copied'; }
+    setTimeout(function () { btn.textContent = label; btn.className = btn.className.replace(' is-copied', ''); }, 2000);
+  }
+  function showMsg(text, ok) {
+    msgEl.textContent = text;
+    msgEl.style.color = ok ? '#1a7f37' : '#b3261e';
+  }
+  function reducedMotion() {
+    return (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+  /* Result count-up: tween a result value from 0 to its final text. The final
+     value is never changed — only how it is displayed. Reduced motion (or no
+     requestAnimationFrame) shows the final value immediately. A per-element
+     run token stops an older tween overwriting a newer calculation. */
+  function tweenText(el, finalText) {
+    var m = /^([^0-9]*)([0-9][0-9,]*(?:\.[0-9]+)?)([\s\S]*)$/.exec(finalText);
+    if (!m || typeof requestAnimationFrame !== 'function' || reducedMotion()) {
+      el.textContent = finalText;
+      return;
+    }
+    var pre = m[1], num = parseFloat(m[2].replace(/,/g, '')), suf = m[3];
+    var isPct = suf.charAt(0) === '%';
+    var isMoney = pre.indexOf('$') !== -1;
+    var run = (el._tweenRun || 0) + 1;
+    el._tweenRun = run;
+    var t0 = null, dur = 700;
+    function fmt(v) {
+      if (isMoney) { return '$' + Math.round(v).toLocaleString('en-US'); }
+      if (isPct) { return (Math.round(v * 10) / 10) + '%'; }
+      return Math.round(v).toLocaleString('en-US');
+    }
+    function tick(ts) {
+      if (el._tweenRun !== run) { return; }
+      if (t0 === null) { t0 = ts; }
+      var k = Math.min((ts - t0) / dur, 1), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = pre + fmt(num * e) + suf;
+      if (k < 1) { requestAnimationFrame(tick); } else { el.textContent = finalText; }
+    }
+    requestAnimationFrame(tick);
+  }
+  function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+  function whole(n) { return Math.round(n).toLocaleString('en-US'); }
+  function pct1(n) { return (Math.round(n * 10) / 10) + '%'; }
+  function selNum(el) { var v = parseFloat(el.value); return isFinite(v) ? v : NaN; }
+  function optNum(el) { return el.value === '' ? NaN : selNum(el); }
+  var modeToggleEl = document.getElementById('roi-mode-toggle');
+  function setMode(m) {
+    mode = m;
+    newFields.style.display = m === 'new' ? 'block' : 'none';
+    existingFields.style.display = m === 'existing' ? 'block' : 'none';
+    modeToggleEl.className = 'tool-actions mode-toggle' + (m === 'existing' ? ' mode-existing' : '');
+    modeNewBtn.className = 'btn mode-btn' + (m === 'new' ? ' is-active' : '');
+    modeExistingBtn.className = 'btn mode-btn' + (m === 'existing' ? ' is-active' : '');
+    resultsEl.style.display = 'none';
+    msgEl.textContent = '';
+  }
+  function syncGrowth() {
+    var g = parseFloat(growthEl.value);
+    if (!isFinite(g)) { g = 50; }
+    growthValEl.textContent = Math.round(g) + '%';
+    return g;
+  }
+  function calc() {
+    var growth = syncGrowth();
+    var kwCount, volume, pos, cr, aov, cost, margin, visitors;
+    var costKnown, marginKnown;
+    if (mode === 'new') {
+      kwCount = selNum(kwCountEl); volume = AVG_VOLUME; pos = parseInt(posEl.value, 10);
+      cr = selNum(ncrEl); aov = selNum(naovEl);
+      cost = optNum(ncostEl); margin = optNum(nmarginEl);
+    } else {
+      visitors = selNum(visitorsEl); cr = selNum(ecrEl); aov = selNum(eaovEl);
+      cost = optNum(ecostEl); margin = optNum(emarginEl);
+    }
+    costKnown = isFinite(cost); marginKnown = isFinite(margin);
+    var ok = isFinite(cr) && cr > 0 && cr <= 100 && isFinite(aov) && aov > 0
+      && (!costKnown || cost >= 0) && (!marginKnown || (margin >= 0 && margin <= 100));
+    if (mode === 'new') {
+      ok = ok && isFinite(kwCount) && kwCount > 0 && pos >= 1 && pos <= 10;
+    } else {
+      ok = ok && isFinite(visitors) && visitors > 0 && isFinite(growth) && growth >= 0 && growth <= 200;
+    }
+    if (!ok) {
+      showMsg('Pick a value for every field — every dropdown needs a choice.', false);
+      resultsEl.style.display = 'none';
+      return;
+    }
+    var curRev, projVisits, projConv, projRev, extra, steps = [];
+    if (mode === 'new') {
+      var totalVol = kwCount * volume;
+      projVisits = Math.round(totalVol * CTR[pos] / 100);
+      projConv = Math.round(projVisits * cr / 100);
+      projRev = projConv * aov;
+      curRev = 0; extra = projRev;
+      steps.push('New site mode: ' + whole(kwCount) + ' keywords × ' + whole(volume) + ' searches = ' + whole(totalVol) + ' searches a month.');
+      steps.push('Position ' + pos + ' takes about ' + CTR[pos] + '% of clicks (Backlinko): ' + whole(totalVol) + ' × ' + CTR[pos] + '% = ' + whole(projVisits) + ' visits.');
+      steps.push(whole(projVisits) + ' visits × ' + cr + '% conversion = ' + whole(projConv) + ' conversions.');
+      steps.push(whole(projConv) + ' conversions × ' + money(aov) + ' = ' + money(projRev) + ' revenue a month.');
+      steps.push('Extra revenue: ' + money(projRev) + ' − $0 (new keywords) = ' + money(extra) + ' a month, ' + money(extra * 12) + ' a year.');
+    } else {
+      curRev = visitors * cr / 100 * aov;
+      projVisits = Math.round(visitors * (1 + growth / 100));
+      projConv = Math.round(projVisits * cr / 100);
+      projRev = projConv * aov;
+      extra = projRev - curRev;
+      steps.push('Existing site mode: ' + whole(visitors) + ' visitors × ' + cr + '% conversion = ' + whole(visitors * cr / 100) + ' conversions × ' + money(aov) + ' = ' + money(curRev) + ' revenue a month today.');
+      steps.push('At +' + Math.round(growth) + '% growth: ' + whole(projVisits) + ' visits × ' + cr + '% = ' + whole(projConv) + ' conversions × ' + money(aov) + ' = ' + money(projRev) + ' revenue a month.');
+      steps.push('Extra revenue: ' + money(projRev) + ' − ' + money(curRev) + ' = ' + money(extra) + ' a month, ' + money(extra * 12) + ' a year.');
+      if (visitors >= 100000) { steps.push('Note: 100,000+ visitors is counted as 100,000.'); }
+    }
+    var extraProfit = marginKnown ? extra * margin / 100 : extra;
+    if (marginKnown) { steps.push('With a ' + margin + '% gross margin, extra profit is ' + money(extraProfit) + ' a month. ROI below is on profit, not revenue.'); }
+    var roiMonth = null, roiYear = null, breakeven = null;
+    if (costKnown) {
+      roiMonth = (extraProfit - cost) / cost * 100;
+      var year1Extra = extraProfit * 6.5;
+      var year1Cost = cost * 12;
+      roiYear = (year1Extra - year1Cost) / year1Cost * 100;
+      steps.push('Monthly ROI: (' + money(extraProfit) + ' − ' + money(cost) + ') ÷ ' + money(cost) + ' × 100 = ' + pct1(roiMonth) + '.');
+      steps.push('Year-1 ROI (12-month ramp): (' + money(year1Extra) + ' − ' + money(year1Cost) + ') ÷ ' + money(year1Cost) + ' × 100 = ' + pct1(roiYear) + '.');
+      if (extraProfit <= 0) { breakeven = 'No break-even at these numbers'; }
+      else {
+        var m, found = false;
+        for (m = 1; m <= 24; m++) {
+          var cumProfit = extraProfit * m * (m + 1) / 24;
+          if (cumProfit >= m * cost) { breakeven = 'Month ' + m; found = true; break; }
+        }
+        if (!found) { breakeven = 'Beyond 24 months'; }
+      }
+      steps.push('Break-even: ' + breakeven + ' — the first month cumulative extra profit covers cumulative cost, on a 12-month ramp.');
+    } else {
+      steps.push('No monthly SEO cost entered, so ROI % and break-even are not shown — add a cost to see them.');
+    }
+    steps.push('Assumptions: Assumes 1,000 average monthly searches per keyword; CTR from Backlinko (about 4 million Google results); traffic ramps linearly over 12 months; this is a forecast, not a guarantee.');
+    tweenText(curRevEl, money(curRev));
+    tweenText(projVisitsEl, whole(projVisits));
+    tweenText(projConvEl, whole(projConv));
+    tweenText(projRevEl, money(projRev));
+    tweenText(projYearEl, money(projRev * 12));
+    tweenText(extraMonthEl, money(extra));
+    tweenText(extraYearEl, money(extra * 12));
+    tweenText(pctMonthEl, costKnown ? pct1(roiMonth) : '—');
+    tweenText(pctYearEl, costKnown ? pct1(roiYear) : '—');
+    tweenText(breakevenEl, costKnown ? breakeven : '—');
+    costNoteEl.style.display = costKnown ? 'none' : 'block';
+    stepsEl.innerHTML = '';
+    steps.forEach(function (s) { var p = document.createElement('p'); p.textContent = s; stepsEl.appendChild(p); });
+    resultsEl.style.display = 'block';
+    showMsg('Forecast ready — every step is shown below.', true);
+    var lines = ['SEO ROI Calculator — forecast', 'Mode: ' + (mode === 'new' ? 'New site' : 'Existing site')];
+    if (mode === 'new') {
+      lines.push('Keywords to target: ' + whole(kwCount) + ' | Avg. search volume per keyword: ' + whole(volume) + ' (fixed assumption) | Target position: ' + pos + ' (CTR ' + CTR[pos] + '%)');
+    } else {
+      lines.push('Monthly organic visitors: ' + whole(visitors) + ' | Expected traffic growth: +' + Math.round(growth) + '%');
+    }
+    lines.push('Conversion rate: ' + cr + '% | Average order value: ' + money(aov) + ' | Monthly SEO cost: ' + (costKnown ? money(cost) : 'not entered') + ' | Gross margin: ' + (marginKnown ? margin + '%' : 'not entered'));
+    lines.push('Current monthly revenue: ' + money(curRev));
+    lines.push('Projected visits / month: ' + whole(projVisits) + ' | Projected conversions / month: ' + whole(projConv));
+    lines.push('Projected revenue: ' + money(projRev) + ' / month, ' + money(projRev * 12) + ' / year');
+    lines.push('Extra revenue: ' + money(extra) + ' / month, ' + money(extra * 12) + ' / year');
+    lines.push('Monthly ROI %: ' + (costKnown ? pct1(roiMonth) : 'not shown — no cost entered'));
+    lines.push('Year-1 ROI %: ' + (costKnown ? pct1(roiYear) : 'not shown — no cost entered'));
+    lines.push('Break-even month: ' + (costKnown ? breakeven : 'not shown — no cost entered'));
+    lines.push('');
+    lines.push('How the numbers work:');
+    steps.forEach(function (s) { lines.push('- ' + s); });
+    lines.push('');
+    lines.push('This is a forecast from the numbers you picked, not a measurement or a guarantee. SEO results vary by competition, budget, and starting position — no tool can promise a return.');
+    lastReport = lines.join('\n');
+  }
+  function example() {
+    if (mode === 'new') {
+      kwCountEl.value = '25'; posEl.value = '1';
+      ncrEl.value = '2'; naovEl.value = '100'; ncostEl.value = '2000'; nmarginEl.value = '50';
+    } else {
+      visitorsEl.value = '10000'; ecrEl.value = '2'; eaovEl.value = '100';
+      growthEl.value = '100'; syncGrowth(); ecostEl.value = '2000'; emarginEl.value = '50';
+    }
+    calc();
+  }
+  modeNewBtn.addEventListener('click', function () { setMode('new'); });
+  modeExistingBtn.addEventListener('click', function () { setMode('existing'); });
+  growthEl.addEventListener('input', function () { syncGrowth(); });
+  document.getElementById('roi-calc').addEventListener('click', calc);
+  document.getElementById('roi-example').addEventListener('click', example);
+  document.getElementById('roi-copy').addEventListener('click', function () {
+    function done() { showMsg('Report copied.', true); copiedFeedback('roi-copy'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastReport).then(done, function () { showMsg('Copy was blocked by the browser — select the report and copy it manually.', false); });
+    } else { showMsg('Copy is not available in this browser — select the report and copy it manually.', false); }
+  });
+  document.getElementById('roi-download').addEventListener('click', function () {
+    var blob = new Blob([lastReport], { type: 'text/plain' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'seo-roi-calculator.txt';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  });
+})();
+</script>
+</body>
+</html>

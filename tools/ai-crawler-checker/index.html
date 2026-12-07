@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free AI Crawler Checker | VitalRank</title>
+<meta name="description" content="Free AI crawler checker: see whether GPTBot, ChatGPT, Perplexity, Claude, and Google AI crawlers can access your site. Checks robots.txt, no sign-up.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.vitalrankdigital.com/#organization",
+      "name": "VitalRank",
+      "url": "https://www.vitalrankdigital.com/",
+      "description": "AI-Driven SEO & Digital Services",
+      "logo": "https://www.vitalrankdigital.com/assets/logo.svg",
+      "contactPoint": {
+        "email": "vishesh@vitalrankdigital.com",
+        "@type": "ContactPoint",
+        "contactType": "customer service"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.vitalrankdigital.com/tools/ai-crawler-checker/#webpage",
+      "url": "https://www.vitalrankdigital.com/tools/ai-crawler-checker/",
+      "name": "Free AI Crawler Checker | VitalRank",
+      "isPartOf": {
+        "@id": "https://www.vitalrankdigital.com/#organization"
+      },
+      "description": "Free AI crawler checker: see whether GPTBot, ChatGPT, Perplexity, Claude, and Google AI crawlers can access your site. Checks robots.txt, no sign-up."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.vitalrankdigital.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free SEO Tools",
+          "item": "https://www.vitalrankdigital.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Free AI Crawler Checker",
+          "item": "https://www.vitalrankdigital.com/tools/ai-crawler-checker/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.vitalrankdigital.com/tools/ai-crawler-checker/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I use the AI crawler checker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter your domain or a page URL and click Check robots.txt. You get one row per AI crawler \u2014 allowed or blocked \u2014 plus the raw robots.txt. If the fetch is blocked, paste your robots.txt into the box and click Check pasted robots.txt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ChatGPT crawl my website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if your robots.txt allows its crawlers. ChatGPT search uses OAI-SearchBot to find pages and ChatGPT-User to visit them when someone asks \u2014 if either is blocked, ChatGPT cannot read or cite your pages. Check both rows above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I allow OAI-SearchBot in robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add a group for it in your robots.txt \u2014 'User-agent: OAI-SearchBot' on one line and 'Allow: /' on the next. That allows it to fetch your whole site. Add the same for ChatGPT-User if you want ChatGPT to visit pages when users ask."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can this tool check if ChatGPT mentions my brand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No \u2014 that needs live checks against ChatGPT itself, which no free browser tool can do. This tool checks the step before that: whether ChatGPT's crawlers can reach your site at all."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does \"blocked\" mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Disallow rule in your robots.txt tells that crawler not to fetch your pages. Blocking OAI-SearchBot, for example, means ChatGPT search cannot cite your site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my site has no robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Then every crawler is allowed by default. The tool says so and shows all seven crawlers as allowed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my URL sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The check runs entirely in your browser \u2014 the fetch goes directly from your browser to the site, and nothing is stored."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.vitalrankdigital.com/tools/ai-crawler-checker/#tool",
+      "name": "Free AI Crawler Checker",
+      "url": "https://www.vitalrankdigital.com/tools/ai-crawler-checker/",
+      "applicationCategory": "SEO",
+      "operatingSystem": "Web browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.vitalrankdigital.com/#organization"
+      }
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://www.vitalrankdigital.com/tools/ai-crawler-checker/">
+<meta property="og:title" content="Free AI Crawler Checker | VitalRank">
+<meta property="og:description" content="Free AI crawler checker — can GPTBot, ChatGPT, and Perplexity reach your site? Checks robots.txt in seconds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.vitalrankdigital.com/tools/ai-crawler-checker/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free AI Crawler Checker | VitalRank">
+<meta name="twitter:description" content="Free AI crawler checker — can GPTBot, ChatGPT, and Perplexity reach your site? Checks robots.txt in seconds.">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-bar">
+    <a class="logo" href="/" aria-label="VitalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="VitalRank" width="740" height="99"><!-- /cms --></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/"><!-- cms:s:site.nav_home -->Home<!-- /cms --></a>
+      <a href="/about-us/"><!-- cms:s:site.nav_about -->About<!-- /cms --></a>
+      <a href="/services/"><!-- cms:s:site.nav_services -->Services<!-- /cms --></a>
+      <a href="/tools/"><!-- cms:s:site.nav_tools -->Tools<!-- /cms --></a>
+      <a href="/blog/"><!-- cms:s:site.nav_blog -->Blog<!-- /cms --></a>
+      <a href="/contact/" class="nav-contact-link"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
+    </nav>
+    <a class="btn btn-outline-d" href="/contact/"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<section class="hero tall-dark tool-hero" style="min-height:72svh">
+  <div class="hero-inner">
+    <div class="container">
+      <div class="hero-center">
+        <h1><!-- cms:s:hero_title -->Free AI Crawler Checker<!-- /cms --></h1>
+        <p><!-- cms:t:hero_subtitle -->Check whether AI crawlers can access your site — free, in your browser.<!-- /cms --></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="label reveal"><!-- cms:s:tool_label -->Free tool<!-- /cms --></div>
+    <h2 class="section-title reveal"><!-- cms:s:tool_title -->Can AI crawlers reach your site?<!-- /cms --></h2>
+    <p class="lead reveal"><!-- cms:mi:intro_text -->Enter your domain or a page URL and this tool reads your robots.txt and reports, crawler by crawler, whether GPTBot, ChatGPT, Perplexity, Claude, and Google's AI crawlers are allowed or blocked. Crawler access is the first step — if OAI-SearchBot cannot fetch your pages, ChatGPT cannot read or cite them. If the site blocks direct reading, paste your robots.txt instead. It is the same crawler-access check we run in our <a href="/services/technical-seo-services/">technical SEO</a> audits, and it pairs with the <a href="/tools/llms-txt-generator/">llms.txt generator</a> once access is open. See all <a href="/tools/">free SEO tools</a>. Crawler access is only the first step — the rest of the playbook is in <a href="/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/">how to get cited by ChatGPT and Google AI Overviews</a>.<!-- /cms --></p>
+
+    <div class="form-card reveal" style="text-align:left">
+      <label class="tool-field" for="crawl-url">Your domain or page URL</label>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <input type="url" id="crawl-url" placeholder="https://example.com" aria-label="Domain or page URL" style="flex:1;min-width:220px">
+        <button class="btn btn-solid" type="button" id="crawl-fetch">Check robots.txt</button>
+      </div>
+      <p class="tool-msg" id="crawl-msg" role="status"></p>
+      <div id="crawl-results" style="display:none">
+        <div id="crawl-rows"></div>
+        <p class="serp-label">Raw robots.txt</p>
+        <pre class="tool-output" id="crawl-raw"></pre>
+      </div>
+      <label class="tool-field" for="crawl-paste" style="margin-top:32px">Or paste your robots.txt content</label>
+      <textarea id="crawl-paste" placeholder="User-agent: *&#10;Allow: /&#10;&#10;User-agent: GPTBot&#10;Disallow: /" aria-label="Paste your robots.txt content"></textarea>
+      <div class="tool-actions">
+        <button class="btn btn-outline-d" type="button" id="crawl-check-paste">Check pasted robots.txt</button>
+      </div>
+      <div class="tool-actions" id="crawl-out-actions" style="display:none">
+        <button class="btn btn-solid" type="button" id="crawl-copy">Copy report</button>
+        <button class="btn btn-outline-d" type="button" id="crawl-download">Download .txt</button>
+      </div>
+      <p class="tool-note"><!-- cms:t:note_text -->This checks robots.txt only. A site can also block crawlers with a firewall, Cloudflare rules, or a login — robots.txt is the public, checkable part. A crawler being allowed does not guarantee it will visit.<!-- /cms --></p>
+    </div>
+
+    <h2 class="section-title reveal" style="margin-top:64px"><!-- cms:s:how_title -->How to use it<!-- /cms --></h2>
+    <p class="reveal"><!-- cms:t:how_text -->1. Enter your domain or a page URL and click Check robots.txt. 2. You get one row per AI crawler — allowed or blocked — plus the raw robots.txt. 3. If the fetch is blocked, paste your robots.txt into the box and click Check pasted robots.txt.<!-- /cms --></p>
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+        
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <div class="qa-sec">
+    <h2 class="section-title reveal" style="margin-top:64px">Does ChatGPT crawl my website?</h2>
+    <p class="reveal">Only if your robots.txt allows its crawlers. ChatGPT search uses OAI-SearchBot to find pages and ChatGPT-User to visit them when someone asks — if either is blocked, ChatGPT cannot read or cite your pages. Check both rows above.</p>
+    <h2 class="section-title reveal" style="margin-top:64px">How do I allow OAI-SearchBot in robots.txt?</h2>
+    <p class="reveal">Add a group for it in your robots.txt — &#x27;User-agent: OAI-SearchBot&#x27; on one line and &#x27;Allow: /&#x27; on the next. That allows it to fetch your whole site. Add the same for ChatGPT-User if you want ChatGPT to visit pages when users ask.</p>
+    </div>
+
+        <h2 class="section-title reveal" style="margin-top:64px"><!-- cms:s:method_title -->How this tool works<!-- /cms --></h2>
+    <p class="reveal"><!-- cms:t:method_text -->The checker fetches your site's robots.txt (or reads the text you paste) and applies the robots.txt rules for each AI crawler, group by group. It reports whether each crawler is allowed or blocked for your homepage, and shows the raw file so you can verify it yourself. It checks robots.txt only — a firewall or login can block a crawler even when robots.txt allows it.<!-- /cms --></p>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How do I use the AI crawler checker?</summary><p>Enter your domain or a page URL and click Check robots.txt. You get one row per AI crawler — allowed or blocked — plus the raw robots.txt. If the fetch is blocked, paste your robots.txt into the box and click Check pasted robots.txt.</p></details><details class="faq-item"><summary>Does ChatGPT crawl my website?</summary><p>Only if your robots.txt allows its crawlers. ChatGPT search uses OAI-SearchBot to find pages and ChatGPT-User to visit them when someone asks — if either is blocked, ChatGPT cannot read or cite your pages. Check both rows above.</p></details><details class="faq-item"><summary>How do I allow OAI-SearchBot in robots.txt?</summary><p>Add a group for it in your robots.txt — &#x27;User-agent: OAI-SearchBot&#x27; on one line and &#x27;Allow: /&#x27; on the next. That allows it to fetch your whole site. Add the same for ChatGPT-User if you want ChatGPT to visit pages when users ask.</p></details><details class="faq-item"><summary>Can this tool check if ChatGPT mentions my brand?</summary><p>No — that needs live checks against ChatGPT itself, which no free browser tool can do. This tool checks the step before that: whether ChatGPT&#x27;s crawlers can reach your site at all.</p></details><details class="faq-item"><summary>What does &quot;blocked&quot; mean?</summary><p>A Disallow rule in your robots.txt tells that crawler not to fetch your pages. Blocking OAI-SearchBot, for example, means ChatGPT search cannot cite your site.</p></details><details class="faq-item"><summary>What if my site has no robots.txt?</summary><p>Then every crawler is allowed by default. The tool says so and shows all seven crawlers as allowed.</p></details><details class="faq-item"><summary>Is my URL sent to a server?</summary><p>No. The check runs entirely in your browser — the fetch goes directly from your browser to the site, and nothing is stored.</p></details></div>
+    <p class="reveal" style="margin-top:40px">Once access is open, generate an <a href="/tools/llms-txt-generator/">llms.txt</a> for your site, browse all <a href="/tools/">free SEO tools</a>, or explore our <a href="/services/">SEO services</a>.</p>
+    <div class="other-tools">
+    <h2 class="section-title reveal" style="margin-top:64px">Check our other tools as well</h2>
+    <ul class="other-tools-list reveal">
+      <li><a href="/tools/faq-schema-generator/">Free FAQ Schema Generator</a> — Turn questions and answers into valid FAQPage JSON-LD.</li>
+      <li><a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a> — Turn one keyword into the questions people ask AI search.</li>
+      <li><a href="/tools/ai-citation-score/">AI Citation Score</a> — Check whether your content has the signals AI answers cite.</li>
+      <li><a href="/tools/voice-search-checker/">Free Voice Search Checker</a> — Check whether your content is written for voice search.</li>
+      <li><a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a> — Check title and description length, width, and the Google preview.</li>
+      <li><a href="/tools/llms-txt-generator/">Free llms.txt Generator</a> — Generate an llms.txt file for your site.</li>
+      <li><a href="/tools/ai-overview-readiness-checker/">Free AI Overview Readiness Checker</a> — Check whether your content is structured for Google AI Overviews.</li>
+      <li><a href="/tools/seo-roi-calculator/">Free SEO ROI Calculator</a> — Forecast SEO revenue, ROI %, and payback month.</li>
+      </ul>
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </div>
+</section>
+<div class="band" style="padding-bottom:24px">
+  <section class="cta-band">
+    <h2 class="reveal"><!-- cms:s:cta_title -->If AI bots can't read your site, they can't cite it — want your crawl access fixed properly?<!-- /cms --></h2>
+    <a class="btn btn-outline-w reveal" href="/contact/"><!-- cms:s:cta_button -->Get a Technical SEO Audit<!-- /cms --></a>
+    <hr class="cta-divider">
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
+          <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
+          <div class="social">
+<!-- cms:list:site.social -->
+<template>
+<a href="{{url}}" aria-label="{{label}}">{{{icon}}}</a>
+</template><a href="https://www.facebook.com/facebook" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7z"/></svg></a>
+<a href="https://twitter.com" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 4h2.6l-5.7 6.6L21.3 20h-5.3l-4.1-5.4L7.1 20H4.5l6.1-7L4 4h5.4l3.7 4.9zm-.9 14.4h1.4L8.6 5.5H7.1z"/></svg></a>
+<a href="https://www.instagram.com/instagram/" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.youtube.com/youtube" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.5 12 5.5 12 5.5s-6 0-7.9.6A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.6 7.9.6 7.9.6s6 0 7.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.4 12 31 31 0 0 0 22 8.2zM10 15V9l5.2 3z"/></svg></a><!-- /cms -->
+</div>
+        </div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h3>
+<!-- cms:list:site.footer_col1 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/">Home</a>
+<a href="/about-us/">About Us</a>
+<a href="/services/">Services</a><!-- /cms -->
+</div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
+<!-- cms:list:site.footer_col2 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/tools/">Free SEO Tools</a>
+<a href="/tools/faq-schema-generator/">FAQ Schema Generator</a>
+<a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a>
+<a href="/tools/ai-citation-score/">AI Citation Score</a>
+<a href="/tools/voice-search-checker/">Voice Search Checker</a>
+<a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a>
+<a href="/tools/ai-crawler-checker/">AI Crawler Checker</a>
+<a href="/tools/llms-txt-generator/">llms.txt Generator</a>
+<a href="/tools/ai-overview-readiness-checker/">AI Overview Readiness Checker</a>
+<a href="/tools/seo-roi-calculator/">SEO ROI Calculator</a>
+<a href="/blog/">Blog</a>
+<a href="/contact/">Contact</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/terms-of-service/">Terms of Service</a>
+<a href="/cookie-policy/">Cookie Policy</a><!-- /cms -->
+</div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
+<!-- cms:list:site.footer_col3 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/services/seo-consulting-services/">SEO Consulting Services for Growth</a>
+<a href="/services/technical-seo-services/">Technical SEO Services &amp; Audits</a>
+<a href="/services/enterprise-seo-services-for-large-sites/">Enterprise SEO Services for Large Sites</a>
+<a href="/services/local-seo-services/">Local SEO Services for Businesses</a>
+<a href="/services/ecommerce-seo-services/">Ecommerce SEO Services That Convert</a>
+<a href="/services/b2b-seo-services/">B2B SEO Services &amp; Consulting</a><!-- /cms -->
+</div>
+      </div>
+      <div class="footer-bottom">
+        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <div class="footer-contact">
+<!-- cms:list:site.contact_info -->
+<template>
+<span class="fc-item"><span class="fc-label">{{label}}:</span> <a href="{{href}}">{{text}}</a></span>
+</template><span class="fc-item"><span class="fc-label">Email:</span> <a href="mailto:vishesh@vitalrankdigital.com">vishesh@vitalrankdigital.com</a></span><!-- /cms -->
+        </div>
+      </div>
+    </footer>
+  </section>
+</div>
+<script src="/script.js"></script>
+<script>
+(function () {
+  var urlEl = document.getElementById('crawl-url');
+  var pasteEl = document.getElementById('crawl-paste');
+  var msgEl = document.getElementById('crawl-msg');
+  var resultsEl = document.getElementById('crawl-results');
+  var rowsEl = document.getElementById('crawl-rows');
+  var rawEl = document.getElementById('crawl-raw');
+  var actionsEl = document.getElementById('crawl-out-actions');
+  var lastReport = '';
+
+  function copiedFeedback(btn) {
+    if (typeof btn === 'string') { btn = document.getElementById(btn); }
+    if (!btn) { return; }
+    var label = btn.textContent;
+    btn.textContent = 'Copied \u2713';
+    if (btn.className.indexOf('is-copied') === -1) { btn.className += ' is-copied'; }
+    setTimeout(function () { btn.textContent = label; btn.className = btn.className.replace(' is-copied', ''); }, 2000);
+  }
+
+  var CRAWLERS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'ClaudeBot', 'Google-Extended', 'CCBot'];
+
+  function showMsg(text, ok) {
+    msgEl.textContent = text;
+    msgEl.style.color = ok ? '#0a7a3d' : '#b3261e';
+  }
+  function parseRobots(text) {
+    var groups = [];
+    var current = null;
+    var lines = text.split(/\r?\n/);
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].replace(/#.*$/, '').trim();
+      if (!line) { continue; }
+      var m = line.match(/^([^:]+):\s*(.*)$/);
+      if (!m) { continue; }
+      var field = m[1].trim().toLowerCase();
+      var value = m[2].trim();
+      if (field === 'user-agent') {
+        if (current && current.rules.length > 0) { current = null; }
+        if (!current) { current = { agents: [], rules: [] }; groups.push(current); }
+        current.agents.push(value.toLowerCase());
+      } else if (field === 'allow' || field === 'disallow') {
+        if (!current) { current = { agents: ['*'], rules: [] }; groups.push(current); }
+        current.rules.push({ type: field, path: value });
+      }
+    }
+    return groups;
+  }
+  function crawlerStatus(groups, crawler) {
+    var name = crawler.toLowerCase();
+    var exact = [];
+    var star = [];
+    for (var i = 0; i < groups.length; i++) {
+      var g = groups[i];
+      if (g.agents.indexOf(name) !== -1) { exact = exact.concat(g.rules); }
+      else if (g.agents.indexOf('*') !== -1) { star = star.concat(g.rules); }
+    }
+    var rules = exact.length ? exact : star;
+    var groupLabel = exact.length ? crawler : (star.length ? '*' : 'none');
+    var bestLen = -1;
+    var decision = 'allowed';
+    for (var j = 0; j < rules.length; j++) {
+      var r = rules[j];
+      var p = r.path;
+      if (p === '') { continue; }
+      if ('/'.indexOf(p) === 0) {
+        if (p.length > bestLen || (p.length === bestLen && r.type === 'allow')) {
+          bestLen = p.length;
+          decision = r.type === 'allow' ? 'allowed' : 'blocked';
+        }
+      }
+    }
+    return { status: decision, group: groupLabel };
+  }
+  function render(groups, rawText, sourceLabel) {
+    rowsEl.innerHTML = '';
+    rawEl.textContent = rawText || '(no robots.txt content)';
+    var allowed = 0;
+    var report = ['AI Crawler Checker — ' + sourceLabel, ''];
+    CRAWLERS.forEach(function (c) {
+      var s = crawlerStatus(groups, c);
+      if (s.status === 'allowed') { allowed++; }
+      var row = document.createElement('div');
+      row.className = 'crawl-row ' + s.status;
+      var name = document.createElement('span');
+      name.className = 'crawl-name';
+      name.textContent = c;
+      var detail = document.createElement('span');
+      detail.className = 'crawl-detail';
+      detail.textContent = s.group === 'none' ? 'No matching rule — allowed by default' : 'Group: ' + s.group;
+      var status = document.createElement('span');
+      status.className = 'crawl-status';
+      status.textContent = s.status === 'allowed' ? '✓ Allowed' : '✗ Blocked';
+      row.appendChild(name);
+      row.appendChild(detail);
+      row.appendChild(status);
+      rowsEl.appendChild(row);
+      report.push(c + ': ' + s.status + ' (Group: ' + s.group + ')');
+    });
+    report.push('');
+    report.push(allowed + ' of ' + CRAWLERS.length + ' AI crawlers allowed.');
+    report.push('Note: this checks robots.txt only. A firewall, Cloudflare rules, or a login can also block a crawler.');
+    lastReport = report.join('\n');
+    resultsEl.style.display = 'block';
+    actionsEl.style.display = 'flex';
+    showMsg('Checked robots.txt for ' + sourceLabel + ': ' + allowed + ' of ' + CRAWLERS.length + ' AI crawlers allowed.', true);
+  }
+  function originOf(u) {
+    var m = u.match(/^(https?:\/\/[^\/?#]+)/i);
+    return m ? m[1] : null;
+  }
+  function fetchRobots() {
+    var input = urlEl.value.trim();
+    if (!input) {
+      showMsg('Enter a domain or page URL first — or paste your robots.txt below instead.', false);
+      resultsEl.style.display = 'none';
+      actionsEl.style.display = 'none';
+      return;
+    }
+    if (!/^https?:\/\//i.test(input)) { input = 'https://' + input; }
+    var origin = originOf(input);
+    if (!origin) {
+      showMsg('That does not look like a valid domain or URL — check it and try again.', false);
+      return;
+    }
+    showMsg('Fetching robots.txt…', true);
+    fetch(origin + '/robots.txt').then(function (res) {
+      if (res.status === 404) {
+        render([], '(no robots.txt at this address)', origin);
+        showMsg('No robots.txt found (HTTP 404) — that means every crawler is allowed by default.', true);
+        return null;
+      }
+      if (!res.ok) {
+        showMsg('That site returned an error (HTTP ' + res.status + ') — paste your robots.txt below instead.', false);
+        return null;
+      }
+      return res.text();
+    }).then(function (text) {
+      if (text === null) { return; }
+      if (!text.trim()) {
+        render([], '(empty robots.txt)', origin);
+        showMsg('That robots.txt is empty — every crawler is allowed by default.', true);
+        return;
+      }
+      render(parseRobots(text), text, origin);
+    }).catch(function () {
+      showMsg('This site blocks direct reading — paste your robots.txt below instead.', false);
+    });
+  }
+  function checkPaste() {
+    var text = pasteEl.value.trim();
+    if (!text) {
+      showMsg('Paste your robots.txt content first.', false);
+      resultsEl.style.display = 'none';
+      actionsEl.style.display = 'none';
+      return;
+    }
+    render(parseRobots(text), text, 'pasted robots.txt');
+  }
+
+  document.getElementById('crawl-fetch').addEventListener('click', fetchRobots);
+  document.getElementById('crawl-check-paste').addEventListener('click', checkPaste);
+  document.getElementById('crawl-copy').addEventListener('click', function () {
+    function done() { showMsg('Report copied.', true); copiedFeedback('crawl-copy'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastReport).then(done, function () { showMsg('Copy was blocked by the browser — select the report and copy it manually.', false); });
+    } else { showMsg('Copy is not available in this browser — select the report and copy it manually.', false); }
+  });
+  document.getElementById('crawl-download').addEventListener('click', function () {
+    var blob = new Blob([lastReport], { type: 'text/plain' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'ai-crawler-checker.txt';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  });
+})();
+</script>
+</body>
+</html>

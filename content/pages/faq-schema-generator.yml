@@ -1,0 +1,77 @@
+title: Free FAQ Schema Generator
+seo_title: Free FAQ Schema Generator | VitalRank
+meta_description: "Free FAQ schema generator: turn questions and answers into valid FAQPage JSON-LD for Google and AI answers. No sign-up, runs in your browser."
+og_title: Free FAQ Schema Generator | VitalRank
+og_description: Free FAQ schema generator — valid FAQPage JSON-LD in seconds. No
+  sign-up, runs in your browser.
+hero_title: Free FAQ Schema Generator
+hero_subtitle: Turn your questions and answers into valid FAQPage JSON-LD — free, in your browser.
+tool_label: Free tool
+tool_title: Generate FAQ schema in seconds
+intro_text: Add your questions and answers below, and this tool builds valid
+  FAQPage JSON-LD you can paste into your page. Valid FAQPage JSON-LD helps
+  Google and AI answers understand the questions and answers on your page, so
+  they can use them when answering. It is the same structured-data work we do
+  in our [SEO consulting](/services/seo-consulting-services/)
+  and [technical SEO](/services/technical-seo-services/) engagements, and it
+  pairs with the [GEO question keyword generator](/tools/geo-question-keyword-generator/)
+  when you need the questions themselves. See all [free SEO tools](/tools/). Schema is one piece of getting cited — the full steps are in [how to get cited by ChatGPT and Google AI Overviews](/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/).
+how_title: How to use it
+how_text: '1. Add a question and its answer — one pair per row. 2. Click Generate
+  schema to build the JSON-LD. 3. Copy the code, paste it into the head of your
+  page, and test it in Google''s Rich Results Test. The code is generated on
+  your device; nothing you type is sent anywhere.'
+note_text: "This tool builds real, valid FAQPage JSON-LD from the questions and
+  answers you enter — you can verify the output yourself in Google's Rich
+  Results Test. It does not guarantee rich results or AI citations. Google
+  stopped showing FAQ rich results for most websites in August 2023 — only
+  government and well-known authority sites still see them — but valid schema
+  still helps Google and AI answers understand your content."
+method_title: How this tool works
+method_text: The generator runs entirely in your browser. Add your questions and answers, and it builds standard FAQPage JSON-LD from exactly what you typed — nothing is sent to a server, and no AI model is involved.
+cta_title: "Schema is just the start — want your whole site structured for Google and AI answers?"
+cta_button: "Fix My Site's Schema"
+qa:
+- q: What is FAQ schema?
+  a: >-
+    FAQ schema is FAQPage structured data in JSON-LD format. It tells
+    Google that a page contains a list of questions and answers, so Google
+    and AI answers can understand them and use them when answering
+    questions.
+- q: Does FAQ schema help AI answers?
+  a: >-
+    Yes, in a supporting way. FAQ schema marks your questions and answers
+    clearly, so Google and AI systems can understand them and use them when
+    forming an answer — but it does not guarantee your page will be picked
+    or shown. Think of it as making your answers easier to find and reuse,
+    not as a ranking boost. Note that Google stopped showing FAQ rich
+    results for most websites in August 2023, so do not add schema
+    expecting a rich result.
+faqs:
+- q: How do I use the FAQ schema generator?
+  a: Add each question with its answer, click Generate schema, then copy the
+    JSON-LD into the head of your page and test it in Google's Rich Results
+    Test.
+- q: What is FAQ schema?
+  a: FAQ schema is FAQPage structured data in JSON-LD format. It tells Google
+    that a page contains a list of questions and answers, so Google and AI
+    answers can understand them and use them when answering questions.
+- q: Is the JSON-LD from this tool valid?
+  a: Yes — the tool builds standard FAQPage JSON-LD from the questions and
+    answers you enter. You can verify any output yourself by pasting it into
+    Google's Rich Results Test before you publish it.
+- q: Where do I put the generated code?
+  a: Paste the script block into the head section of the page that contains
+    the same questions and answers. The questions in the code must match
+    questions visible on the page.
+- q: Does FAQ schema guarantee rich results?
+  a: No — and for most websites it cannot. Google stopped showing FAQ rich
+    results for most websites in August 2023; only government and well-known
+    authority sites still see them. The schema is still worth adding — it helps
+    Google and AI answers understand your questions and answers.
+- q: Is my content sent to a server?
+  a: No. The tool runs entirely in your browser. Nothing you type leaves your
+    device.
+- q: Does FAQ schema help AI answers?
+  a: >-
+    Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer — but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google stopped showing FAQ rich results for most websites in August 2023, so do not add schema expecting a rich result.

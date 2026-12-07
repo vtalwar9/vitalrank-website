@@ -1,0 +1,83 @@
+title: GEO Question Keyword Generator
+seo_title: GEO Question Keyword Generator | VitalRank
+meta_description: "Free GEO question keyword generator: turn one seed keyword into the questions people ask AI search — best, how, why, cost and near me. No sign-up."
+og_title: GEO Question Keyword Generator | VitalRank
+og_description: Free GEO question keyword generator — conversational questions for
+  AI search from one seed keyword. No sign-up.
+hero_title: GEO Question Keyword Generator
+hero_subtitle: Turn one keyword into the questions people ask AI search.
+tool_label: Free tool
+tool_title: Find the questions behind the keyword
+intro_text: "Type a seed keyword and this tool builds the conversational questions
+  people ask AI search — what, how, why, best, cost, and [near-me questions](/blog/will-chatgpt-recommend-your-business-local-ai-search/)
+  your content can answer. Questions are the raw material of GEO: AI answers
+  are built from pages that answer real questions clearly. Once you have your
+  questions, use the [FAQ schema generator](/tools/faq-schema-generator/) to
+  mark the answers up, or talk to us about [SEO consulting](/services/seo-consulting-services/)
+  and [technical SEO](/services/technical-seo-services/).
+  See all [free SEO tools](/tools/). Use the questions to build content AI answers cite — the full approach is in [how to get cited by ChatGPT and Google AI Overviews](/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/)."
+how_title: How to use it
+how_text: '1. Enter a seed keyword, for example "local seo" or "best seo agency".
+  2. Add a location if you serve one area — it adds near-me questions. 3. Click
+  Generate questions, then copy the list or download it as a text or CSV file.
+  Use the questions as headings and FAQs in content that answers each one
+  directly.'
+note_text: The questions are built from common search patterns, not live search
+  data. This tool does not show search volume, keyword difficulty, or whether
+  a question triggers an AI Overview. Use it for content ideas, then check live
+  data in Google Search Console or your keyword tool.
+method_title: How this tool works
+method_text: The generator runs entirely in your browser. It combines your seed keyword with common question patterns — what, how, why, when, where, best, cost, compare, and near-me — to suggest questions people might ask AI search. The questions are content ideas, not a list of keywords people searched; nothing is sent to a server.
+cta_title: "Questions are the start — want a full GEO strategy that gets your brand into AI answers?"
+cta_button: "Build My GEO Strategy"
+qa:
+- q: What are GEO keywords?
+  a: >-
+    GEO keywords are the search terms behind generative engine optimization
+    — mostly full questions people type or speak into AI search, like "what
+    is the best SEO agency near me". Unlike classic short keywords, they
+    read like real questions, and content that answers them directly is more
+    likely to be quoted or cited by AI answers. This tool generates question
+    ideas from your seed keyword; it does not show search volume or
+    guarantee a citation.
+- q: How to find questions people ask AI search?
+  a: >-
+    Start with the questions your customers actually ask you, then expand
+    them with this tool: enter a seed keyword and it builds question
+    patterns — what, how, why, when, where, best, cost, compare, and
+    near-me. Check the same questions in Google's People Also Ask and in
+    your Search Console queries to see which ones people really search.
+    Pick the questions you can answer well, and answer each one
+    directly.
+faqs:
+- q: How do I use the GEO question keyword generator?
+  a: Enter a seed keyword and, if you serve one area, a location. Click
+    Generate questions, then copy the list or download it as a text or CSV
+    file and use the questions as headings and FAQs.
+- q: What is a GEO question keyword?
+  a: A GEO question keyword is a question people type or speak into AI search
+    — for example, "what is the best SEO agency near me" or "how much does
+    local SEO cost". Content that answers these questions directly is more
+    likely to be cited by AI answers.
+- q: Where do the questions come from?
+  a: The tool builds them from common question patterns — what, how, why,
+    when, where, best, cost, compare, and near-me — combined with your seed
+    keyword. They are content ideas, not a list of keywords people searched.
+- q: Does this tool show search volume?
+  a: No. It does not show search volume, keyword difficulty, or competition.
+    It generates question ideas from patterns. Check live numbers in Google
+    Search Console or a keyword research tool before you prioritize.
+- q: How should I use these questions in content?
+  a: Pick the questions your customers actually ask, answer each one directly
+    in a short paragraph or FAQ, and mark the answers with FAQ schema. One
+    clear answer per question works better than stuffing many questions onto
+    one page.
+- q: Is my keyword sent to a server?
+  a: No. The tool runs entirely in your browser. Nothing you type leaves your
+    device.
+- q: What are GEO keywords?
+  a: >-
+    GEO keywords are the search terms behind generative engine optimization — mostly full questions people type or speak into AI search, like "what is the best SEO agency near me". Unlike classic short keywords, they read like real questions, and content that answers them directly is more likely to be quoted or cited by AI answers. This tool generates question ideas from your seed keyword; it does not show search volume or guarantee a citation.
+- q: How to find questions people ask AI search?
+  a: >-
+    Start with the questions your customers actually ask you, then expand them with this tool: enter a seed keyword and it builds question patterns — what, how, why, when, where, best, cost, compare, and near-me. Check the same questions in Google's People Also Ask and in your Search Console queries to see which ones people really search. Pick the questions you can answer well, and answer each one directly.

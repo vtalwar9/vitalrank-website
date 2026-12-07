@@ -1,4 +1,4 @@
-// ViTalRank — shared interactions
+// VitalRank — shared interactions
 (function(){
   document.documentElement.classList.add('js');
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -8,6 +8,10 @@
     // 1. Masked word reveals on hero H1s, section titles, CTA heading.
     //    Runs before the .reveal observer below so it can take over those nodes.
     //    CMS markers are HTML comments: only text nodes are split, markers survive.
+    //    Deferred one frame past first paint: the DOM writes here forced a
+    //    reflow (PageSpeed Insights, Dec 2026). Targets keep .reveal until
+    //    this runs, so nothing flashes.
+    var runMasks = function(){
     var maskTargets = document.querySelectorAll('.hero h1, .section-title, .cta-band h2');
     maskTargets.forEach(function(el){
       el.classList.add('mask-split');
@@ -35,11 +39,14 @@
     } else {
       maskTargets.forEach(function(m){ m.classList.add('in'); });
     }
+    };
+    if ('requestAnimationFrame' in window) { requestAnimationFrame(runMasks); } else { runMasks(); }
 
     // 2. Particle field injected into every page hero (one lightweight canvas
     //    per hero; pauses off-screen and when the tab is hidden).
     if ('requestAnimationFrame' in window) {
       document.querySelectorAll('.hero').forEach(function(hero){
+        if (hero.classList.contains('hero-demo')) return;
         var cv = document.createElement('canvas');
         cv.className = 'hero-particles';
         cv.setAttribute('aria-hidden', 'true');
@@ -80,7 +87,7 @@
     }
 
     // 3. Count-up on stat values (existing .fc-value content, unchanged claims).
-    var counters = document.querySelectorAll('.fc-value');
+    var counters = document.querySelectorAll('.fc-value, .stat-num');
     function animateCount(el){
       var m = el.textContent.trim().match(/^([^\d]*)(\d+)([\s\S]*)$/);
       if (!m) return;
@@ -151,20 +158,25 @@
     onScroll();
   }
 
-  // Hero background parallax (homepage)
-  var heroBg = document.querySelector('.hero-home .hero-bg');
-  var hero = document.querySelector('.hero-home');
-  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (heroBg && hero && !reduceMotion && 'requestAnimationFrame' in window) {
-    var ticking = false;
-    var parallax = function(){
-      var y = window.scrollY, h = hero.offsetHeight;
-      if (y <= h) heroBg.style.transform = 'scale(1.15) translateY(' + (y * 0.15) + 'px)';
-      ticking = false;
+  // Hero background parallax — all heroes, desktop only (no mobile cost)
+  var heroBgs = document.querySelectorAll('.hero .hero-bg');
+  if (heroBgs.length && !reduceMotion && 'requestAnimationFrame' in window && window.innerWidth >= 1024) {
+    var pTick = false;
+    var runParallax = function(){
+      heroBgs.forEach(function(bg){
+        var hero = bg.closest('.hero'); if (!hero) return;
+        var r = hero.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > window.innerHeight) return;
+        var home = hero.classList.contains('hero-home');
+        var p = Math.min(Math.max(-r.top, 0), r.height);
+        bg.style.transform = 'scale(' + (home ? 1.15 : 1.12) + ') translateY(' + (p * (home ? 0.15 : 0.08)) + 'px)';
+      });
+      pTick = false;
     };
     window.addEventListener('scroll', function(){
-      if (!ticking) { requestAnimationFrame(parallax); ticking = true; }
+      if (!pTick) { requestAnimationFrame(runParallax); pTick = true; }
     }, {passive:true});
+    runParallax();
   }
 
   // Contact form — submits to Netlify Forms (free), shows confirmation
@@ -197,6 +209,138 @@
       }).finally(function(){
         if (btn) btn.disabled = false;
       });
+    });
+  }
+
+  // Scroll progress bar (all pages)
+  var prog = document.createElement('div'); prog.id = 'scroll-progress'; prog.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(prog);
+  var progTick = false;
+  function setProg(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    prog.style.transform = 'scaleX(' + (max > 0 ? (window.scrollY / max) : 0) + ')';
+    progTick = false;
+  }
+  window.addEventListener('scroll', function(){ if (!progTick) { requestAnimationFrame(setProg); progTick = true; } }, {passive:true});
+  setProg();
+
+  if (!reduceMotion && window.matchMedia('(pointer:fine)').matches) {
+    // CTA band spotlight follows the cursor
+    document.querySelectorAll('.cta-band').forEach(function(band){
+      band.addEventListener('pointermove', function(e){
+        var r = band.getBoundingClientRect();
+        band.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
+        band.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+      }, {passive:true});
+    });
+    // Gentle 3D tilt on photo cards (after they have revealed)
+    document.querySelectorAll('.photo-card').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        if (card.classList.contains('reveal') && !card.classList.contains('visible')) return;
+        var r = card.getBoundingClientRect();
+        var rx = ((e.clientY - r.top) / r.height - .5) * -7;
+        var ry = ((e.clientX - r.left) / r.width - .5) * 7;
+        card.classList.add('tilting'); card.classList.remove('tilt-off');
+        card.style.transform = 'perspective(900px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg)';
+      });
+      card.addEventListener('pointerleave', function(){
+        card.classList.remove('tilting'); card.classList.add('tilt-off');
+        card.style.transform = '';
+      });
+    });
+  }
+
+  // Blur-up fade for lazy images
+  document.querySelectorAll('img[loading="lazy"]').forEach(function(img){
+    if (img.complete && img.naturalWidth) return;
+    img.classList.add('lz');
+    img.addEventListener('load', function(){ img.classList.add('done'); }, {once:true});
+  });
+
+  // Live search demo (homepage hero) — types, ranks, AI cites; pauses on hover/off-screen
+  var demo = document.querySelector('.demo-win');
+  if (demo) {
+    var qEl = demo.querySelector('.demo-q'), caret = demo.querySelector('.demo-caret'),
+        vr = demo.querySelector('.demo-vr'), r1 = demo.querySelector('.demo-r1'), r2 = demo.querySelector('.demo-r2'),
+        aiWrap = demo.querySelector('.demo-ai-wrap'), ai = demo.querySelector('.demo-ai'),
+        rows = [vr, r1, r2], QUERY = 'best seo agency near me', LOOP = 11000;
+    if (reduceMotion) {
+      demo.classList.add('static');
+      qEl.textContent = QUERY;
+      vr.style.boxShadow = '0 0 0 3px rgba(51,153,254,.55)';
+    } else {
+      demo.classList.add('live');
+      var pitch = 76;
+      function measure(){ pitch = vr.offsetHeight + 6; }
+      measure();
+      window.addEventListener('resize', measure);
+      var paused = false, inView = true, elapsed = 0, lastTs = null, lastChars = -1;
+      demo.addEventListener('pointerenter', function(){ paused = true; });
+      demo.addEventListener('pointerleave', function(){ paused = false; });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ inView = es[0].isIntersecting; }, {threshold: 0.15}).observe(demo);
+      function clamp01(v){ return Math.max(0, Math.min(1, v)); }
+      function easeO(v){ return 1 - Math.pow(1 - v, 3); }
+      function frame(ts){
+        if (lastTs === null) lastTs = ts;
+        var dt = Math.min(ts - lastTs, 100); lastTs = ts;
+        if (!paused && inView && !document.hidden) elapsed += dt;
+        var t = elapsed % LOOP;
+        var chars = Math.floor(clamp01((t - 400) / 2000) * QUERY.length);
+        if (chars !== lastChars) { qEl.textContent = QUERY.slice(0, chars); lastChars = chars; }
+        var rin = easeO(clamp01((t - 2500) / 600));
+        var mv = easeO(clamp01((t - 3300) / 1200));
+        vr.style.transform = 'translateY(' + ((1 - mv) * pitch * 2) + 'px)';
+        vr.style.zIndex = 3;
+        var up = 'translateY(' + (-(1 - mv) * pitch) + 'px)';
+        r1.style.transform = up; r2.style.transform = up;
+        rows.forEach(function(r){ r.style.opacity = rin; });
+        var aio = easeO(clamp01((t - 4700) / 1200));
+        aiWrap.style.gridTemplateRows = aio + 'fr';
+        ai.style.opacity = aio;
+        if (t > 6100) {
+          vr.style.boxShadow = '0 0 0 3px rgba(51,153,254,' + (0.5 + 0.28 * Math.sin((t - 6100) / 340)).toFixed(2) + ')';
+          caret.style.opacity = 0;
+        } else {
+          vr.style.boxShadow = '0 0 0 0 rgba(51,153,254,0)';
+          caret.style.opacity = 1;
+        }
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+  }
+
+  // Spatial depth parallax (homepage hero): layers shift at different rates toward the cursor
+  var heroDemo = document.querySelector('.hero-demo');
+  if (heroDemo && window.matchMedia('(pointer: fine)').matches && !reduceMotion) {
+    var dlayers = [
+      {el: heroDemo.querySelector('.hero-copy'), f: 4},
+      {el: heroDemo.querySelector('.dp1'), f: 7, rot: -3.5},
+      {el: heroDemo.querySelector('.dp2'), f: 10, rot: 2.5},
+      {el: heroDemo.querySelector('.hero-visual'), f: 13},
+      {el: heroDemo.querySelector('.cw1'), f: 20},
+      {el: heroDemo.querySelector('.cw2'), f: 24},
+      {el: heroDemo.querySelector('.cw3'), f: 28}
+    ].filter(function(l){ return l.el; });
+    var dtx = 0, dty = 0, dcx = 0, dcy = 0, draf = null;
+    function dloop(){
+      dcx += (dtx - dcx) * 0.06; dcy += (dty - dcy) * 0.06;
+      dlayers.forEach(function(l){
+        l.el.style.transform = 'translate3d(' + (dcx * l.f).toFixed(1) + 'px,' + (dcy * l.f).toFixed(1) + 'px,0)' + (l.rot ? ' rotate(' + l.rot + 'deg)' : '');
+      });
+      if (Math.abs(dtx - dcx) > 0.002 || Math.abs(dty - dcy) > 0.002) draf = requestAnimationFrame(dloop);
+      else draf = null;
+    }
+    heroDemo.addEventListener('pointermove', function(e){
+      var r = heroDemo.getBoundingClientRect();
+      dtx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      dty = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      if (!draf) draf = requestAnimationFrame(dloop);
+    });
+    heroDemo.addEventListener('pointerleave', function(){
+      dtx = 0; dty = 0;
+      if (!draf) draf = requestAnimationFrame(dloop);
     });
   }
 

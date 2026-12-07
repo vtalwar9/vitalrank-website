@@ -1,0 +1,32 @@
+title: Meta Title & Description Checker
+seo_title: Meta Title & Description Checker | VitalRank
+meta_description: "Free meta title and description checker: character counts, pixel-width estimates, and a Google SERP preview for desktop and mobile. No sign-up."
+og_title: Meta Title & Description Checker | VitalRank
+og_description: Free meta title and description checker — character counts, pixel widths, and a Google preview. No sign-up.
+hero_title: Meta Title & Description Checker
+hero_subtitle: Check your title and meta description the way Google shows them — free, in your browser.
+tool_label: Free tool
+tool_title: Will Google cut your title off?
+intro_text: Paste a title and meta description — or enter a page URL and fetch them — and this tool checks character counts, estimated pixel widths, and shows a Google search preview for desktop and mobile. You also get formula-based title and description ideas built from your own input. It is the same on-page work we do in our [technical SEO](/services/technical-seo-services/) and [SEO consulting](/services/seo-consulting-services/) engagements. See all [free SEO tools](/tools/).
+how_title: How to use it
+how_text: '1. Paste your title and meta description — or enter a page URL and click Fetch from URL. 2. Click Check title & description. 3. You get character counts, estimated pixel widths, warnings, and a Google preview for desktop and mobile. 4. Scroll to Suggested ideas for formula-based title and description variations built from your input — copy one, edit it, and check it again.'
+method_title: How this tool works
+method_text: The checker counts the characters in your title and meta description, estimates pixel width from the letters used, and renders a Google-style preview for desktop and mobile. If you enter a URL, your browser fetches the page directly and reads its title and meta tags. Suggested ideas are formula-based variations of your own input — no AI model runs behind them.
+note_text: Pixel widths are estimates — Google uses a proportional font, so the exact cut-off depends on the letters used. Character counts are exact. The suggested ideas are formula-based variations built from your own title and description; no AI model runs behind them.
+cta_title: "Titles and metas decide the click — want every page on your site written to rank?"
+cta_button: "Improve My Titles & Metas"
+faqs:
+- q: How do I use the meta title and description checker?
+  a: Paste a title and meta description — or enter a page URL and click Fetch from URL — then click Check title & description. You get character counts, estimated pixel widths, warnings, and a Google preview for desktop and mobile.
+- q: What is the ideal title length?
+  a: Aim for 30 to 60 characters. Google cuts titles off at about 600 pixels on desktop, which is roughly 60 characters — wider letters reach the cut-off sooner.
+- q: What is the ideal meta description length?
+  a: Aim for 70 to 155 characters. Google does not use the meta description for ranking, but a clear description gets more clicks — and Google may rewrite it with text from your page.
+- q: Are the suggested title ideas written by AI?
+  a: No. The suggestions are formula-based variations built from the title and description you enter — number-led, question, year, and shorter variants. No AI model or API runs behind them. Treat them as starting points, then edit and check the length above.
+- q: Does my title matter for Google AI Overviews?
+  a: Your title does not decide whether Google shows your page in an AI Overview — that depends on the page's content and structure, which the AI Overview readiness checker measures. But a clear title helps Google understand what the page is about, and it is what people click in normal results.
+- q: Are pixel widths exact?
+  a: No, they are estimates. Google renders titles in a proportional font, so a title full of wide letters (like W and M) is cut off sooner than one full of narrow letters (like i and l). The character count is exact; the pixel width is a close estimate.
+- q: Is my content sent to a server?
+  a: No. The checks run entirely in your browser. If you use Fetch from URL, your browser reads the page directly — nothing is stored.

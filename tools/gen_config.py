@@ -44,7 +44,11 @@ def page_file(name, label, fields):
             'file': 'content/pages/%s.yml' % name, 'fields': fields}
 
 home_fields = seo_fields() + hero_fields() + [
-    S('Hero title line 2', 'hero_title_line2'),
+    S('Hero H2 (line 2)', 'hero_title_line2'),
+    S('Glass kicker', 'hero_glass_kicker'),
+    S('Glass value line 1', 'hero_glass_value'),
+    S('Glass value line 2', 'hero_glass_value2'),
+    T('Glass label', 'hero_glass_label', required=False),
     S('Hero button 1 label', 'hero_btn1'),
     S('Hero button 2 label', 'hero_btn2'),
     S('Clients heading', 'clients_title'),
@@ -143,11 +147,41 @@ contact_fields = seo_fields() + hero_fields(with_subtitle=False) + [
     T('Form note', 'form_note'),
 ]
 
+tool_fields = seo_fields() + hero_fields() + [
+    S('Page title', 'title'),
+    S('Section label', 'tool_label'),
+    S('Section title', 'tool_title'),
+    T('Intro', 'intro_text'),
+    S('How-to title', 'how_title'),
+    T('How-to text', 'how_text'),
+    S('Method title', 'method_title'),
+    T('Method text', 'method_text'),
+    T('Honesty note', 'note_text'),
+    LST('Questions answered', 'qa', [S('Question', 'q'), T('Answer', 'a')]),
+    S('CTA headline', 'cta_title'),
+    S('CTA button', 'cta_button'),
+    LST('FAQs', 'faqs', [S('Question', 'q'), T('Answer', 'a')]),
+]
+
+tools_fields = seo_fields() + hero_fields() + [
+    S('Section label', 'tools_label'),
+    S('Section title', 'tools_title'),
+    T('Intro', 'intro_text'),
+    T('Coming-soon note', 'tools_note'),
+    LST('FAQs', 'faqs', [S('Question', 'q'), T('Answer', 'a')]),
+]
+
 blog_fields = seo_fields() + [
     S('Blog label', 'blog_label'),
     S('Blog title', 'blog_title'),
     T('Blog subtitle', 'blog_subtitle', hint='HTML allowed, e.g. <br> for line break'),
     T('Blog intro', 'blog_lead'),
+]
+
+legal_fields = seo_fields() + [
+    S('Hero title', 'hero_title'),
+    T('Hero subtitle', 'hero_subtitle'),
+    M('Page content', 'body'),
 ]
 
 def service_file(slug, label):
@@ -176,8 +210,8 @@ site_fields = [
     IMG('Footer logo (white)', 'logo_white'),
     S('Footer logo alt', 'logo_white_alt', required=False),
     S('Nav: Home', 'nav_home'), S('Nav: About', 'nav_about'),
-    S('Nav: Services', 'nav_services'), S('Nav: Blog', 'nav_blog'),
-    S('Nav: Contact', 'nav_contact'),
+    S('Nav: Services', 'nav_services'), S('Nav: Tools', 'nav_tools'),
+    S('Nav: Blog', 'nav_blog'), S('Nav: Contact', 'nav_contact'),
     S('CTA title', 'cta_title'), S('CTA button', 'cta_button'),
     LST('Social links', 'social', [
         S('Label', 'label'), S('URL', 'url'), T('Icon SVG code', 'icon')]),
@@ -188,7 +222,7 @@ site_fields = [
     S('Footer column 3 title', 'footer_col3_title'),
     LST('Footer column 3 links', 'footer_col3', [S('Label', 'label'), S('URL', 'url')]),
     S('Footer copyright', 'footer_copyright',
-      hint='Bottom line of the footer, e.g. © 2026 ViTalRank. All rights reserved.'),
+      hint='Bottom line of the footer, e.g. © 2026 VitalRank. All rights reserved.'),
     LST('Contact info', 'contact_info', [
         S('Label', 'label', hint='e.g. Email, Phone, Address'),
         S('Text', 'text', hint='What visitors see'),
@@ -226,7 +260,20 @@ config = {
             page_file('about', 'About', about_fields),
             page_file('services', 'Services', services_fields),
             page_file('contact', 'Contact', contact_fields),
+            page_file('privacy-policy', 'Privacy Policy', legal_fields),
+            page_file('terms-of-service', 'Terms of Service', legal_fields),
+            page_file('cookie-policy', 'Cookie Policy', legal_fields),
             page_file('blog', 'Blog', blog_fields),
+            page_file('tools', 'Free SEO Tools', tools_fields),
+            page_file('faq-schema-generator', 'FAQ Schema Generator', tool_fields),
+            page_file('geo-question-keyword-generator', 'GEO Question Keyword Generator', tool_fields),
+            page_file('ai-citation-score', 'AI Citation Score', tool_fields),
+            page_file('voice-search-checker', 'Voice Search Checker', tool_fields),
+            page_file('meta-title-description-checker', 'Meta Title & Description Checker', tool_fields),
+            page_file('ai-crawler-checker', 'AI Crawler Checker', tool_fields),
+            page_file('llms-txt-generator', 'llms.txt Generator', tool_fields),
+            page_file('ai-overview-readiness-checker', 'AI Overview Readiness Checker', tool_fields),
+            page_file('seo-roi-calculator', 'SEO ROI Calculator', tool_fields),
         ]},
         {'name': 'service_pages', 'label': 'Service pages',
          'files': [service_file(s, l) for s, l in SERVICE_PAGES]},
@@ -250,7 +297,7 @@ config = {
 }
 
 out = os.path.join(ROOT, 'admin', 'config.yml')
-header = ("# Decap CMS configuration — ViTalRank content manager (served at /admin/)\n"
+header = ("# Decap CMS configuration — VitalRank content manager (served at /admin/)\n"
           "# Sign in with GitHub via the site's OAuth proxy (/api/auth + /api/callback),\n"
           "# then edit at https://www.vitalrankdigital.com/admin/\n"
           "# Generated by tools/gen_config.py — edit that script, not this file.\n\n")

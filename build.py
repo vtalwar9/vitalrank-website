@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the ViTalRank site: applies Decap CMS content to the static HTML
+"""Build the VitalRank site: applies Decap CMS content to the static HTML
 templates (marker regions), then renders the blog.
 
 Usage:  python3 build.py
@@ -48,11 +48,12 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CHROME_HEADER = """
 <header class="site-header">
   <div class="header-bar">
-    <a class="logo" href="/" aria-label="ViTalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="ViTalRank" width="740" height="99"><!-- /cms --></a>
+    <a class="logo" href="/" aria-label="VitalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="VitalRank" width="740" height="99"><!-- /cms --></a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="/"><!-- cms:s:site.nav_home -->Home<!-- /cms --></a>
       <a href="/about-us/"><!-- cms:s:site.nav_about -->About<!-- /cms --></a>
       <a href="/services/"><!-- cms:s:site.nav_services -->Services<!-- /cms --></a>
+      <a href="/tools/"><!-- cms:s:site.nav_tools -->Tools<!-- /cms --></a>
       <a href="/blog/"><!-- cms:s:site.nav_blog -->Blog<!-- /cms --></a>
       <a href="/contact/" class="nav-contact-link"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
     </nav>
@@ -71,7 +72,7 @@ CHROME_CTA_FOOTER = """
     <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-brand">
-          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="ViTalRank" width="740" height="99"><!-- /cms -->
+          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
           <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
           <div class="social">
 <!-- cms:list:site.social -->
@@ -82,7 +83,7 @@ CHROME_CTA_FOOTER = """
 </div>
         </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h3>
 <!-- cms:list:site.footer_col1 -->
 <template>
 <a href="{{url}}">{{label}}</a>
@@ -90,7 +91,7 @@ CHROME_CTA_FOOTER = """
 <!-- /cms -->
 </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
 <!-- cms:list:site.footer_col2 -->
 <template>
 <a href="{{url}}">{{label}}</a>
@@ -98,7 +99,7 @@ CHROME_CTA_FOOTER = """
 <!-- /cms -->
 </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
 <!-- cms:list:site.footer_col3 -->
 <template>
 <a href="{{url}}">{{label}}</a>
@@ -107,7 +108,7 @@ CHROME_CTA_FOOTER = """
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 ViTalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
 <template>
@@ -171,10 +172,9 @@ MID_TEMPLATE = """
 {META_DESC_TAG}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -211,14 +211,13 @@ INDEX_PRE = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog | ViTalRank | AI-Driven SEO &amp; Digital Services</title>
-<meta name="description" content="Explore insights from the ViTalRank team — SEO best practices, strategy, and digital growth topics.">
+<title>Blog | VitalRank | AI-Driven SEO &amp; Digital Services</title>
+<meta name="description" content="Explore insights from the VitalRank team — SEO best practices, strategy, and digital growth topics.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -482,7 +481,7 @@ def apply_head_tags(html, path, data, og_image=None, og_type='website'):
     html = re.sub(r'<link rel="canonical"[^>]*>\n?', '', html)
     html = re.sub(r'<meta property="og:[^>]*>\n?', '', html)
     html = re.sub(r'<meta name="twitter:[^>]*>\n?', '', html)
-    title = data.get('og_title') or data.get('seo_title') or data.get('title') or 'ViTalRank'
+    title = data.get('og_title') or data.get('seo_title') or data.get('title') or 'VitalRank'
     desc = (data.get('og_description') or data.get('meta_description')
             or data.get('description') or '')
     lines = ['<link rel="canonical" href="%s%s">' % (SITE_URL, path),
@@ -561,7 +560,7 @@ def _org_node(sdata):
     org = {
         '@type': 'Organization',
         '@id': org_id,
-        'name': sdata.get('site_name') or 'ViTalRank',
+        'name': sdata.get('site_name') or 'VitalRank',
         'url': SITE_URL + '/',
     }
     if sdata.get('tagline'):
@@ -601,6 +600,24 @@ def _service_list():
                     fm.get('meta_description', ''), fm.get('image')))
     return out
 
+def parse_faqs_field(value):
+    """Parse a blog post's `faqs` frontmatter field, format
+    `Question? || Answer. ;; Question? || Answer.` (one line), into a list
+    of {'q': ..., 'a': ...} dicts — the same shape tool/service pages use,
+    so the visible FAQ section and the FAQPage schema always match."""
+    faqs = []
+    if not value:
+        return faqs
+    for item in str(value).split(';;'):
+        if '||' not in item:
+            continue
+        q, a = item.split('||', 1)
+        q, a = q.strip(), a.strip()
+        if q and a:
+            faqs.append({'q': q, 'a': a})
+    return faqs
+
+
 def build_jsonld(kind, page_data, sdata, extra=None):
     extra = extra or {}
     org = _org_node(sdata)
@@ -619,6 +636,8 @@ def build_jsonld(kind, page_data, sdata, extra=None):
             'home': 'WebPage', 'about': 'AboutPage', 'services': 'CollectionPage',
             'service': 'WebPage', 'contact': 'ContactPage',
             'blog': 'Blog', 'post': 'BlogPosting',
+            'tools': 'CollectionPage', 'tool': 'WebPage',
+            'legal': 'WebPage',
         }[kind],
         '@id': page_url + '#webpage',
         'url': page_url,
@@ -639,15 +658,23 @@ def build_jsonld(kind, page_data, sdata, extra=None):
             crumbs.append(('Services', '/services/'))
         elif kind in ('blog', 'post'):
             crumbs.append(('Blog', '/blog/'))
+        elif kind in ('tools', 'tool'):
+            crumbs.append(('Free SEO Tools', '/tools/'))
         if kind == 'about':
             crumbs.append(('About', extra.get('path', '/about-us/')))
         elif kind == 'contact':
             crumbs.append(('Contact', extra.get('path', '/contact/')))
+        elif kind == 'tool':
+            crumbs.append((page_data.get('title') or 'Tool',
+                           extra.get('path', '/')))
         elif kind == 'service':
             crumbs.append((page_data.get('title') or 'Service',
                            extra.get('path', '/')))
         elif kind == 'post':
             crumbs.append((extra.get('fm', {}).get('title') or 'Post',
+                           extra.get('path', '/')))
+        elif kind == 'legal':
+            crumbs.append((page_data.get('hero_title') or 'Legal',
                            extra.get('path', '/')))
         nodes.append({
             '@type': 'BreadcrumbList',
@@ -697,6 +724,17 @@ def build_jsonld(kind, page_data, sdata, extra=None):
                      'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}}
                     for f in faqs],
             })
+    elif kind == 'tools':
+        nodes.append({
+            '@type': 'ItemList',
+            'itemListElement': [
+                {'@type': 'ListItem', 'position': i + 1,
+                 'item': {'@type': 'WebApplication',
+                          '@id': SITE_URL + '/tools/%s/#tool' % slug,
+                          'name': name, 'url': SITE_URL + '/tools/%s/' % slug}}
+                for i, (slug, name, _desc) in enumerate(FREE_TOOLS)
+            ],
+        })
     elif kind == 'blog':
         nodes.append({
             '@type': 'ItemList',
@@ -712,9 +750,15 @@ def build_jsonld(kind, page_data, sdata, extra=None):
         })
     elif kind == 'post':
         fm = extra.get('fm', {})
+        author = {'@id': org_id}
+        if fm.get('author'):
+            parts = [x.strip() for x in fm['author'].split(',', 1)]
+            author = {'@type': 'Person', 'name': parts[0], 'url': SITE_URL + '/about-us/'}
+            if len(parts) > 1:
+                author['jobTitle'] = parts[1]
         article = {'@type': 'BlogPosting', '@id': page_url + '#article',
                    'headline': fm.get('title'), 'url': page_url,
-                   'author': {'@id': org_id}, 'publisher': {'@id': org_id}}
+                   'author': author, 'publisher': {'@id': org_id}}
         if fm.get('description'):
             article['description'] = fm['description']
         if fm.get('date'):
@@ -726,6 +770,40 @@ def build_jsonld(kind, page_data, sdata, extra=None):
         if img:
             article['image'] = img
         nodes.append(article)
+        faqs = parse_faqs_field(fm.get('faqs'))
+        if faqs:
+            nodes.append({
+                '@type': 'FAQPage', '@id': page_url + '#faq',
+                'mainEntity': [
+                    {'@type': 'Question', 'name': f['q'],
+                     'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}}
+                    for f in faqs],
+            })
+    if kind in ('tool', 'tools', 'home'):
+        # FAQPage from the page's own faqs (same shape as service pages).
+        # 'home' included: the homepage faqs in home.yml are general
+        # questions shown visibly on the page (render_home_faqs), so the
+        # schema matches visible content, per Google's structured-data rules.
+        faqs = [f for f in (page_data.get('faqs') or [])
+                if isinstance(f, dict) and f.get('q') and f.get('a')]
+        if faqs:
+            nodes.append({
+                '@type': 'FAQPage', '@id': page_url + '#faq',
+                'mainEntity': [
+                    {'@type': 'Question', 'name': f['q'],
+                     'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}}
+                    for f in faqs],
+            })
+    if kind == 'tool':
+        # The tool itself: free, runs in the browser, no sign-up.
+        nodes.append({
+            '@type': 'WebApplication', '@id': page_url + '#tool',
+            'name': page_data.get('title'), 'url': page_url,
+            'applicationCategory': 'SEO',
+            'operatingSystem': 'Web browser',
+            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+            'provider': {'@id': org_id},
+        })
     return {'@context': 'https://schema.org', '@graph': nodes}
 
 def apply_schema(html, kind, page_data, sdata, extra=None):
@@ -766,8 +844,32 @@ def display_date(d):
 # ----------------------------------------------------------------------------
 # Render
 # ----------------------------------------------------------------------------
+def wrap_article_sections(body_html):
+    """Split article HTML into h2-led sections, each in a .reveal wrapper.
+
+    Reuses the site's existing .reveal + IntersectionObserver motion (no new
+    JS, no new CSS animation). The intro block before the first h2 is its
+    own section. Only <h2 lines start a new section, so lists, blockquotes
+    and <hr> stay intact inside their section.
+    """
+    sections, cur = [], []
+    for ln in body_html.split('\n'):
+        if ln.lstrip().startswith('<h2') and any(s.strip() for s in cur):
+            sections.append(cur)
+            cur = []
+        cur.append(ln)
+    if any(s.strip() for s in cur):
+        sections.append(cur)
+    out = []
+    for sec in sections:
+        out.append('<div class="post-sec reveal">')
+        out.extend(sec)
+        out.append('</div>')
+    return '\n'.join(out)
+
+
 def render_post(fm):
-    body_html = md_to_html(fm['body_md'])
+    body_html = wrap_article_sections(md_to_html(fm['body_md']))
     body_indented = '\n'.join(('      ' + ln) if ln.strip() else ln for ln in body_html.split('\n'))
     meta = '<meta name="description" content="%s">' % htmlmod.escape(fm['description'], quote=True)
     hero = '<img class="hero-bg" src="%s" alt="%s">' % (
@@ -775,13 +877,32 @@ def render_post(fm):
     if fm.get('seo_title'):
         out = PRE_TITLE + '<title>' + htmlmod.escape(str(fm['seo_title'])) + '</title>'
     else:
-        out = PRE_TITLE + '<title>' + htmlmod.escape(fm['title']) + ' | ViTalRank</title>'
+        out = PRE_TITLE + '<title>' + htmlmod.escape(fm['title']) + ' | VitalRank</title>'
     mid = MID_TEMPLATE
     mid = mid.replace('{META_DESC_TAG}', meta)
     mid = mid.replace('{HERO_IMG_TAG}', hero)
     mid = mid.replace('{DATE_PILL}', '<span class="date-pill-hero">' + display_date(fm['date_obj']) + '</span>')
-    mid = mid.replace('{H1_TAG}', '<h1>' + htmlmod.escape(fm['title']) + '</h1>')
-    out += mid + '<article class="article-single">\n' + body_indented + '\n    </article>' + POST_ARTICLE
+    author_html = ('\n        <p class="post-author">By ' + htmlmod.escape(fm['author']) + '</p>') if fm.get('author') else ''
+    mid = mid.replace('{H1_TAG}', '<h1>' + htmlmod.escape(fm['title']) + '</h1>' + author_html)
+    author_box = ''
+    if fm.get('author_bio'):
+        author_box = ('\n    <div class="author-box reveal">\n      <p class="author-box-title">About the author</p>\n      <p>' + htmlmod.escape(fm['author_bio']) + ' <a href="/about-us/">More about Vishesh</a></p>\n    </div>')
+    faq_html = ''
+    faqs = parse_faqs_field(fm.get('faqs'))
+    if faqs:
+        parts = ['\n    <section class="post-faq reveal">\n      <h2>Frequently Asked Questions</h2>']
+        for f in faqs:
+            parts.append('      <h3>' + htmlmod.escape(f['q']) + '</h3>')
+            parts.append('      <p>' + htmlmod.escape(f['a']) + '</p>')
+        parts.append('    </section>')
+        faq_html = '\n'.join(parts)
+    tools_items = ''.join(
+        '<li><a href="/tools/%s/">%s</a> \u2014 %s</li>\n      '
+        % (t_slug, htmlmod.escape(t_name), htmlmod.escape(t_desc))
+        for t_slug, t_name, t_desc in FREE_TOOLS)
+    tools_html = ('\n    <div class="other-tools">\n    <h2 class="section-title reveal" style="margin-top:64px">Check our tools</h2>\n'
+                  '    <ul class="other-tools-list reveal">\n      ' + tools_items + '</ul>\n    </div>')
+    out += mid + '<article class="article-single">\n' + body_indented + '\n    </article>' + faq_html + author_box + tools_html + POST_ARTICLE
     return out
 
 def render_index(posts):
@@ -805,6 +926,19 @@ PAGE_MAP = {
     'about-us/index.html': 'content/pages/about.yml',
     'services/index.html': 'content/pages/services.yml',
     'contact/index.html': 'content/pages/contact.yml',
+    'privacy-policy/index.html': 'content/pages/privacy-policy.yml',
+    'terms-of-service/index.html': 'content/pages/terms-of-service.yml',
+    'cookie-policy/index.html': 'content/pages/cookie-policy.yml',
+    'tools/index.html': 'content/pages/tools.yml',
+    'tools/faq-schema-generator/index.html': 'content/pages/faq-schema-generator.yml',
+    'tools/geo-question-keyword-generator/index.html': 'content/pages/geo-question-keyword-generator.yml',
+    'tools/ai-citation-score/index.html': 'content/pages/ai-citation-score.yml',
+    'tools/voice-search-checker/index.html': 'content/pages/voice-search-checker.yml',
+    'tools/meta-title-description-checker/index.html': 'content/pages/meta-title-description-checker.yml',
+    'tools/ai-crawler-checker/index.html': 'content/pages/ai-crawler-checker.yml',
+    'tools/llms-txt-generator/index.html': 'content/pages/llms-txt-generator.yml',
+    'tools/ai-overview-readiness-checker/index.html': 'content/pages/ai-overview-readiness-checker.yml',
+    'tools/seo-roi-calculator/index.html': 'content/pages/seo-roi-calculator.yml',
 }
 
 PAGE_KIND = {
@@ -812,7 +946,34 @@ PAGE_KIND = {
     'about-us/index.html': 'about',
     'services/index.html': 'services',
     'contact/index.html': 'contact',
+    'privacy-policy/index.html': 'legal',
+    'terms-of-service/index.html': 'legal',
+    'cookie-policy/index.html': 'legal',
+    'tools/index.html': 'tools',
+    'tools/faq-schema-generator/index.html': 'tool',
+    'tools/geo-question-keyword-generator/index.html': 'tool',
+    'tools/ai-citation-score/index.html': 'tool',
+    'tools/voice-search-checker/index.html': 'tool',
+    'tools/meta-title-description-checker/index.html': 'tool',
+    'tools/ai-crawler-checker/index.html': 'tool',
+    'tools/llms-txt-generator/index.html': 'tool',
+    'tools/ai-overview-readiness-checker/index.html': 'tool',
+    'tools/seo-roi-calculator/index.html': 'tool',
 }
+
+# Free tools shipped on the site: (url slug, display name) — used for the
+# Tools hub ItemList schema and the hub page's tool cards.
+FREE_TOOLS = [
+    ('faq-schema-generator', 'Free FAQ Schema Generator', 'Turn questions and answers into valid FAQPage JSON-LD.'),
+    ('geo-question-keyword-generator', 'GEO Question Keyword Generator', 'Turn one keyword into the questions people ask AI search.'),
+    ('ai-citation-score', 'AI Citation Score', 'Check whether your content has the signals AI answers cite.'),
+    ('voice-search-checker', 'Free Voice Search Checker', 'Check whether your content is written for voice search.'),
+    ('meta-title-description-checker', 'Meta Title & Description Checker', 'Check title and description length, width, and the Google preview.'),
+    ('ai-crawler-checker', 'Free AI Crawler Checker', 'Check whether AI crawlers can reach your site.'),
+    ('llms-txt-generator', 'Free llms.txt Generator', 'Generate an llms.txt file for your site.'),
+    ('ai-overview-readiness-checker', 'Free AI Overview Readiness Checker', 'Check whether your content is structured for Google AI Overviews.'),
+    ('seo-roi-calculator', 'Free SEO ROI Calculator', 'Forecast SEO revenue, ROI %, and payback month.'),
+]
 
 def _url_path(rel):
     return '/' if rel == 'index.html' else '/' + rel[:-len('/index.html')] + '/'
@@ -863,9 +1024,15 @@ def build_sitemap(posts):
     children = []
     for group in ('page', 'service', 'post'):
         entries = groups[group]
-        if not entries:
-            continue
         fname = '%s-sitemap.xml' % group
+        if not entries:
+            # No urls in this group: remove a stale child file from an
+            # earlier build, so a deleted page never stays in a sitemap.
+            stale = os.path.join(ROOT, fname)
+            if os.path.exists(stale):
+                os.remove(stale)
+                print('removed stale %s (no urls)' % fname)
+            continue
         open(os.path.join(ROOT, fname), 'w', encoding='utf-8').write(urlset(entries))
         children.append((fname, max(e[1] for e in entries)))
         total += len(entries)
@@ -893,6 +1060,192 @@ def build_sitemap(posts):
         open(robots_path, 'w', encoding='utf-8').write(robots)
         print('updated robots.txt')
 
+def regenerate_tool_faqs(html, kind, page_data):
+    """Regenerate the visible FAQ list on tool + hub pages from the yml.
+
+    The build already regenerates FAQPage schema from the yml on every
+    build, but the visible <details> list used to be static HTML — edits
+    to the yml never reached it. This keeps the two in sync automatically,
+    using the same escaping as build_service.
+    """
+    if kind not in ('tool', 'tools'):
+        return html
+    faqs = [f for f in (page_data.get('faqs') or [])
+            if isinstance(f, dict) and f.get('q') and f.get('a')]
+    if not faqs:
+        return html
+    anchor = '<p class="reveal" style="margin-top:40px">'
+    if anchor not in html:
+        print('  WARNING: no related-links anchor; visible FAQs left as-is')
+        return html
+    html = re.sub(r'<div class="faq-sec">.*?</div>', '', html, count=1, flags=re.S)
+    items = ''.join(
+        '<details class="faq-item"><summary>%s</summary><p>%s</p></details>'
+        % (htmlmod.escape(str(f['q'])), htmlmod.escape(str(f['a'])))
+        for f in faqs)
+    section = ('<div class="faq-sec"><h2>Frequently Asked Questions</h2>'
+               + items + '</div>')
+    i = html.find(anchor)
+    return html[:i] + section + '\n    ' + html[i:]
+
+def render_home_faqs(html, kind, page_data):
+    """Visible FAQ section on the homepage, regenerated from home.yml.
+
+    Same markup as service/tool pages (<div class="faq-sec"> with
+    <details class="faq-item">), wrapped in a section/container so it
+    matches the site's layout. Placed after the blog section and before
+    the CTA + footer band. The band is re-rendered by inject_chrome on
+    every build starting at '<div class="band" ...>', so the section is
+    inserted before the '<!-- CTA + FOOTER -->' comment (or the band div
+    as fallback) and survives rebuilds; any previous copy is stripped
+    first, so rebuilds stay idempotent. The matching FAQPage schema
+    comes from build_jsonld (kind 'home').
+    """
+    if kind != 'home':
+        return html
+    faqs = [f for f in (page_data.get('faqs') or [])
+            if isinstance(f, dict) and f.get('q') and f.get('a')]
+    # Strip the previous copy AND the blank lines around it, replacing
+    # them with exactly one blank line: otherwise the '\n\n' added on
+    # insert would pile up before the section on every rebuild.
+    html = re.sub(r'\n*<section class="section home-faq-sec">.*?</section>\n*',
+                  '\n\n', html, count=1, flags=re.S)
+    if not faqs:
+        return html
+    items = ''.join(
+        '<details class="faq-item"><summary>%s</summary><p>%s</p></details>'
+        % (htmlmod.escape(str(f['q'])), htmlmod.escape(str(f['a'])))
+        for f in faqs)
+    section = ('<section class="section home-faq-sec">\n  <div class="container">\n    '
+               '<div class="faq-sec"><h2>Frequently Asked Questions</h2>'
+               + items + '</div>\n  </div>\n</section>')
+    for anchor in ('<!-- CTA + FOOTER -->',
+                   '<div class="band" style="padding-bottom:24px">'):
+        if anchor in html:
+            i = html.find(anchor)
+            return html[:i] + section + '\n\n' + html[i:]
+    print('  WARNING: no CTA-band anchor; homepage FAQs left out')
+    return html
+
+def render_tool_qa(html, kind, page_data):
+    """Render the trending-question Q&A content section on tool pages
+    from the yml `qa` list (same {q, a} shape as faqs).
+
+    The answers are the same text as the matching FAQ answers, so one
+    yml edit updates both the content section and the FAQ. The section
+    goes right after "How to use it" (before the methodology heading
+    when the page has one), never targeting a question another tool
+    page owns as its primary keyword.
+    """
+    if kind not in ('tool', 'tools'):
+        return html
+    qa = [f for f in (page_data.get('qa') or [])
+          if isinstance(f, dict) and f.get('q') and f.get('a')]
+    html = re.sub(r'<div class="qa-sec">.*?</div>\n?', '', html, count=1, flags=re.S)
+    if not qa:
+        return html
+    items = ''.join(
+        '<h2 class="section-title reveal" style="margin-top:64px">%s</h2>\n    <p class="reveal">%s</p>\n    '
+        % (htmlmod.escape(str(f['q'])), htmlmod.escape(str(f['a'])))
+        for f in qa)
+    section = '<div class="qa-sec">\n    ' + items + '</div>\n\n    '
+    method_anchor = '    <h2 class="section-title reveal" style="margin-top:64px"><!-- cms:s:method_title -->'
+    if method_anchor in html:
+        i = html.find(method_anchor)
+        return html[:i] + section + html[i:]
+    faq_anchor = '<div class="faq-sec">'
+    if faq_anchor in html:
+        i = html.find(faq_anchor)
+        return html[:i] + section + html[i:]
+    print('  WARNING: no anchor for Q&A section; qa left out')
+    return html
+
+def render_tool_cta(html, kind, page_data):
+    """Per-tool CTA band: same element/theme/classes as the site-wide band,
+    but the headline + button text come from the page yml (cta_title /
+    cta_button). The shared band is re-rendered from the template on every
+    build with the site defaults, so this runs after apply_markers and
+    swaps the markers to the page-level keys with the tailored copy.
+    Pages without cta_title keep the standard band.
+    """
+    if kind != 'tool':
+        return html
+    title = (page_data.get('cta_title') or '').strip()
+    button = (page_data.get('cta_button') or '').strip()
+    if not title and not button:
+        return html
+    if title:
+        html = re.sub(r'<!-- cms:s:site\.cta_title -->.*?<!-- /cms -->',
+                      lambda m: '<!-- cms:s:cta_title -->' + htmlmod.escape(title, quote=False) + '<!-- /cms -->',
+                      html, count=1, flags=re.S)
+    if button:
+        html = re.sub(r'<!-- cms:s:site\.cta_button -->.*?<!-- /cms -->',
+                      lambda m: '<!-- cms:s:cta_button -->' + htmlmod.escape(button, quote=False) + '<!-- /cms -->',
+                      html, count=1, flags=re.S)
+    return html
+
+def render_other_tools(html, kind, rel):
+    """'Check our other tools as well' section at the bottom of tool pages.
+
+    Template-level: built from FREE_TOOLS on every build, so a future tool
+    added to FREE_TOOLS appears here automatically. The current page is
+    excluded. Placed after the related-links paragraph (and the Last
+    updated line), before the CTA band / footer. Not added to the hub —
+    the hub already lists every tool.
+    """
+    if kind != 'tool':
+        return html
+    slug = rel.split('/')[1] if rel.startswith('tools/') else None
+    if not slug:
+        return html
+    html = re.sub(r'<div class="other-tools">.*?</div>\n?', '', html, count=1, flags=re.S)
+    items = ''.join(
+        '<li><a href="/tools/%s/">%s</a> \u2014 %s</li>\n      '
+        % (t_slug, htmlmod.escape(t_name), htmlmod.escape(t_desc))
+        for t_slug, t_name, t_desc in FREE_TOOLS if t_slug != slug)
+    section = ('<div class="other-tools">\n    <h2 class="section-title reveal" style="margin-top:64px">Check our other tools as well</h2>\n'
+               '    <ul class="other-tools-list reveal">\n      ' + items + '</ul>\n    </div>\n\n    ')
+    m = re.search(r'<p class="tool-updated[^>]*>.*?</p>', html)
+    if m:
+        i = m.end()
+        return html[:i] + '\n    ' + section + html[i:]
+    rel_anchor = '<p class="reveal" style="margin-top:40px">'
+    if rel_anchor in html:
+        i = html.find(rel_anchor)
+        j = html.find('</p>', i) + len('</p>')
+        return html[:j] + '\n    ' + section + html[j:]
+    print('  WARNING: no anchor for other-tools section; section left out')
+    return html
+
+def render_service_tools(html):
+    """'Check our tools as well' section at the bottom of service pages.
+
+    Same idea as render_other_tools on tool pages, but for service pages:
+    all 9 free tools (a service page is not a tool, so nothing is
+    excluded). Template-level: built from FREE_TOOLS on every build, so a
+    future tool added to FREE_TOOLS appears here automatically. Placed
+    after the FAQ section, before the CTA band. The previous section is
+    removed and re-inserted on every build, consuming exactly the
+    whitespace the insertion adds, so rebuilds stay byte-stable.
+    """
+    html = re.sub(r'\n *<div class="other-tools">.*?</div>', '', html, count=1, flags=re.S)
+    items = ''.join(
+        '<li><a href="/tools/%s/">%s</a> \u2014 %s</li>\n      '
+        % (t_slug, htmlmod.escape(t_name), htmlmod.escape(t_desc))
+        for t_slug, t_name, t_desc in FREE_TOOLS)
+    section = ('<div class="other-tools">\n    <h2 class="section-title reveal" style="margin-top:64px">Check our tools as well</h2>\n'
+               '    <ul class="other-tools-list reveal">\n      ' + items + '</ul>\n    </div>')
+    m = re.search(r'<div class="faq-sec">.*?</div>', html, flags=re.S)
+    if m:
+        i = m.end()
+        return html[:i] + '\n    ' + section + html[i:]
+    anchor = '<section class="cta-band">'
+    if anchor in html:
+        i = html.find(anchor)
+        return html[:i] + section + '\n    ' + html[i:]
+    print('  WARNING: no anchor for service-tools section; section left out')
+    return html
+
 def build_page(rel, content_path, sdata, posts):
     html_path = os.path.join(ROOT, rel)
     if not os.path.exists(html_path):
@@ -901,15 +1254,30 @@ def build_page(rel, content_path, sdata, posts):
     html = open(html_path, encoding='utf-8').read()
     html = inject_chrome(html, sdata, posts)
     html = apply_markers(html, page_data, sdata, posts)
+    html = regenerate_tool_faqs(html, PAGE_KIND[rel], page_data)
+    html = render_home_faqs(html, PAGE_KIND[rel], page_data)
+    html = render_tool_qa(html, PAGE_KIND[rel], page_data)
+    html = render_other_tools(html, PAGE_KIND[rel], rel)
+    html = render_tool_cta(html, PAGE_KIND[rel], page_data)
     html = apply_meta(html, page_data)
     html = apply_schema(html, PAGE_KIND[rel], page_data, sdata,
                         {'path': _url_path(rel), 'posts': posts})
     html = apply_head_tags(html, _url_path(rel), page_data,
                            og_image=page_data.get('hero_image'), og_type='website')
-    open(html_path, 'w', encoding='utf-8').write(add_img_dims(html))
+    open(html_path, 'w', encoding='utf-8').write(add_srcset(add_img_dims(add_lazy(html))))
     print('built %s' % rel)
 
 _IMG_DIM_CACHE = {}
+def add_lazy(html):
+    """Below-fold images load lazily (hero, header logo and client logos stay eager)."""
+    def one(m):
+        tag = m.group(0)
+        if 'loading=' in tag or 'hero-bg' in tag or '/clients/' in tag or 'logo' in tag:
+            return tag
+        return tag[:-1] + ' loading="lazy" decoding="async">'
+    return re.sub(r'<img[^>]+>', one, html)
+
+
 def add_img_dims(html):
     """Inject width/height into <img> tags that lack them (CLS prevention),
     using each local raster image's natural size."""
@@ -938,6 +1306,47 @@ def add_img_dims(html):
         return tag[:-1] + ' width="%d" height="%d">' % dims
     return re.sub(r'<img [^>]*>', one, html)
 
+_SRCSET_CACHE = {}
+def add_srcset(html):
+    """Add responsive srcset to local images that have a smaller variant
+    on disk (e.g. foo-800.webp next to foo.webp), so phones download the
+    smaller file instead of the desktop-sized one."""
+    def one(m):
+        tag = m.group(0)
+        if 'srcset=' in tag or '/clients/' in tag:
+            return tag
+        sm = re.search(r'src="([^"]+)"', tag)
+        if not sm:
+            return tag
+        src = sm.group(1)
+        if not src.startswith('/assets/img/') or src.lower().endswith('.svg'):
+            return tag
+        stem, _, ext = src.rpartition('.')
+        cands = []
+        for w in (800, 1000, 1200):
+            variant = '%s-%d.webp' % (stem, w)
+            if variant not in _SRCSET_CACHE:
+                _SRCSET_CACHE[variant] = os.path.exists(os.path.join(ROOT, variant.lstrip('/')))
+            if _SRCSET_CACHE[variant]:
+                cands.append((w, variant))
+        if not cands:
+            return tag
+        if src not in _SRCSET_CACHE:
+            try:
+                from PIL import Image
+                with Image.open(os.path.join(ROOT, src.lstrip('/'))) as im:
+                    _SRCSET_CACHE[src] = im.size[0]
+            except Exception:
+                _SRCSET_CACHE[src] = None
+        orig_w = _SRCSET_CACHE[src]
+        if not orig_w:
+            return tag
+        parts = ['%s %dw' % (v, w) for w, v in cands]
+        parts.append('%s %dw' % (src, orig_w))
+        sizes = '(max-width: 720px) 100vw, 1920px' if 'hero' in src else '(max-width: 720px) 92vw, 800px'
+        return tag[:-1] + ' srcset="%s" sizes="%s">' % (', '.join(parts), sizes)
+    return re.sub(r'<img [^>]*>', one, html)
+
 def build_service(md_path, sdata, posts):
     fm, body = load_service_md(md_path)
     slug = os.path.splitext(os.path.basename(md_path))[0]
@@ -964,12 +1373,13 @@ def build_service(md_path, sdata, posts):
         if anchor != -1 and close != -1:
             end = close + len('<!-- /cms -->')
             html = html[:end] + section + html[end:]
+    html = render_service_tools(html)
     html = apply_meta(html, fm)
     html = apply_schema(html, 'service', page_data, sdata,
                         {'path': '/services/%s/' % slug})
     html = apply_head_tags(html, '/services/%s/' % slug, fm,
                            og_image=fm.get('image'), og_type='website')
-    open(html_path, 'w', encoding='utf-8').write(add_img_dims(html))
+    open(html_path, 'w', encoding='utf-8').write(add_srcset(add_img_dims(add_lazy(html))))
     print('built services/%s/' % slug)
 
 def main():
@@ -995,7 +1405,7 @@ def main():
                             {'path': '/blog/%s/' % fm['slug'], 'fm': fm})
         html = apply_head_tags(html, '/blog/%s/' % fm['slug'], dict(fm),
                                og_image=fm.get('image'), og_type='article')
-        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(add_img_dims(html))
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(add_srcset(add_img_dims(add_lazy(html))))
         print('wrote blog/%s/index.html' % fm['slug'])
 
     blog_data = load_yaml_file(os.path.join(ROOT, 'content', 'pages', 'blog.yml'))
@@ -1006,7 +1416,7 @@ def main():
                         {'path': '/blog/', 'posts': posts})
     html = apply_head_tags(html, '/blog/', blog_data,
                            og_image=home_data.get('hero_image'), og_type='website')
-    open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(add_img_dims(html))
+    open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(add_srcset(add_img_dims(add_lazy(html))))
     print('wrote blog/index.html (%d posts)' % len(posts))
 
     build_sitemap(posts)

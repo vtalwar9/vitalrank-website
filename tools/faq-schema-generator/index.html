@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free FAQ Schema Generator | VitalRank</title>
+<meta name="description" content="Free FAQ schema generator: turn questions and answers into valid FAQPage JSON-LD for Google and AI answers. No sign-up, runs in your browser.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.vitalrankdigital.com/#organization",
+      "name": "VitalRank",
+      "url": "https://www.vitalrankdigital.com/",
+      "description": "AI-Driven SEO & Digital Services",
+      "logo": "https://www.vitalrankdigital.com/assets/logo.svg",
+      "contactPoint": {
+        "email": "vishesh@vitalrankdigital.com",
+        "@type": "ContactPoint",
+        "contactType": "customer service"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.vitalrankdigital.com/tools/faq-schema-generator/#webpage",
+      "url": "https://www.vitalrankdigital.com/tools/faq-schema-generator/",
+      "name": "Free FAQ Schema Generator | VitalRank",
+      "isPartOf": {
+        "@id": "https://www.vitalrankdigital.com/#organization"
+      },
+      "description": "Free FAQ schema generator: turn questions and answers into valid FAQPage JSON-LD for Google and AI answers. No sign-up, runs in your browser."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.vitalrankdigital.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free SEO Tools",
+          "item": "https://www.vitalrankdigital.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Free FAQ Schema Generator",
+          "item": "https://www.vitalrankdigital.com/tools/faq-schema-generator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.vitalrankdigital.com/tools/faq-schema-generator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I use the FAQ schema generator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add each question with its answer, click Generate schema, then copy the JSON-LD into the head of your page and test it in Google's Rich Results Test."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is FAQ schema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FAQ schema is FAQPage structured data in JSON-LD format. It tells Google that a page contains a list of questions and answers, so Google and AI answers can understand them and use them when answering questions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the JSON-LD from this tool valid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes \u2014 the tool builds standard FAQPage JSON-LD from the questions and answers you enter. You can verify any output yourself by pasting it into Google's Rich Results Test before you publish it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I put the generated code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paste the script block into the head section of the page that contains the same questions and answers. The questions in the code must match questions visible on the page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does FAQ schema guarantee rich results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No \u2014 and for most websites it cannot. Google stopped showing FAQ rich results for most websites in August 2023; only government and well-known authority sites still see them. The schema is still worth adding \u2014 it helps Google and AI answers understand your questions and answers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my content sent to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The tool runs entirely in your browser. Nothing you type leaves your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does FAQ schema help AI answers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer \u2014 but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google stopped showing FAQ rich results for most websites in August 2023, so do not add schema expecting a rich result."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://www.vitalrankdigital.com/tools/faq-schema-generator/#tool",
+      "name": "Free FAQ Schema Generator",
+      "url": "https://www.vitalrankdigital.com/tools/faq-schema-generator/",
+      "applicationCategory": "SEO",
+      "operatingSystem": "Web browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.vitalrankdigital.com/#organization"
+      }
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://www.vitalrankdigital.com/tools/faq-schema-generator/">
+<meta property="og:title" content="Free FAQ Schema Generator | VitalRank">
+<meta property="og:description" content="Free FAQ schema generator — valid FAQPage JSON-LD in seconds. No sign-up, runs in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.vitalrankdigital.com/tools/faq-schema-generator/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free FAQ Schema Generator | VitalRank">
+<meta name="twitter:description" content="Free FAQ schema generator — valid FAQPage JSON-LD in seconds. No sign-up, runs in your browser.">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-bar">
+    <a class="logo" href="/" aria-label="VitalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="VitalRank" width="740" height="99"><!-- /cms --></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/"><!-- cms:s:site.nav_home -->Home<!-- /cms --></a>
+      <a href="/about-us/"><!-- cms:s:site.nav_about -->About<!-- /cms --></a>
+      <a href="/services/"><!-- cms:s:site.nav_services -->Services<!-- /cms --></a>
+      <a href="/tools/"><!-- cms:s:site.nav_tools -->Tools<!-- /cms --></a>
+      <a href="/blog/"><!-- cms:s:site.nav_blog -->Blog<!-- /cms --></a>
+      <a href="/contact/" class="nav-contact-link"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
+    </nav>
+    <a class="btn btn-outline-d" href="/contact/"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<section class="hero tall-dark tool-hero" style="min-height:72svh">
+  <div class="hero-inner">
+    <div class="container">
+      <div class="hero-center">
+        <h1><!-- cms:s:hero_title -->Free FAQ Schema Generator<!-- /cms --></h1>
+        <p><!-- cms:t:hero_subtitle -->Turn your questions and answers into valid FAQPage JSON-LD — free, in your browser.<!-- /cms --></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="label reveal"><!-- cms:s:tool_label -->Free tool<!-- /cms --></div>
+    <h2 class="section-title reveal"><!-- cms:s:tool_title -->Generate FAQ schema in seconds<!-- /cms --></h2>
+    <p class="lead reveal"><!-- cms:mi:intro_text -->Add your questions and answers below, and this tool builds valid FAQPage JSON-LD you can paste into your page. Valid FAQPage JSON-LD helps Google and AI answers understand the questions and answers on your page, so they can use them when answering. It is the same structured-data work we do in our <a href="/services/seo-consulting-services/">SEO consulting</a> and <a href="/services/technical-seo-services/">technical SEO</a> engagements, and it pairs with the <a href="/tools/geo-question-keyword-generator/">GEO question keyword generator</a> when you need the questions themselves. See all <a href="/tools/">free SEO tools</a>. Schema is one piece of getting cited — the full steps are in <a href="/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/">how to get cited by ChatGPT and Google AI Overviews</a>.<!-- /cms --></p>
+
+    <div class="form-card reveal" style="text-align:left">
+      <div id="faq-rows"></div>
+      <div class="tool-actions">
+        <button class="btn btn-outline-d" type="button" id="faq-add">+ Add question</button>
+        <button class="btn btn-outline-d" type="button" id="faq-example">Load example</button>
+        <button class="btn btn-solid" type="button" id="faq-generate">Generate schema</button>
+      </div>
+      <p class="tool-msg" id="faq-msg" role="status"></p>
+      <pre class="tool-output" id="faq-output" style="display:none"></pre>
+      <div class="tool-actions" id="faq-out-actions" style="display:none">
+        <button class="btn btn-solid" type="button" id="faq-copy">Copy code</button>
+        <button class="btn btn-outline-d" type="button" id="faq-download">Download .json</button>
+        <a class="btn btn-outline-d" href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Test in Rich Results Test ↗</a>
+      </div>
+      <p class="tool-note"><!-- cms:t:note_text -->This tool builds real, valid FAQPage JSON-LD from the questions and answers you enter — you can verify the output yourself in Google's Rich Results Test. It does not guarantee rich results or AI citations. Google stopped showing FAQ rich results for most websites in August 2023 — only government and well-known authority sites still see them — but valid schema still helps Google and AI answers understand your content.<!-- /cms --></p>
+    </div>
+
+    <h2 class="section-title reveal" style="margin-top:64px"><!-- cms:s:how_title -->How to use it<!-- /cms --></h2>
+    <p class="reveal"><!-- cms:t:how_text -->1. Add a question and its answer — one pair per row. 2. Click Generate schema to build the JSON-LD. 3. Copy the code, paste it into the head of your page, and test it in Google's Rich Results Test. The code is generated on your device; nothing you type is sent anywhere.<!-- /cms --></p>
+
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <div class="qa-sec">
+    <h2 class="section-title reveal" style="margin-top:64px">What is FAQ schema?</h2>
+    <p class="reveal">FAQ schema is FAQPage structured data in JSON-LD format. It tells Google that a page contains a list of questions and answers, so Google and AI answers can understand them and use them when answering questions.</p>
+    <h2 class="section-title reveal" style="margin-top:64px">Does FAQ schema help AI answers?</h2>
+    <p class="reveal">Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer — but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google stopped showing FAQ rich results for most websites in August 2023, so do not add schema expecting a rich result.</p>
+    </div>
+
+        <h2 class="section-title reveal" style="margin-top:64px"><!-- cms:s:method_title -->How this tool works<!-- /cms --></h2>
+    <p class="reveal"><!-- cms:t:method_text -->The generator runs entirely in your browser. Add your questions and answers, and it builds standard FAQPage JSON-LD from exactly what you typed — nothing is sent to a server, and no AI model is involved.<!-- /cms --></p>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How do I use the FAQ schema generator?</summary><p>Add each question with its answer, click Generate schema, then copy the JSON-LD into the head of your page and test it in Google&#x27;s Rich Results Test.</p></details><details class="faq-item"><summary>What is FAQ schema?</summary><p>FAQ schema is FAQPage structured data in JSON-LD format. It tells Google that a page contains a list of questions and answers, so Google and AI answers can understand them and use them when answering questions.</p></details><details class="faq-item"><summary>Is the JSON-LD from this tool valid?</summary><p>Yes — the tool builds standard FAQPage JSON-LD from the questions and answers you enter. You can verify any output yourself by pasting it into Google&#x27;s Rich Results Test before you publish it.</p></details><details class="faq-item"><summary>Where do I put the generated code?</summary><p>Paste the script block into the head section of the page that contains the same questions and answers. The questions in the code must match questions visible on the page.</p></details><details class="faq-item"><summary>Does FAQ schema guarantee rich results?</summary><p>No — and for most websites it cannot. Google stopped showing FAQ rich results for most websites in August 2023; only government and well-known authority sites still see them. The schema is still worth adding — it helps Google and AI answers understand your questions and answers.</p></details><details class="faq-item"><summary>Is my content sent to a server?</summary><p>No. The tool runs entirely in your browser. Nothing you type leaves your device.</p></details><details class="faq-item"><summary>Does FAQ schema help AI answers?</summary><p>Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer — but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google stopped showing FAQ rich results for most websites in August 2023, so do not add schema expecting a rich result.</p></details></div>
+    <p class="reveal" style="margin-top:40px">Need the questions first? Try the <a href="/tools/geo-question-keyword-generator/">GEO question keyword generator</a>, browse all <a href="/tools/">free SEO tools</a>, or explore our <a href="/services/">SEO services</a>.</p>
+    <div class="other-tools">
+    <h2 class="section-title reveal" style="margin-top:64px">Check our other tools as well</h2>
+    <ul class="other-tools-list reveal">
+      <li><a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a> — Turn one keyword into the questions people ask AI search.</li>
+      <li><a href="/tools/ai-citation-score/">AI Citation Score</a> — Check whether your content has the signals AI answers cite.</li>
+      <li><a href="/tools/voice-search-checker/">Free Voice Search Checker</a> — Check whether your content is written for voice search.</li>
+      <li><a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a> — Check title and description length, width, and the Google preview.</li>
+      <li><a href="/tools/ai-crawler-checker/">Free AI Crawler Checker</a> — Check whether AI crawlers can reach your site.</li>
+      <li><a href="/tools/llms-txt-generator/">Free llms.txt Generator</a> — Generate an llms.txt file for your site.</li>
+      <li><a href="/tools/ai-overview-readiness-checker/">Free AI Overview Readiness Checker</a> — Check whether your content is structured for Google AI Overviews.</li>
+      <li><a href="/tools/seo-roi-calculator/">Free SEO ROI Calculator</a> — Forecast SEO revenue, ROI %, and payback month.</li>
+      </ul>
+    </div>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </div>
+</section>
+<div class="band" style="padding-bottom:24px">
+  <section class="cta-band">
+    <h2 class="reveal"><!-- cms:s:cta_title -->Schema is just the start — want your whole site structured for Google and AI answers?<!-- /cms --></h2>
+    <a class="btn btn-outline-w reveal" href="/contact/"><!-- cms:s:cta_button -->Fix My Site's Schema<!-- /cms --></a>
+    <hr class="cta-divider">
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
+          <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
+          <div class="social">
+<!-- cms:list:site.social -->
+<template>
+<a href="{{url}}" aria-label="{{label}}">{{{icon}}}</a>
+</template><a href="https://www.facebook.com/facebook" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7z"/></svg></a>
+<a href="https://twitter.com" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 4h2.6l-5.7 6.6L21.3 20h-5.3l-4.1-5.4L7.1 20H4.5l6.1-7L4 4h5.4l3.7 4.9zm-.9 14.4h1.4L8.6 5.5H7.1z"/></svg></a>
+<a href="https://www.instagram.com/instagram/" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.youtube.com/youtube" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.5 12 5.5 12 5.5s-6 0-7.9.6A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.6 7.9.6 7.9.6s6 0 7.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.4 12 31 31 0 0 0 22 8.2zM10 15V9l5.2 3z"/></svg></a><!-- /cms -->
+</div>
+        </div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h3>
+<!-- cms:list:site.footer_col1 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/">Home</a>
+<a href="/about-us/">About Us</a>
+<a href="/services/">Services</a><!-- /cms -->
+</div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
+<!-- cms:list:site.footer_col2 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/tools/">Free SEO Tools</a>
+<a href="/tools/faq-schema-generator/">FAQ Schema Generator</a>
+<a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a>
+<a href="/tools/ai-citation-score/">AI Citation Score</a>
+<a href="/tools/voice-search-checker/">Voice Search Checker</a>
+<a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a>
+<a href="/tools/ai-crawler-checker/">AI Crawler Checker</a>
+<a href="/tools/llms-txt-generator/">llms.txt Generator</a>
+<a href="/tools/ai-overview-readiness-checker/">AI Overview Readiness Checker</a>
+<a href="/tools/seo-roi-calculator/">SEO ROI Calculator</a>
+<a href="/blog/">Blog</a>
+<a href="/contact/">Contact</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/terms-of-service/">Terms of Service</a>
+<a href="/cookie-policy/">Cookie Policy</a><!-- /cms -->
+</div>
+        <div class="footer-col">
+<h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
+<!-- cms:list:site.footer_col3 -->
+<template>
+<a href="{{url}}">{{label}}</a>
+</template><a href="/services/seo-consulting-services/">SEO Consulting Services for Growth</a>
+<a href="/services/technical-seo-services/">Technical SEO Services &amp; Audits</a>
+<a href="/services/enterprise-seo-services-for-large-sites/">Enterprise SEO Services for Large Sites</a>
+<a href="/services/local-seo-services/">Local SEO Services for Businesses</a>
+<a href="/services/ecommerce-seo-services/">Ecommerce SEO Services That Convert</a>
+<a href="/services/b2b-seo-services/">B2B SEO Services &amp; Consulting</a><!-- /cms -->
+</div>
+      </div>
+      <div class="footer-bottom">
+        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <div class="footer-contact">
+<!-- cms:list:site.contact_info -->
+<template>
+<span class="fc-item"><span class="fc-label">{{label}}:</span> <a href="{{href}}">{{text}}</a></span>
+</template><span class="fc-item"><span class="fc-label">Email:</span> <a href="mailto:vishesh@vitalrankdigital.com">vishesh@vitalrankdigital.com</a></span><!-- /cms -->
+        </div>
+      </div>
+    </footer>
+  </section>
+</div>
+<script src="/script.js"></script>
+<script>
+(function () {
+  var rowsEl = document.getElementById('faq-rows');
+  var outEl = document.getElementById('faq-output');
+  var msgEl = document.getElementById('faq-msg');
+  var actionsEl = document.getElementById('faq-out-actions');
+
+  function addRow(q, a) {
+    var row = document.createElement('div');
+    row.className = 'qa-row';
+    var qLabel = document.createElement('label');
+    qLabel.textContent = 'Question';
+    var qInput = document.createElement('input');
+    qInput.type = 'text';
+    qInput.placeholder = 'e.g. What is FAQ schema?';
+    qInput.setAttribute('aria-label', 'Question');
+    qInput.value = q || '';
+    var aLabel = document.createElement('label');
+    aLabel.textContent = 'Answer';
+    var aInput = document.createElement('textarea');
+    aInput.placeholder = 'Write the answer as it appears on your page.';
+    aInput.setAttribute('aria-label', 'Answer');
+    aInput.value = a || '';
+    var remove = document.createElement('button');
+    remove.type = 'button';
+    remove.className = 'btn btn-outline-d qa-remove';
+    remove.textContent = 'Remove';
+    remove.addEventListener('click', function () {
+      if (rowsEl.children.length > 1) { row.remove(); }
+    });
+    row.appendChild(qLabel);
+    row.appendChild(qInput);
+    row.appendChild(aLabel);
+    row.appendChild(aInput);
+    row.appendChild(remove);
+    rowsEl.appendChild(row);
+  }
+
+  function collect() {
+    var pairs = [];
+    var rows = rowsEl.querySelectorAll('.qa-row');
+    for (var i = 0; i < rows.length; i++) {
+      var q = rows[i].querySelector('input').value.trim();
+      var a = rows[i].querySelector('textarea').value.trim();
+      if (q || a) { pairs.push({ q: q, a: a, n: i + 1 }); }
+    }
+    return pairs;
+  }
+
+  function showMsg(text, ok) {
+    msgEl.textContent = text;
+    msgEl.style.color = ok ? '#0a7a3d' : '#b3261e';
+  }
+
+  document.getElementById('faq-add').addEventListener('click', function () { addRow('', ''); });
+
+  document.getElementById('faq-example').addEventListener('click', function () {
+    rowsEl.innerHTML = '';
+    addRow('What is FAQ schema?', 'FAQ schema is FAQPage structured data in JSON-LD format. It tells Google that a page contains questions and answers.');
+    addRow('Does FAQ schema guarantee rich results?', 'No. Google stopped showing FAQ rich results for most websites in August 2023 — only government and well-known authority sites still see them. The schema still helps Google and AI answers understand your content.');
+    showMsg('Example loaded — click Generate schema to see the JSON-LD.', true);
+  });
+
+  document.getElementById('faq-generate').addEventListener('click', function () {
+    var pairs = collect();
+    var incomplete = pairs.filter(function (p) { return !p.q || !p.a; });
+    var complete = pairs.filter(function (p) { return p.q && p.a; });
+    if (complete.length === 0) {
+      showMsg('Add at least one question with its answer first.', false);
+      outEl.style.display = 'none';
+      actionsEl.style.display = 'none';
+      return;
+    }
+    var seen = {};
+    var dupes = [];
+    complete.forEach(function (p) {
+      var key = p.q.toLowerCase();
+      if (seen[key]) { dupes.push(p.q); } else { seen[key] = true; }
+    });
+    var data = {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: complete.map(function (p) {
+        return {
+          '@type': 'Question',
+          name: p.q,
+          acceptedAnswer: { '@type': 'Answer', text: p.a }
+        };
+      })
+    };
+    outEl.textContent = JSON.stringify(data, null, 2);
+    outEl.style.display = 'block';
+    actionsEl.style.display = 'flex';
+    var msg = 'Generated valid FAQPage JSON-LD for ' + complete.length + ' question' + (complete.length > 1 ? 's' : '') + '.';
+    if (incomplete.length) { msg += ' ' + incomplete.length + ' incomplete row' + (incomplete.length > 1 ? 's were' : ' was') + ' skipped — fill in both the question and the answer.'; }
+    if (dupes.length) { msg += ' Note: a duplicate question was found — Google ignores repeated questions.'; }
+    showMsg(msg, true);
+  });
+
+  function copiedFeedback(btn) {
+    if (typeof btn === 'string') { btn = document.getElementById(btn); }
+    if (!btn) { return; }
+    var label = btn.textContent;
+    btn.textContent = 'Copied \u2713';
+    if (btn.className.indexOf('is-copied') === -1) { btn.className += ' is-copied'; }
+    setTimeout(function () { btn.textContent = label; btn.className = btn.className.replace(' is-copied', ''); }, 2000);
+  }
+
+  document.getElementById('faq-copy').addEventListener('click', function () {
+    var text = outEl.textContent;
+    function done() { showMsg('Copied — paste it into the head of your page.', true); copiedFeedback('faq-copy'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) { /* clipboard unavailable */ }
+    ta.remove();
+  }
+
+  document.getElementById('faq-download').addEventListener('click', function () {
+    var blob = new Blob([outEl.textContent], { type: 'application/ld+json' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'faq-schema.json';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  });
+
+  addRow('', '');
+  addRow('', '');
+  addRow('', '');
+})();
+</script>
+</body>
+</html>

@@ -3,14 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SEO Consulting Services for Growth | ViTalRank</title>
+<title>SEO Consulting Services for Growth | VitalRank</title>
 <meta name="description" content="Expert SEO consulting services to boost rankings, traffic, and conversions. Get data driven strategies, audits, and growth focused SEO solutions.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
@@ -19,7 +18,7 @@
     {
       "@type": "Organization",
       "@id": "https://www.vitalrankdigital.com/#organization",
-      "name": "ViTalRank",
+      "name": "VitalRank",
       "url": "https://www.vitalrankdigital.com/",
       "description": "AI-Driven SEO & Digital Services",
       "logo": "https://www.vitalrankdigital.com/assets/logo.svg",
@@ -33,7 +32,7 @@
       "@type": "WebPage",
       "@id": "https://www.vitalrankdigital.com/services/seo-consulting-services/#webpage",
       "url": "https://www.vitalrankdigital.com/services/seo-consulting-services/",
-      "name": "SEO Consulting Services for Growth | ViTalRank",
+      "name": "SEO Consulting Services for Growth | VitalRank",
       "isPartOf": {
         "@id": "https://www.vitalrankdigital.com/#organization"
       },
@@ -82,12 +81,12 @@
           "name": "What does an SEO consultant do that an in-house team may not?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An SEO consultant brings an outside, senior-level perspective \u2014 auditing your current strategy, spotting gaps a team can be too close to see, and turning them into a clear, prioritized roadmap. At ViTalRank, consulting is founder-led, so your strategy comes from the same specialist who has run SEO programs for 30+ clients and a national telecom brand."
+            "text": "An SEO consultant brings an outside, senior-level perspective \u2014 auditing your current strategy, spotting gaps a team can be too close to see, and turning them into a clear, prioritized roadmap. At VitalRank, consulting is founder-led, so your strategy comes from the same specialist who has run SEO programs for 30+ clients and a national telecom brand."
           }
         },
         {
           "@type": "Question",
-          "name": "What is included in ViTalRank's SEO consulting services?",
+          "name": "What is included in VitalRank's SEO consulting services?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Strategy and roadmapping, website and content analysis, technical SEO guidance, competitor and market insights, and AI-driven SEO insights \u2014 delivered as a prioritized plan your team can act on, not a generic audit document that sits in a drawer."
@@ -136,11 +135,12 @@
 <body>
 <header class="site-header">
   <div class="header-bar">
-    <a class="logo" href="/" aria-label="ViTalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="ViTalRank" width="740" height="99"><!-- /cms --></a>
+    <a class="logo" href="/" aria-label="VitalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="VitalRank" width="740" height="99"><!-- /cms --></a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="/"><!-- cms:s:site.nav_home -->Home<!-- /cms --></a>
       <a href="/about-us/"><!-- cms:s:site.nav_about -->About<!-- /cms --></a>
       <a href="/services/"><!-- cms:s:site.nav_services -->Services<!-- /cms --></a>
+      <a href="/tools/"><!-- cms:s:site.nav_tools -->Tools<!-- /cms --></a>
       <a href="/blog/"><!-- cms:s:site.nav_blog -->Blog<!-- /cms --></a>
       <a href="/contact/" class="nav-contact-link"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
     </nav>
@@ -149,7 +149,7 @@
   </div>
 </header>
 <section class="hero tall-dark" style="min-height:72svh">
-  <!-- cms:img:hero_image --><img class="hero-bg" src="/assets/img/home-service-card-seo-consulting.webp" alt="SEO consulting session around a table" width="1200" height="800"><!-- /cms -->
+  <!-- cms:img:hero_image --><img class="hero-bg" src="/assets/img/home-service-card-seo-consulting.webp" alt="SEO consulting session around a table" width="1200" height="800" srcset="/assets/img/home-service-card-seo-consulting-800.webp 800w, /assets/img/home-service-card-seo-consulting.webp 1200w" sizes="(max-width: 720px) 92vw, 800px"><!-- /cms -->
   <div class="hero-inner">
     <div class="container">
       <div class="hero-center">
@@ -159,12 +159,15 @@
     </div>
   </div>
 </section>
+  <div class="kw-ticker" aria-hidden="true">
+    <div class="kw-track" data-loop><span>Technical SEO</span><i>✦</i><span>GEO</span><i>✦</i><span>AEO</span><i>✦</i><span>Local SEO</span><i>✦</i><span>Ecommerce SEO</span><i>✦</i><span>Enterprise SEO</span><i>✦</i><span>AI Search Optimization</span><i>✦</i><span>Content Strategy</span><i>✦</i></div>
+  </div>
 
 <section class="section">
   <div class="container">
     <div class="detail-body">
       <aside class="sidebar">
-        <h4><!-- cms:s:sidebar_title -->What You Can Expect<!-- /cms --></h4>
+        <h3><!-- cms:s:sidebar_title -->What You Can Expect<!-- /cms --></h3>
         <ul>
 <!-- cms:list:sidebar_points -->
 <template>
@@ -174,41 +177,58 @@
 <li>Transparent communication and reporting</li>
 <li>SEO strategies built for long term results</li><!-- /cms -->
 </ul>
-        <h4><!-- cms:s:sidebar_cta_title -->Get Started With SEO Consulting<!-- /cms --></h4>
+        <h3><!-- cms:s:sidebar_cta_title -->Get Started With SEO Consulting<!-- /cms --></h3>
         <p class="cta-strong"><!-- cms:t:sidebar_cta_text -->Talk to an SEO Consultant today and start building smarter SEO strategies.<!-- /cms --></p>
         <a class="btn primary side-cta" href="/contact/">Request a Consultation</a>
       </aside>
       <div class="detail-content">
-<!-- cms:m:body:dots --><h2>Strategic SEO Consulting Built for Long Term Growth</h2>
-<p>ViTalRank offers expert SEO consulting services designed to help businesses improve search visibility, attract qualified traffic, and achieve sustainable growth. Our consulting approach combines deep SEO expertise with AI driven insights to create strategies that actually work in today’s evolving search landscape.</p>
-<p>Whether you need guidance for a new website, support during a migration, or a clear SEO roadmap, our consultants help you make confident, data backed decisions.</p>
-<h2>What Our SEO Consulting Covers</h2>
+<!-- cms:m:body:dots --><h2>Strategic Consulting Built for Long Term Growth</h2>
+<p>VitalRank’s expert SEO consulting services improve your search visibility, attract qualified traffic, and drive sustainable growth. You get deep expertise combined with AI driven insights in strategies that actually work in today’s evolving <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">search landscape</a>.</p>
+<p>Whether you need guidance for a new website, support during a migration, or a clear roadmap, you make confident, data backed decisions with expert guidance. Before you start, forecast the return with our <a href="/tools/seo-roi-calculator/">free SEO ROI calculator</a> — it turns your traffic or keyword numbers into projected revenue, ROI %, and a break-even month.</p>
+<h2>What Our Consulting Covers</h2>
 <h3>SEO Strategy &amp; Roadmapping</h3>
-<p>We build a customized SEO strategy aligned with your business goals, industry, and competition. This includes keyword planning, intent mapping, and prioritization for maximum impact.</p>
+<p>You get a customized strategy built around your business goals, industry, and competition. This includes keyword planning, intent mapping, and prioritization for maximum impact.</p>
 <h3>Website &amp; Content Analysis</h3>
-<p>We review your site structure, content quality, internal linking, and search intent alignment to identify gaps and growth opportunities.</p>
+<p>Your site structure, content quality, <a href="/services/technical-seo-services/">internal linking</a>, and search intent alignment are reviewed to identify gaps and growth opportunities.</p>
 <h3>Technical SEO Guidance</h3>
-<p>From crawlability and indexing to Core Web Vitals and mobile SEO, we provide clear technical recommendations your team can implement confidently.</p>
+<p>From crawlability and indexing to <a href="/services/technical-seo-services/">Core Web Vitals</a> and mobile performance, your team gets clear technical recommendations to implement confidently.</p>
 <h3>Competitor &amp; Market Insights</h3>
-<p>We analyze competitors to uncover keyword opportunities, content gaps, and ranking advantages you can capitalize on.</p>
-<h3>AI Driven SEO Insights</h3>
-<p>We leverage AI powered tools and forecasting models to predict performance, identify trends, and optimize faster.</p>
+<p>Your competitors are analyzed to uncover keyword opportunities, content gaps, and ranking advantages you can capitalize on.</p>
+<h3>AI Driven Insights</h3>
+<p>AI powered tools and forecasting models predict performance, identify trends, and optimize faster for you.</p>
 <h2>Who This Service Is For</h2>
-<ul class="dots"><li>Businesses needing expert SEO direction</li><li>Startups building SEO foundations</li><li>Growing brands planning scale or expansion</li><li>Enterprises needing strategic SEO oversight</li><li>Teams seeking ongoing SEO advisory support</li></ul>
-<h2>Our SEO Consulting Approach</h2>
-<p>At ViTalRank, SEO consulting is not generic advice. We take a hands on, data driven approach that blends human expertise with AI powered analysis. Every recommendation is actionable, prioritized, and aligned with measurable outcomes.</p>
-<h2>Why Choose ViTalRank for SEO Consulting</h2>
+<ul class="dots"><li>Businesses needing expert direction</li><li>Startups building search foundations</li><li>Growing brands planning scale or expansion</li><li>Enterprises needing strategic oversight</li><li>Teams seeking ongoing advisory support</li></ul>
+<h2>Our Consulting Approach</h2>
+<p>At VitalRank, SEO consulting is not generic advice. You get a hands on, data driven approach that blends human expertise with AI powered analysis. Every recommendation is actionable, prioritized, and aligned with measurable outcomes.</p>
+<h2>Why Choose VitalRank for Consulting</h2>
 <h3>Expert Led Strategy</h3>
 <p>Work directly with experienced SEO consultants who understand algorithms, intent, and growth.</p>
 <h3>Data Backed Decisions</h3>
-<p>Every recommendation is supported by analytics, research, and AI driven insights.</p>
+<p>Every recommendation is supported by GA4, Google Search Console, and SEMrush data, plus AI driven insights.</p>
 <h3>Future Ready SEO</h3>
-<p>Our consulting covers GEO, AEO, AI search, and emerging search behaviors.</p>
+<p>The consulting covers GEO, AEO, AI search, and emerging search behaviors — including <a href="/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/">how to get cited by ChatGPT and Google AI Overviews</a>.</p>
 <h2>What You Can Expect</h2>
-<ul class="dots"><li>Clear SEO roadmap and priorities</li><li>Practical recommendations, not theory</li><li>Transparent communication and reporting</li><li>SEO strategies built for long term results</li></ul>
+<ul class="dots"><li>Clear roadmap and priorities</li><li>Practical recommendations, not theory</li><li>Transparent communication and reporting</li><li>SEO strategies built for long term results</li></ul>
 <h2>Get Started With SEO Consulting</h2>
-<p>If you are looking for expert SEO consulting services that deliver clarity, confidence, and results, ViTalRank is ready to help.</p>
-<p><strong>Talk to an SEO Consultant today and start building smarter SEO strategies.</strong></p><!-- /cms --><div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>What does an SEO consultant do that an in-house team may not?</summary><p>An SEO consultant brings an outside, senior-level perspective — auditing your current strategy, spotting gaps a team can be too close to see, and turning them into a clear, prioritized roadmap. At ViTalRank, consulting is founder-led, so your strategy comes from the same specialist who has run SEO programs for 30+ clients and a national telecom brand.</p></details><details class="faq-item"><summary>What is included in ViTalRank&#x27;s SEO consulting services?</summary><p>Strategy and roadmapping, website and content analysis, technical SEO guidance, competitor and market insights, and AI-driven SEO insights — delivered as a prioritized plan your team can act on, not a generic audit document that sits in a drawer.</p></details><details class="faq-item"><summary>Do you implement the changes, or only advise?</summary><p>Consulting engagements are strategy-first — we diagnose, prioritize, and guide your team through implementation. If you want hands-on execution as well, it can be layered in through our other SEO services.</p></details><details class="faq-item"><summary>How is AI changing what SEO consulting covers?</summary><p>Search now includes AI Overviews, ChatGPT, and other answer engines, so modern consulting covers GEO and AEO alongside traditional SEO — making sure your brand is cited in AI-generated answers, not just ranked in blue links.</p></details><details class="faq-item"><summary>How soon will we see results from consulting recommendations?</summary><p>Quick technical and on-page wins can show movement within weeks, while competitive keyword gains typically build over 3 to 6 months of consistent execution. We set expectations from data and realistic forecasting, not guarantees.</p></details></div>
+<p>If you are looking for expert SEO consulting services that deliver clarity, confidence, and results, VitalRank is ready to help.</p>
+<p><strong>Talk to an SEO Consultant today and start building smarter SEO strategies.</strong></p>
+<p>Keep learning: the latest SEO and AI search thinking is on the <a href="/blog/">VitalRank blog</a>.</p>
+<h2>Related services</h2>
+<ul class="dots"><li><a href="/services/technical-seo-services/">Technical SEO Services &amp; Audits</a> — crawl, speed, mobile, and indexing fixes.</li><li><a href="/services/enterprise-seo-services-for-large-sites/">Enterprise SEO Services for Large Sites</a> — scalable SEO for complex, multi-location websites.</li><li><a href="/services/local-seo-services/">Local SEO Services for Businesses</a> — local rankings, map visibility, and traffic.</li></ul><!-- /cms --><div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>What does an SEO consultant do that an in-house team may not?</summary><p>An SEO consultant brings an outside, senior-level perspective — auditing your current strategy, spotting gaps a team can be too close to see, and turning them into a clear, prioritized roadmap. At VitalRank, consulting is founder-led, so your strategy comes from the same specialist who has run SEO programs for 30+ clients and a national telecom brand.</p></details><details class="faq-item"><summary>What is included in VitalRank&#x27;s SEO consulting services?</summary><p>Strategy and roadmapping, website and content analysis, technical SEO guidance, competitor and market insights, and AI-driven SEO insights — delivered as a prioritized plan your team can act on, not a generic audit document that sits in a drawer.</p></details><details class="faq-item"><summary>Do you implement the changes, or only advise?</summary><p>Consulting engagements are strategy-first — we diagnose, prioritize, and guide your team through implementation. If you want hands-on execution as well, it can be layered in through our other SEO services.</p></details><details class="faq-item"><summary>How is AI changing what SEO consulting covers?</summary><p>Search now includes AI Overviews, ChatGPT, and other answer engines, so modern consulting covers GEO and AEO alongside traditional SEO — making sure your brand is cited in AI-generated answers, not just ranked in blue links.</p></details><details class="faq-item"><summary>How soon will we see results from consulting recommendations?</summary><p>Quick technical and on-page wins can show movement within weeks, while competitive keyword gains typically build over 3 to 6 months of consistent execution. We set expectations from data and realistic forecasting, not guarantees.</p></details></div>
+    <div class="other-tools">
+    <h2 class="section-title reveal" style="margin-top:64px">Check our tools as well</h2>
+    <ul class="other-tools-list reveal">
+      <li><a href="/tools/faq-schema-generator/">Free FAQ Schema Generator</a> — Turn questions and answers into valid FAQPage JSON-LD.</li>
+      <li><a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a> — Turn one keyword into the questions people ask AI search.</li>
+      <li><a href="/tools/ai-citation-score/">AI Citation Score</a> — Check whether your content has the signals AI answers cite.</li>
+      <li><a href="/tools/voice-search-checker/">Free Voice Search Checker</a> — Check whether your content is written for voice search.</li>
+      <li><a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a> — Check title and description length, width, and the Google preview.</li>
+      <li><a href="/tools/ai-crawler-checker/">Free AI Crawler Checker</a> — Check whether AI crawlers can reach your site.</li>
+      <li><a href="/tools/llms-txt-generator/">Free llms.txt Generator</a> — Generate an llms.txt file for your site.</li>
+      <li><a href="/tools/ai-overview-readiness-checker/">Free AI Overview Readiness Checker</a> — Check whether your content is structured for Google AI Overviews.</li>
+      <li><a href="/tools/seo-roi-calculator/">Free SEO ROI Calculator</a> — Forecast SEO revenue, ROI %, and payback month.</li>
+      </ul>
+    </div>
 </div>
     </div>
   </div>
@@ -221,7 +241,7 @@
     <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-brand">
-          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="ViTalRank" width="740" height="99"><!-- /cms -->
+          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
           <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
           <div class="social">
 <!-- cms:list:site.social -->
@@ -234,7 +254,7 @@
 </div>
         </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h3>
 <!-- cms:list:site.footer_col1 -->
 <template>
 <a href="{{url}}">{{label}}</a>
@@ -243,15 +263,28 @@
 <a href="/services/">Services</a><!-- /cms -->
 </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
 <!-- cms:list:site.footer_col2 -->
 <template>
 <a href="{{url}}">{{label}}</a>
-</template><a href="/blog/">Blog</a>
-<a href="/contact/">Contact</a><!-- /cms -->
+</template><a href="/tools/">Free SEO Tools</a>
+<a href="/tools/faq-schema-generator/">FAQ Schema Generator</a>
+<a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a>
+<a href="/tools/ai-citation-score/">AI Citation Score</a>
+<a href="/tools/voice-search-checker/">Voice Search Checker</a>
+<a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a>
+<a href="/tools/ai-crawler-checker/">AI Crawler Checker</a>
+<a href="/tools/llms-txt-generator/">llms.txt Generator</a>
+<a href="/tools/ai-overview-readiness-checker/">AI Overview Readiness Checker</a>
+<a href="/tools/seo-roi-calculator/">SEO ROI Calculator</a>
+<a href="/blog/">Blog</a>
+<a href="/contact/">Contact</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/terms-of-service/">Terms of Service</a>
+<a href="/cookie-policy/">Cookie Policy</a><!-- /cms -->
 </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
 <!-- cms:list:site.footer_col3 -->
 <template>
 <a href="{{url}}">{{label}}</a>
@@ -264,7 +297,7 @@
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 ViTalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
 <template>

@@ -3,14 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>B2B SEO Services &amp; Consulting | ViTalRank</title>
+<title>B2B SEO Services &amp; Consulting | VitalRank</title>
 <meta name="description" content="B2B SEO services designed for long sales cycles. Drive qualified leads with strategic keyword targeting, content, and technical optimization.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
@@ -19,7 +18,7 @@
     {
       "@type": "Organization",
       "@id": "https://www.vitalrankdigital.com/#organization",
-      "name": "ViTalRank",
+      "name": "VitalRank",
       "url": "https://www.vitalrankdigital.com/",
       "description": "AI-Driven SEO & Digital Services",
       "logo": "https://www.vitalrankdigital.com/assets/logo.svg",
@@ -33,7 +32,7 @@
       "@type": "WebPage",
       "@id": "https://www.vitalrankdigital.com/services/b2b-seo-services/#webpage",
       "url": "https://www.vitalrankdigital.com/services/b2b-seo-services/",
-      "name": "B2B SEO Services & Consulting | ViTalRank",
+      "name": "B2B SEO Services & Consulting | VitalRank",
       "isPartOf": {
         "@id": "https://www.vitalrankdigital.com/#organization"
       },
@@ -87,7 +86,7 @@
         },
         {
           "@type": "Question",
-          "name": "What is included in ViTalRank's B2B SEO services?",
+          "name": "What is included in VitalRank's B2B SEO services?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "B2B keyword research and strategy, on-page and content optimization, technical SEO for B2B websites, link building and authority growth, and AI-driven insights with reporting tied to leads."
@@ -136,11 +135,12 @@
 <body>
 <header class="site-header">
   <div class="header-bar">
-    <a class="logo" href="/" aria-label="ViTalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="ViTalRank" width="740" height="99"><!-- /cms --></a>
+    <a class="logo" href="/" aria-label="VitalRank — home"><!-- cms:img:site.logo --><img src="/assets/logo.svg" alt="VitalRank" width="740" height="99"><!-- /cms --></a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="/"><!-- cms:s:site.nav_home -->Home<!-- /cms --></a>
       <a href="/about-us/"><!-- cms:s:site.nav_about -->About<!-- /cms --></a>
       <a href="/services/"><!-- cms:s:site.nav_services -->Services<!-- /cms --></a>
+      <a href="/tools/"><!-- cms:s:site.nav_tools -->Tools<!-- /cms --></a>
       <a href="/blog/"><!-- cms:s:site.nav_blog -->Blog<!-- /cms --></a>
       <a href="/contact/" class="nav-contact-link"><!-- cms:s:site.nav_contact -->Contact<!-- /cms --></a>
     </nav>
@@ -149,7 +149,7 @@
   </div>
 </header>
 <section class="hero tall-dark" style="min-height:72svh">
-  <!-- cms:img:hero_image --><img class="hero-bg" src="/assets/img/service-card-b2b-seo.webp" alt="B2B SEO strategy review" width="1200" height="800"><!-- /cms -->
+  <!-- cms:img:hero_image --><img class="hero-bg" src="/assets/img/service-card-b2b-seo.webp" alt="B2B SEO strategy review" width="1200" height="800" srcset="/assets/img/service-card-b2b-seo-800.webp 800w, /assets/img/service-card-b2b-seo.webp 1200w" sizes="(max-width: 720px) 92vw, 800px"><!-- /cms -->
   <div class="hero-inner">
     <div class="container">
       <div class="hero-center">
@@ -159,12 +159,15 @@
     </div>
   </div>
 </section>
+  <div class="kw-ticker" aria-hidden="true">
+    <div class="kw-track" data-loop><span>Technical SEO</span><i>✦</i><span>GEO</span><i>✦</i><span>AEO</span><i>✦</i><span>Local SEO</span><i>✦</i><span>Ecommerce SEO</span><i>✦</i><span>Enterprise SEO</span><i>✦</i><span>AI Search Optimization</span><i>✦</i><span>Content Strategy</span><i>✦</i></div>
+  </div>
 
 <section class="section">
   <div class="container">
     <div class="detail-body">
       <aside class="sidebar">
-        <h4><!-- cms:s:sidebar_title -->What You Can Expect<!-- /cms --></h4>
+        <h3><!-- cms:s:sidebar_title -->What You Can Expect<!-- /cms --></h3>
         <ul>
 <!-- cms:list:sidebar_points -->
 <template>
@@ -175,30 +178,30 @@
 <li>Clear reporting and AI-driven recommendations</li>
 <li>Consistent lead generation and business growth</li><!-- /cms -->
 </ul>
-        <h4><!-- cms:s:sidebar_cta_title -->Get Started With B2B SEO<!-- /cms --></h4>
+        <h3><!-- cms:s:sidebar_cta_title -->Get Started With B2B SEO<!-- /cms --></h3>
         <p class="cta-strong"><!-- cms:t:sidebar_cta_text -->Request a B2B SEO Consultation today and start driving targeted leads.<!-- /cms --></p>
         <a class="btn primary side-cta" href="/contact/">Request a Consultation</a>
       </aside>
       <div class="detail-content">
 <!-- cms:m:body:dots --><h2>SEO Solutions That Drive Leads and Revenue for B2B Companies</h2>
-<p>ViTalRank delivers B2B SEO services designed to help businesses attract, engage, and convert high-quality leads. Our strategies focus on driving targeted traffic from decision-makers and growing your brand authority in competitive B2B markets.</p>
-<p>Our B2B SEO approach combines traditional SEO, AI-driven insights, and industry best practices to generate measurable results.</p>
+<p>VitalRank delivers B2B SEO services designed to help businesses attract, engage, and convert high-quality leads. You get strategies focused on driving targeted traffic from decision-makers — who research on Google and LinkedIn — and growing your brand authority in competitive B2B markets.</p>
+<p>Traditional SEO, AI-driven insights, and industry best practices combine to generate measurable results.</p>
 <h2>What Our B2B SEO Services Include</h2>
 <h3>B2B Keyword Research &amp; Strategy</h3>
-<p>We identify high-value keywords that align with your products, services, and buyer personas, focusing on search intent and lead potential.</p>
+<p>You get high-value keywords that align with your products, services, and buyer personas, focusing on <a href="https://developers.google.com/search/docs/essentials">search intent</a> and lead potential.</p>
 <h3>On-Page &amp; Content Optimization</h3>
-<p>We optimize pages to ensure relevance, clarity, and authority, improving search rankings and user engagement while supporting the buyer journey.</p>
+<p>Your pages are optimized to ensure relevance, clarity, and authority, improving search rankings and user engagement while supporting the buyer journey.</p>
 <h3>Technical SEO for B2B Websites</h3>
-<p>We address technical challenges like site speed, crawlability, and structured data, ensuring search engines can efficiently index and rank your website.</p>
+<p>Your <a href="/services/technical-seo-services/">technical challenges</a> — site speed, crawlability, and structured data — are addressed, so search engines can efficiently index and rank your website.</p>
 <h3>Link Building &amp; Authority Growth</h3>
-<p>We help build your website’s authority through strategic, white-hat link building that strengthens trust and improves rankings in competitive B2B markets.</p>
+<p>Your website’s authority is built through strategic, white-hat link building that strengthens trust and improves rankings in <a href="/services/enterprise-seo-services-for-large-sites/">competitive B2B markets</a>.</p>
 <h3>AI-Driven Insights &amp; Reporting</h3>
-<p>We leverage AI tools to analyze trends, forecast opportunities, and refine strategies for maximum impact, delivering clear, actionable reports.</p>
+<p>AI tools analyze GA4 and Google Search Console data to spot trends, forecast opportunities, and refine strategies for maximum impact, with clear, actionable reports delivered to you. Decision-makers are already asking AI for vendor shortlists — see <a href="/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/">how to get cited by ChatGPT and Google AI Overviews</a>.</p>
 <h2>Who Needs B2B SEO Services</h2>
 <ul class="dots"><li>B2B companies targeting niche industries</li><li>Businesses looking to generate qualified leads online</li><li>SaaS companies and professional services firms</li><li>Companies aiming to improve brand authority and market share</li><li>Businesses targeting enterprise clients or long sales cycles</li></ul>
 <h2>Our B2B SEO Approach</h2>
-<p>We combine research-driven strategies with AI insights to optimize B2B websites for lead generation and authority building. Every initiative is designed to align with your business goals and maximize ROI.</p>
-<h2>Why Choose ViTalRank for B2B SEO</h2>
+<p>Research-driven strategies combined with AI insights optimize B2B websites for lead generation and authority building. Every initiative is designed to align with your business goals and maximize ROI.</p>
+<h2>Why Choose VitalRank for B2B SEO</h2>
 <h3>Expert B2B SEO Team</h3>
 <p>Specialists experienced in complex B2B markets and buyer-driven search behavior.</p>
 <h3>Lead-Focused Strategies</h3>
@@ -206,12 +209,28 @@
 <h3>AI-Powered Optimization</h3>
 <p>Leverage advanced analytics and AI insights to continuously improve results.</p>
 <h3>Scalable &amp; Sustainable Growth</h3>
-<p>Our strategies grow with your business while maintaining long-term performance.</p>
+<p>Your strategies grow with your business while maintaining long-term performance.</p>
 <h2>What You Can Expect</h2>
 <ul class="dots"><li>Strategic keyword targeting for B2B buyers</li><li>Optimized content and site structure</li><li>Improved website authority and rankings</li><li>Clear reporting and AI-driven recommendations</li><li>Consistent lead generation and business growth</li></ul>
 <h2>Get Started With B2B SEO</h2>
-<p>If your business wants to generate more high-quality leads and dominate your industry online, ViTalRank’s B2B SEO services can help.</p>
-<p><strong>Request a B2B SEO Consultation today and start driving targeted leads.</strong></p><!-- /cms --><div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How is B2B SEO different from B2C SEO?</summary><p>B2B buyers research longer and search with different intent — fewer, higher-value searches, often from decision-makers comparing vendors. B2B SEO targets the full journey, from problem-aware research to the vendor shortlist.</p></details><details class="faq-item"><summary>What is included in ViTalRank&#x27;s B2B SEO services?</summary><p>B2B keyword research and strategy, on-page and content optimization, technical SEO for B2B websites, link building and authority growth, and AI-driven insights with reporting tied to leads.</p></details><details class="faq-item"><summary>Can SEO generate leads, not just traffic?</summary><p>Yes — that is the point of B2B SEO done right. We target high-intent keywords and build content that answers decision-makers&#x27; questions, so organic search feeds your pipeline, not just your pageview count.</p></details><details class="faq-item"><summary>How does AI search affect B2B buying?</summary><p>Decision-makers increasingly ask ChatGPT and Google AI Overviews for vendor comparisons. Our GEO and AEO work helps your brand get cited in those answers, so you make the shortlist before the first call.</p></details><details class="faq-item"><summary>How long does B2B SEO take to produce leads?</summary><p>Early visibility gains often appear within the first few months, while consistent lead flow typically builds over 4 to 6 months as authority and content depth grow. Timelines depend on how competitive your market is — we forecast from data, not promises.</p></details></div>
+<p>If your business wants to generate more high-quality leads and dominate your industry online, VitalRank’s B2B SEO services can help.</p>
+<p><strong>Request a B2B SEO Consultation today and start driving targeted leads.</strong></p>
+<h2>Related services</h2>
+<ul class="dots"><li><a href="/services/local-seo-services/">Local SEO Services for Businesses</a> — local rankings, map visibility, and traffic.</li><li><a href="/services/ecommerce-seo-services/">Ecommerce SEO Services That Convert</a> — product and category optimization that grows sales.</li><li><a href="/services/enterprise-seo-services-for-large-sites/">Enterprise SEO Services for Large Sites</a> — scalable SEO for complex, multi-location websites.</li></ul><!-- /cms --><div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How is B2B SEO different from B2C SEO?</summary><p>B2B buyers research longer and search with different intent — fewer, higher-value searches, often from decision-makers comparing vendors. B2B SEO targets the full journey, from problem-aware research to the vendor shortlist.</p></details><details class="faq-item"><summary>What is included in VitalRank&#x27;s B2B SEO services?</summary><p>B2B keyword research and strategy, on-page and content optimization, technical SEO for B2B websites, link building and authority growth, and AI-driven insights with reporting tied to leads.</p></details><details class="faq-item"><summary>Can SEO generate leads, not just traffic?</summary><p>Yes — that is the point of B2B SEO done right. We target high-intent keywords and build content that answers decision-makers&#x27; questions, so organic search feeds your pipeline, not just your pageview count.</p></details><details class="faq-item"><summary>How does AI search affect B2B buying?</summary><p>Decision-makers increasingly ask ChatGPT and Google AI Overviews for vendor comparisons. Our GEO and AEO work helps your brand get cited in those answers, so you make the shortlist before the first call.</p></details><details class="faq-item"><summary>How long does B2B SEO take to produce leads?</summary><p>Early visibility gains often appear within the first few months, while consistent lead flow typically builds over 4 to 6 months as authority and content depth grow. Timelines depend on how competitive your market is — we forecast from data, not promises.</p></details></div>
+    <div class="other-tools">
+    <h2 class="section-title reveal" style="margin-top:64px">Check our tools as well</h2>
+    <ul class="other-tools-list reveal">
+      <li><a href="/tools/faq-schema-generator/">Free FAQ Schema Generator</a> — Turn questions and answers into valid FAQPage JSON-LD.</li>
+      <li><a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a> — Turn one keyword into the questions people ask AI search.</li>
+      <li><a href="/tools/ai-citation-score/">AI Citation Score</a> — Check whether your content has the signals AI answers cite.</li>
+      <li><a href="/tools/voice-search-checker/">Free Voice Search Checker</a> — Check whether your content is written for voice search.</li>
+      <li><a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a> — Check title and description length, width, and the Google preview.</li>
+      <li><a href="/tools/ai-crawler-checker/">Free AI Crawler Checker</a> — Check whether AI crawlers can reach your site.</li>
+      <li><a href="/tools/llms-txt-generator/">Free llms.txt Generator</a> — Generate an llms.txt file for your site.</li>
+      <li><a href="/tools/ai-overview-readiness-checker/">Free AI Overview Readiness Checker</a> — Check whether your content is structured for Google AI Overviews.</li>
+      <li><a href="/tools/seo-roi-calculator/">Free SEO ROI Calculator</a> — Forecast SEO revenue, ROI %, and payback month.</li>
+      </ul>
+    </div>
 </div>
     </div>
   </div>
@@ -224,7 +243,7 @@
     <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-brand">
-          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="ViTalRank" width="740" height="99"><!-- /cms -->
+          <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
           <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
           <div class="social">
 <!-- cms:list:site.social -->
@@ -237,7 +256,7 @@
 </div>
         </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col1_title -->Company<!-- /cms --></h3>
 <!-- cms:list:site.footer_col1 -->
 <template>
 <a href="{{url}}">{{label}}</a>
@@ -246,15 +265,28 @@
 <a href="/services/">Services</a><!-- /cms -->
 </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
 <!-- cms:list:site.footer_col2 -->
 <template>
 <a href="{{url}}">{{label}}</a>
-</template><a href="/blog/">Blog</a>
-<a href="/contact/">Contact</a><!-- /cms -->
+</template><a href="/tools/">Free SEO Tools</a>
+<a href="/tools/faq-schema-generator/">FAQ Schema Generator</a>
+<a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a>
+<a href="/tools/ai-citation-score/">AI Citation Score</a>
+<a href="/tools/voice-search-checker/">Voice Search Checker</a>
+<a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a>
+<a href="/tools/ai-crawler-checker/">AI Crawler Checker</a>
+<a href="/tools/llms-txt-generator/">llms.txt Generator</a>
+<a href="/tools/ai-overview-readiness-checker/">AI Overview Readiness Checker</a>
+<a href="/tools/seo-roi-calculator/">SEO ROI Calculator</a>
+<a href="/blog/">Blog</a>
+<a href="/contact/">Contact</a>
+<a href="/privacy-policy/">Privacy Policy</a>
+<a href="/terms-of-service/">Terms of Service</a>
+<a href="/cookie-policy/">Cookie Policy</a><!-- /cms -->
 </div>
         <div class="footer-col">
-<h4><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h4>
+<h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
 <!-- cms:list:site.footer_col3 -->
 <template>
 <a href="{{url}}">{{label}}</a>
@@ -267,7 +299,7 @@
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 ViTalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
 <template>

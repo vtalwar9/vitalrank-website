@@ -1,0 +1,46 @@
+seo_title: Free SEO Tools | VitalRank
+meta_description: 'Free SEO tools from VitalRank: FAQ schema, GEO questions, AI citation,
+  overviews, voice search, meta titles, robots.txt, llms.txt, and ROI. In-browser.'
+og_title: Free SEO Tools | VitalRank
+og_description: Free, in-browser SEO tools for AI search — FAQ schema, GEO questions,
+  AI scores, voice search, and more. No sign-up.
+hero_title: Free SEO Tools
+hero_subtitle: Free tools that run in your browser — no sign-up, no cost.
+tools_label: Free tools
+tools_title: Free SEO tools for AI search
+intro_text: Every tool here is free, runs entirely in your browser, and needs no sign-up.
+  Start with the [FAQ schema generator](/tools/faq-schema-generator/) to turn your
+  questions and answers into valid FAQPage JSON-LD, use the [GEO question keyword
+  generator](/tools/geo-question-keyword-generator/) to find the conversational questions
+  people ask AI search, or check the [AI citation score](/tools/ai-citation-score/)
+  to see whether your content has the signals AI answers cite. New tools check [voice
+  search readiness](/tools/voice-search-checker/), [meta titles and descriptions](/tools/meta-title-description-checker/),
+  [AI crawler access](/tools/ai-crawler-checker/), and [AI Overview readiness](/tools/ai-overview-readiness-checker/),
+  generate an [llms.txt](/tools/llms-txt-generator/) for your site, or forecast the
+  return with the [SEO ROI calculator](/tools/seo-roi-calculator/). All nine are built
+  for [AEO and GEO](/services/seo-consulting-services/) — the same work behind our
+  [SEO services](/services/).
+tools_note: 'Nine free tools — each one built the same way: free, in your browser,
+  no sign-up, and honest about what it can and cannot verify.'
+faqs:
+- q: Are VitalRank's free SEO tools really free?
+  a: Yes. Every tool on this page is free to use, with no sign-up, no account, and
+    no usage limit. The tools run in your browser, so your input never leaves your
+    device.
+- q: Do I need to install anything to use the tools?
+  a: No. The tools run in your web browser on any device. There is nothing to install
+    and nothing to connect.
+- q: What is the difference between SEO, AEO, and GEO?
+  a: SEO helps your pages rank in search results. AEO (answer engine optimization)
+    helps your content get picked as the direct answer. GEO (generative engine optimization)
+    helps your brand get cited by AI answers in tools like ChatGPT, Perplexity, and
+    Google AI Overviews.
+- q: Can these tools replace a full SEO audit?
+  a: No. They handle one focused job each — schema code, or question ideas. A full
+    audit also covers technical issues, content gaps, and competitors, which is what
+    our SEO consulting and technical SEO services do.
+- q: Which tools check AI search readiness?
+  a: Four of them check different parts — the AI citation score checks citation signals,
+    the AI Overview readiness checker checks Overview-ready structure, the voice search
+    checker checks spoken answers, and the AI crawler checker checks whether AI crawlers
+    can reach your site at all.

@@ -1,0 +1,121 @@
+title: Free SEO ROI Calculator
+seo_title: Free SEO ROI Calculator | VitalRank
+meta_description: "Free SEO ROI calculator: forecast revenue, ROI % and payback month from your traffic or keyword targets. In-browser, no sign-up."
+og_title: Free SEO ROI Calculator | VitalRank
+og_description: Free SEO ROI calculator — forecast revenue, ROI %, and break-even month from your own numbers. A forecast, not a guarantee.
+hero_title: Free SEO ROI Calculator
+hero_subtitle: Forecast SEO revenue, ROI, and payback — free, in your browser.
+tool_label: Free tool
+tool_title: What will SEO return for you?
+intro_text: >
+  Pick a mode below and this free SEO ROI calculator forecasts what SEO could return — monthly and yearly revenue, ROI %, and the month it pays for itself. New site mode starts from how many keywords you want to target (assuming 1,000 average monthly searches per keyword); Existing site mode starts from your current organic visitors and expected growth. Every field is a dropdown — no typing — and every step of the math is shown, so you can check it. It is the same return-on-investment thinking behind our [SEO consulting](/services/seo-consulting-services/) work — and it pairs with the [AI citation score](/tools/ai-citation-score/) when you also want to check whether AI answers will cite you. See all [free SEO tools](/tools/).
+how_title: How to use it
+how_text: '1. Pick New site (you are starting from scratch) or Existing site (you already get organic traffic). 2. Choose a value from each dropdown — each field has a short note saying what the number is and where to find it. 3. Click Calculate ROI. You get current and projected revenue, extra revenue, ROI %, and a break-even month — with every step shown.'
+method_title: How this tool works
+method_text: >-
+  The calculator runs entirely in your browser. New site mode multiplies
+  your keyword count by 1,000 average monthly searches per keyword (a fixed
+  assumption), then by the click-through
+  rate for your target position (Backlinko's published curve), then by
+  conversion rate and order value. Existing site mode multiplies your
+  visitors by conversion rate and order value, then grows the traffic by
+  the percentage you pick. ROI % is (extra revenue − cost) ÷ cost × 100, on
+  profit when you enter a gross margin. Break-even uses a 12-month ramp:
+  revenue builds gradually from current to projected, and the first month
+  cumulative extra profit covers cumulative cost is the break-even month.
+  Nothing is sent to a server.
+note_text: This is a forecast from the numbers you picked, not a measurement or a guarantee. SEO results vary by competition, budget, and starting position — no tool can promise a return.
+cta_title: "Numbers tell the story — want us to turn your SEO into revenue you can measure?"
+cta_button: "Get Revenue-Focused SEO"
+qa:
+- q: How do you calculate SEO ROI?
+  a: >-
+    Take the extra revenue SEO brings in, subtract what SEO costs, divide by
+    the cost, and multiply by 100. In symbols: (extra revenue − SEO cost) ÷
+    SEO cost × 100. This calculator does that for you from your own traffic
+    or keyword numbers.
+- q: What is a good SEO ROI?
+  a: >-
+    It depends on your industry. First Page Sage's published client data
+    shows 3-year averages from 317% for eCommerce to 702% for B2B SaaS and
+    1,389% for real estate — and 748% for its thought-leadership SEO tier.
+    Those are one agency's client averages, not a market median, so use them
+    as a rough guide and judge your own campaign on your own numbers.
+- q: How long does SEO take to pay for itself?
+  a: >-
+    Break-even often lands around month 4–7 for a well-run campaign, though
+    it varies widely — First Page Sage's industry data runs from 5 months
+    (construction) to 14 months (legal services). Meaningful ROI usually
+    takes 6–18 months. This calculator estimates your break-even month from
+    your own numbers using a 12-month ramp; it is an estimate, not a promise.
+- q: Is SEO worth it?
+  a: >-
+    It depends on your numbers: if the extra revenue from organic traffic
+    comfortably covers the cost over a year, it usually is — especially
+    because organic traffic keeps working after you stop paying per click.
+    Run your own figures through this calculator, and compare with what the
+    same budget would buy in paid ads.
+- q: Is SEO better than PPC?
+  a: >-
+    For the long term, usually yes: SEO keeps bringing traffic after you
+    stop paying, while PPC stops the moment you stop spending — First Page
+    Sage's data puts B2B SEO at 748% over three years against 36% for B2B
+    PPC over a comparable window. PPC still wins for speed and testing. Most
+    businesses run both: PPC for fast results, SEO for compounding returns.
+faqs:
+- q: How do I use the SEO ROI calculator?
+  a: Pick New site or Existing site, choose a value from each dropdown, and click Calculate ROI. You get current and projected revenue, ROI %, and a break-even month — plus every step of the math, so you can check it.
+- q: How do you calculate SEO ROI?
+  a: >-
+    Take the extra revenue SEO brings in, subtract what SEO costs, divide by
+    the cost, and multiply by 100. In symbols: (extra revenue − SEO cost) ÷
+    SEO cost × 100. This calculator does that for you from your own traffic
+    or keyword numbers.
+- q: What is the SEO ROI formula?
+  a: >-
+    ROI % = (revenue from SEO − cost of SEO) ÷ cost of SEO × 100. Use extra
+    revenue — the revenue SEO adds on top of what you already earn — not
+    total revenue. If you know your gross margin, apply it first so ROI
+    reflects profit, not just sales.
+- q: What is a good SEO ROI?
+  a: >-
+    It depends on your industry. First Page Sage's published client data
+    shows 3-year averages from 317% for eCommerce to 702% for B2B SaaS and
+    1,389% for real estate — and 748% for its thought-leadership SEO tier.
+    Those are one agency's client averages, not a market median, so use them
+    as a rough guide and judge your own campaign on your own numbers.
+- q: How long does SEO take to pay for itself?
+  a: >-
+    Break-even often lands around month 4–7 for a well-run campaign, though
+    it varies widely — First Page Sage's industry data runs from 5 months
+    (construction) to 14 months (legal services). Meaningful ROI usually
+    takes 6–18 months. This calculator estimates your break-even month from
+    your own numbers using a 12-month ramp; it is an estimate, not a promise.
+- q: Is SEO worth it?
+  a: >-
+    It depends on your numbers: if the extra revenue from organic traffic
+    comfortably covers the cost over a year, it usually is — especially
+    because organic traffic keeps working after you stop paying per click.
+    Run your own figures through this calculator, and compare with what the
+    same budget would buy in paid ads.
+- q: How do I track SEO revenue in GA4?
+  a: >-
+    In GA4, use the Traffic acquisition report filtered to Organic Search,
+    and set up conversions with a value — ecommerce revenue or a value per
+    lead. Tie revenue to the organic channel, not to all traffic, and compare
+    against the period before SEO work started.
+- q: What should I include in SEO costs?
+  a: >-
+    Include everything SEO costs you: agency fees or staff time, tools, and
+    content production. Do not include unrelated marketing spend.
+    Undercounting costs inflates ROI — if you leave out team time, the
+    return looks bigger than it is.
+- q: Is SEO better than PPC?
+  a: >-
+    For the long term, usually yes: SEO keeps bringing traffic after you
+    stop paying, while PPC stops the moment you stop spending — First Page
+    Sage's data puts B2B SEO at 748% over three years against 36% for B2B
+    PPC over a comparable window. PPC still wins for speed and testing. Most
+    businesses run both: PPC for fast results, SEO for compounding returns.
+- q: Is my input sent to a server?
+  a: No. The calculation runs entirely in your browser. Nothing you pick leaves your device.
