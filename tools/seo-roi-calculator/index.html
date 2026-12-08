@@ -171,9 +171,11 @@
 <meta property="og:description" content="Free SEO ROI calculator — forecast revenue, ROI %, and break-even month from your own numbers. A forecast, not a guarantee.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.vitalrankdigital.com/tools/seo-roi-calculator/">
+<meta property="og:image" content="https://www.vitalrankdigital.com/assets/img/home-hero-blur.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free SEO ROI Calculator | VitalRank">
 <meta name="twitter:description" content="Free SEO ROI calculator — forecast revenue, ROI %, and break-even month from your own numbers. A forecast, not a guarantee.">
+<meta name="twitter:image" content="https://www.vitalrankdigital.com/assets/img/home-hero-blur.webp">
 </head>
 <body>
 <header class="site-header">
@@ -191,6 +193,7 @@
     <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
   </div>
 </header>
+<main>
 <section class="hero tall-dark tool-hero" style="min-height:72svh">
   <div class="hero-inner">
     <div class="container">
@@ -238,10 +241,12 @@
           <option value="9">Position 9</option>
           <option value="10">Position 10</option>
         </select>
+        <div class="ctr-wrap">
         <table class="ctr-table" aria-label="Average organic click-through rate by position">
           <tr><th>Position</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
           <tr><td>CTR</td><td>27.6%</td><td>15.8%</td><td>11.0%</td><td>8.4%</td><td>6.3%</td><td>4.9%</td><td>3.9%</td><td>3.3%</td><td>2.7%</td><td>2.4%</td></tr>
         </table>
+        </div>
         <p class="field-tip">Average organic click-through rate by position — Backlinko's analysis of about 4 million Google search results (updated April 2025). Averages across all query types, before AI Overviews — your own Search Console data beats any benchmark.</p>
         <label class="tool-field" for="roi-ncr">Conversion rate</label>
         <p class="field-tip">Share of visitors who become a lead or order. Find it in GA4 or your store: conversions ÷ visitors × 100.</p>
@@ -345,7 +350,7 @@
         <button class="btn btn-outline-d" type="button" id="roi-example">Try an example</button>
       </div>
       <p class="tool-msg" id="roi-msg" role="status"></p>
-      <div id="roi-results" style="display:none">
+      <div id="roi-results" class="tool-result" hidden>
         <div class="roi-row"><span class="roi-label">Current monthly revenue</span><span class="roi-value" id="roi-cur-rev">–</span></div>
         <div class="roi-row"><span class="roi-label">Projected visits / month</span><span class="roi-value" id="roi-proj-visits">–</span></div>
         <div class="roi-row"><span class="roi-label">Projected conversions / month</span><span class="roi-value" id="roi-proj-conv">–</span></div>
@@ -414,6 +419,18 @@
     
     
     
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     <div class="qa-sec">
     <h2 class="section-title reveal" style="margin-top:64px">How do you calculate SEO ROI?</h2>
     <p class="reveal">Take the extra revenue SEO brings in, subtract what SEO costs, divide by the cost, and multiply by 100. In symbols: (extra revenue − SEO cost) ÷ SEO cost × 100. This calculator does that for you from your own traffic or keyword numbers.</p>
@@ -430,6 +447,18 @@
         <h2 class="section-title reveal" style="margin-top:64px"><!-- cms:s:method_title -->How this tool works<!-- /cms --></h2>
     <p class="reveal"><!-- cms:t:method_text -->The calculator runs entirely in your browser. New site mode multiplies your keyword count by 1,000 average monthly searches per keyword (a fixed assumption), then by the click-through rate for your target position (Backlinko's published curve), then by conversion rate and order value. Existing site mode multiplies your visitors by conversion rate and order value, then grows the traffic by the percentage you pick. ROI % is (extra revenue − cost) ÷ cost × 100, on profit when you enter a gross margin. Break-even uses a 12-month ramp: revenue builds gradually from current to projected, and the first month cumulative extra profit covers cumulative cost is the break-even month. Nothing is sent to a server.<!-- /cms --></p>
 
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     
     
     
@@ -530,8 +559,33 @@
     
     
     
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
   </div>
 </section>
+</main>
 <div class="band" style="padding-bottom:24px">
   <section class="cta-band">
     <h2 class="reveal"><!-- cms:s:cta_title -->Numbers tell the story — want us to turn your SEO into revenue you can measure?<!-- /cms --></h2>
@@ -541,7 +595,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
-          <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
+          <p><!-- cms:t:site.footer_text -->An AI-powered SEO agency for AI-driven SEO &amp; digital services<!-- /cms --></p>
           <div class="social">
 <!-- cms:list:site.social -->
 <template>
@@ -562,25 +616,12 @@
 <a href="/services/">Services</a><!-- /cms -->
 </div>
         <div class="footer-col">
-<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
+<h3><!-- cms:s:site.footer_col2_title -->Explore<!-- /cms --></h3>
 <!-- cms:list:site.footer_col2 -->
 <template>
-<a href="{{url}}">{{label}}</a>
-</template><a href="/tools/">Free SEO Tools</a>
-<a href="/tools/faq-schema-generator/">FAQ Schema Generator</a>
-<a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a>
-<a href="/tools/ai-citation-score/">AI Citation Score</a>
-<a href="/tools/voice-search-checker/">Voice Search Checker</a>
-<a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a>
-<a href="/tools/ai-crawler-checker/">AI Crawler Checker</a>
-<a href="/tools/llms-txt-generator/">llms.txt Generator</a>
-<a href="/tools/ai-overview-readiness-checker/">AI Overview Readiness Checker</a>
-<a href="/tools/seo-roi-calculator/">SEO ROI Calculator</a>
-<a href="/blog/">Blog</a>
-<a href="/contact/">Contact</a>
-<a href="/privacy-policy/">Privacy Policy</a>
-<a href="/terms-of-service/">Terms of Service</a>
-<a href="/cookie-policy/">Cookie Policy</a><!-- /cms -->
+<a class="btn btn-outline-w footer-btn" href="{{url}}">{{label}}</a>
+</template><a class="btn btn-outline-w footer-btn" href="/tools/">Free SEO Tools</a>
+<a class="btn btn-outline-w footer-btn" href="/blog/">Blog</a><!-- /cms -->
 </div>
         <div class="footer-col">
 <h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
@@ -597,6 +638,7 @@
       </div>
       <div class="footer-bottom">
         <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
 <template>
@@ -660,10 +702,11 @@
   function reducedMotion() {
     return (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   }
-  /* Result count-up: tween a result value from 0 to its final text. The final
-     value is never changed — only how it is displayed. Reduced motion (or no
-     requestAnimationFrame) shows the final value immediately. A per-element
-     run token stops an older tween overwriting a newer calculation. */
+  /* Smooth count-up, 1200ms ease-out cubic — same timing/easing as the
+     homepage stat counters (Vishesh, 2026-12-07: number animations were
+     too fast and not smooth). The old 700ms tween was fast; audit fix #8
+     had made this instant, but smooth animation is preferred. Calculation
+     unchanged; call sites still call tweenText(el, finalText). */
   function tweenText(el, finalText) {
     var m = /^([^0-9]*)([0-9][0-9,]*(?:\.[0-9]+)?)([\s\S]*)$/.exec(finalText);
     if (!m || typeof requestAnimationFrame !== 'function' || reducedMotion()) {
@@ -675,7 +718,7 @@
     var isMoney = pre.indexOf('$') !== -1;
     var run = (el._tweenRun || 0) + 1;
     el._tweenRun = run;
-    var t0 = null, dur = 700;
+    var t0 = null, dur = 1200;
     function fmt(v) {
       if (isMoney) { return '$' + Math.round(v).toLocaleString('en-US'); }
       if (isPct) { return (Math.round(v * 10) / 10) + '%'; }
@@ -686,7 +729,7 @@
       if (t0 === null) { t0 = ts; }
       var k = Math.min((ts - t0) / dur, 1), e = 1 - Math.pow(1 - k, 3);
       el.textContent = pre + fmt(num * e) + suf;
-      if (k < 1) { requestAnimationFrame(tick); } else { el.textContent = finalText; }
+      if (k < 1) { requestAnimationFrame(tick); }
     }
     requestAnimationFrame(tick);
   }
@@ -703,7 +746,7 @@
     modeToggleEl.className = 'tool-actions mode-toggle' + (m === 'existing' ? ' mode-existing' : '');
     modeNewBtn.className = 'btn mode-btn' + (m === 'new' ? ' is-active' : '');
     modeExistingBtn.className = 'btn mode-btn' + (m === 'existing' ? ' is-active' : '');
-    resultsEl.style.display = 'none';
+    resultsEl.hidden = true;
     msgEl.textContent = '';
   }
   function syncGrowth() {
@@ -734,7 +777,7 @@
     }
     if (!ok) {
       showMsg('Pick a value for every field — every dropdown needs a choice.', false);
-      resultsEl.style.display = 'none';
+      resultsEl.hidden = true;
       return;
     }
     var curRev, projVisits, projConv, projRev, extra, steps = [];
@@ -797,7 +840,7 @@
     costNoteEl.style.display = costKnown ? 'none' : 'block';
     stepsEl.innerHTML = '';
     steps.forEach(function (s) { var p = document.createElement('p'); p.textContent = s; stepsEl.appendChild(p); });
-    resultsEl.style.display = 'block';
+    resultsEl.hidden = false;
     showMsg('Forecast ready — every step is shown below.', true);
     var lines = ['SEO ROI Calculator — forecast', 'Mode: ' + (mode === 'new' ? 'New site' : 'Existing site')];
     if (mode === 'new') {

@@ -3,44 +3,20 @@
   document.documentElement.classList.add('js');
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* Refresh should reopen the page at the top, not where you left it
+     (Vishesh, 2026-12-07). Browsers restore the scroll position on reload
+     by default; 'manual' stops that. Anchor links (#faq etc.) still jump
+     to their target as usual. */
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+
   /* ---- cinematic motion pack (site-wide template) ---- */
   if (!reduceMotion) {
-    // 1. Masked word reveals on hero H1s, section titles, CTA heading.
-    //    Runs before the .reveal observer below so it can take over those nodes.
-    //    CMS markers are HTML comments: only text nodes are split, markers survive.
-    //    Deferred one frame past first paint: the DOM writes here forced a
-    //    reflow (PageSpeed Insights, Dec 2026). Targets keep .reveal until
-    //    this runs, so nothing flashes.
-    var runMasks = function(){
-    var maskTargets = document.querySelectorAll('.hero h1, .section-title, .cta-band h2');
-    maskTargets.forEach(function(el){
-      el.classList.add('mask-split');
-      el.classList.remove('reveal');
-      Array.prototype.slice.call(el.childNodes).forEach(function(n){
-        if (n.nodeType !== 3 || !n.textContent.trim()) return;
-        var frag = document.createDocumentFragment();
-        n.textContent.split(/(\s+)/).forEach(function(part){
-          if (!part) return;
-          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
-          var m = document.createElement('span'); m.className = 'wmask';
-          var w = document.createElement('span'); w.className = 'wword'; w.textContent = part;
-          m.appendChild(w); frag.appendChild(m);
-        });
-        el.replaceChild(frag, n);
-      });
-      var wi = 0;
-      el.querySelectorAll('.wword').forEach(function(w){ w.style.animationDelay = (wi++ * 0.06) + 's'; });
-    });
-    if ('IntersectionObserver' in window) {
-      var mio = new IntersectionObserver(function(es){
-        es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); mio.unobserve(e.target); } });
-      }, {threshold: 0.3});
-      maskTargets.forEach(function(m){ mio.observe(m); });
-    } else {
-      maskTargets.forEach(function(m){ m.classList.add('in'); });
-    }
-    };
-    if ('requestAnimationFrame' in window) { requestAnimationFrame(runMasks); } else { runMasks(); }
+    // 1. Headings: NO clip/mask reveal any more (removed Dec 7, 2026, audit
+    //    fix #1). The masked word split hid H1 words (translateY 112% in
+    //    overflow:hidden) until an observer fired, so first paint showed
+    //    half-cut or missing headline lines. Headings keep their .reveal
+    //    class and fade in via the scroll-reveal observer below
+    //    (opacity/transform only, starting at 30% opacity).
 
     // 2. Particle field injected into every page hero (one lightweight canvas
     //    per hero; pauses off-screen and when the tab is hidden).
@@ -91,10 +67,16 @@
     function animateCount(el){
       var m = el.textContent.trim().match(/^([^\d]*)(\d+)([\s\S]*)$/);
       if (!m) return;
-      var pre = m[1], num = parseInt(m[2], 10), suf = m[3], t0 = null, dur = 1200;
+      /* About stats (.stat-num, e.g. 300%+) use a slower ease-in-out so the
+         big numbers don't shoot up at the start — ease-out cubic hits ~58%
+         in the first quarter, which reads as "too fast" (Vishesh, 2026-12-07).
+         Homepage .fc-value keeps the 1200ms ease-out it already had. */
+      var isStat = el.classList && el.classList.contains('stat-num');
+      var pre = m[1], num = parseInt(m[2], 10), suf = m[3], t0 = null, dur = isStat ? 1800 : 1200;
       function tick(t){
         if (!t0) t0 = t;
-        var k = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - k, 3);
+        var k = Math.min((t - t0) / dur, 1);
+        var e = isStat ? (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2) : 1 - Math.pow(1 - k, 3);
         el.textContent = pre + Math.round(num * e) + suf;
         if (k < 1) requestAnimationFrame(tick);
       }
@@ -344,8 +326,18 @@
     });
   }
 
-  // Duplicate marquee/testimonial tracks for seamless loops
+  // Duplicate marquee/testimonial tracks for seamless loops.
+  // NOTE (Dec 7, 2026 audit fix #4): innerHTML re-parses the track, so the
+  // cloned <img>s are brand-new elements. The blur-up code above only
+  // attaches load listeners to the originals, so a clone that inherited
+  // the .lz class (blur 12px, opacity .55) never got its .done and stayed
+  // blurred/grey forever. Clear .lz on clones that already loaded, and
+  // give the rest a load listener.
   document.querySelectorAll('[data-loop]').forEach(function(track){
     track.innerHTML += track.innerHTML;
+    track.querySelectorAll('img.lz').forEach(function(img){
+      if (img.complete && img.naturalWidth) { img.classList.remove('lz'); img.classList.add('done'); }
+      else { img.addEventListener('load', function(){ img.classList.remove('lz'); img.classList.add('done'); }, {once:true}); }
+    });
   });
 })();

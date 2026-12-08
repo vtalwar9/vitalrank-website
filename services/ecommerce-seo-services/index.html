@@ -148,6 +148,7 @@
     <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
   </div>
 </header>
+<main>
 <section class="hero tall-dark" style="min-height:72svh">
   <!-- cms:img:hero_image --><img class="hero-bg" src="/assets/img/service-card-ecommerce-seo.webp" alt="Ecommerce SEO team reviewing analytics" width="1200" height="800" srcset="/assets/img/service-card-ecommerce-seo-800.webp 800w, /assets/img/service-card-ecommerce-seo.webp 1200w" sizes="(max-width: 720px) 92vw, 800px"><!-- /cms -->
   <div class="hero-inner">
@@ -167,7 +168,7 @@
   <div class="container">
     <div class="detail-body">
       <aside class="sidebar">
-        <h3><!-- cms:s:sidebar_title -->What You Can Expect<!-- /cms --></h3>
+        <h2 class="sidebar-h"><!-- cms:s:sidebar_title -->What You Can Expect<!-- /cms --></h2>
         <ul>
 <!-- cms:list:sidebar_points -->
 <template>
@@ -178,7 +179,7 @@
 <li>AI-driven insights for smarter decisions</li>
 <li>Long-term ecommerce SEO growth</li><!-- /cms -->
 </ul>
-        <h3><!-- cms:s:sidebar_cta_title -->Get Started With Ecommerce SEO<!-- /cms --></h3>
+        <h2 class="sidebar-h"><!-- cms:s:sidebar_cta_title -->Get Started With Ecommerce SEO<!-- /cms --></h2>
         <p class="cta-strong"><!-- cms:t:sidebar_cta_text -->Request an Ecommerce SEO Consultation today and unlock your store’s full potential.<!-- /cms --></p>
         <a class="btn primary side-cta" href="/contact/">Request a Consultation</a>
       </aside>
@@ -237,6 +238,7 @@
     </div>
   </div>
 </section>
+</main>
 <div class="band" style="padding-bottom:24px">
   <section class="cta-band">
     <h2 class="reveal"><!-- cms:s:site.cta_title -->Ready to transform your business?<!-- /cms --></h2>
@@ -246,7 +248,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
-          <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
+          <p><!-- cms:t:site.footer_text -->An AI-powered SEO agency for AI-driven SEO &amp; digital services<!-- /cms --></p>
           <div class="social">
 <!-- cms:list:site.social -->
 <template>
@@ -267,25 +269,12 @@
 <a href="/services/">Services</a><!-- /cms -->
 </div>
         <div class="footer-col">
-<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
+<h3><!-- cms:s:site.footer_col2_title -->Explore<!-- /cms --></h3>
 <!-- cms:list:site.footer_col2 -->
 <template>
-<a href="{{url}}">{{label}}</a>
-</template><a href="/tools/">Free SEO Tools</a>
-<a href="/tools/faq-schema-generator/">FAQ Schema Generator</a>
-<a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a>
-<a href="/tools/ai-citation-score/">AI Citation Score</a>
-<a href="/tools/voice-search-checker/">Voice Search Checker</a>
-<a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a>
-<a href="/tools/ai-crawler-checker/">AI Crawler Checker</a>
-<a href="/tools/llms-txt-generator/">llms.txt Generator</a>
-<a href="/tools/ai-overview-readiness-checker/">AI Overview Readiness Checker</a>
-<a href="/tools/seo-roi-calculator/">SEO ROI Calculator</a>
-<a href="/blog/">Blog</a>
-<a href="/contact/">Contact</a>
-<a href="/privacy-policy/">Privacy Policy</a>
-<a href="/terms-of-service/">Terms of Service</a>
-<a href="/cookie-policy/">Cookie Policy</a><!-- /cms -->
+<a class="btn btn-outline-w footer-btn" href="{{url}}">{{label}}</a>
+</template><a class="btn btn-outline-w footer-btn" href="/tools/">Free SEO Tools</a>
+<a class="btn btn-outline-w footer-btn" href="/blog/">Blog</a><!-- /cms -->
 </div>
         <div class="footer-col">
 <h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
@@ -302,6 +291,7 @@
       </div>
       <div class="footer-bottom">
         <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
 <template>

@@ -36,7 +36,22 @@ Key prefixes:  site.*       -> content/settings/site.yml
                (service markdown body is addressable as key "body")
 """
 import re, glob, os, html as htmlmod, json
-from datetime import datetime, date
+from datetime import datetime, date, timezone, timedelta
+
+# Site timezone for schema.org datetimes: America/New_York (EST, UTC-5 in Dec).
+# Rich Results Test flags date-only values as "invalid datetime / missing
+# timezone" (Dec 7, 2026 audit), so dates are emitted as full ISO datetimes.
+TZ_SITE = timezone(timedelta(hours=-5))
+def _iso_date_str(s):
+    """'2026-12-01' -> '2026-12-01T00:00:00-05:00' (already-full values pass through)."""
+    s = str(s)
+    return s if 'T' in s else s + 'T00:00:00-05:00'
+def _iso_mtime(path):
+    return datetime.fromtimestamp(os.path.getmtime(path), tz=TZ_SITE).isoformat()
+
+# Default share image for pages with no hero image of their own (tools hub,
+# tool pages, legal pages). Reuses the existing homepage hero image.
+DEFAULT_OG_IMAGE = '/assets/img/home-hero-blur.webp'
 
 try:
     import yaml
@@ -73,7 +88,7 @@ CHROME_CTA_FOOTER = """
       <div class="footer-grid">
         <div class="footer-brand">
           <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
-          <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
+          <p><!-- cms:t:site.footer_text -->An AI-powered SEO agency for AI-driven SEO &amp; digital services<!-- /cms --></p>
           <div class="social">
 <!-- cms:list:site.social -->
 <template>
@@ -91,10 +106,10 @@ CHROME_CTA_FOOTER = """
 <!-- /cms -->
 </div>
         <div class="footer-col">
-<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
+<h3><!-- cms:s:site.footer_col2_title -->Explore<!-- /cms --></h3>
 <!-- cms:list:site.footer_col2 -->
 <template>
-<a href="{{url}}">{{label}}</a>
+<a class="btn btn-outline-w footer-btn" href="{{url}}">{{label}}</a>
 </template>
 <!-- /cms -->
 </div>
@@ -109,6 +124,7 @@ CHROME_CTA_FOOTER = """
       </div>
       <div class="footer-bottom">
         <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
 <template>
@@ -156,6 +172,14 @@ def inject_chrome(html, sdata, posts):
                 while bs > 0 and html[bs - 1] == '\n':
                     bs -= 1
                 html = html[:bs] + '\n' + footer_html.strip('\n') + '\n' + html[si:]
+    # <main> landmark (Dec 7, 2026 PSI audit: it was missing site-wide).
+    # Wrap the page content between the header and the CTA/footer band.
+    # Idempotent: skipped when a <main> is already present.
+    if '<main' not in html:
+        hi = html.find('</header>')
+        bi = html.find('<div class="band" style="padding-bottom:24px">')
+        if hi != -1 and bi != -1 and bi > hi:
+            html = html[:hi + len('</header>')] + '\n<main>' + html[hi + len('</header>'):bi] + '</main>\n' + html[bi:]
     return html
 
 
@@ -181,15 +205,13 @@ MID_TEMPLATE = """
 
 <!-- chrome:header -->
 
-<section class="hero tall-dark" style="min-height:72svh">
-  {HERO_IMG_TAG}
-  <div class="hero-inner">
-    <div class="container">
-      <div class="hero-center">
-        {DATE_PILL}
-        {H1_TAG}
-      </div>
+<section class="post-hero-top">
+  <div class="container">
+    <div class="post-hero-head">
+      {DATE_PILL}
+      {H1_TAG}
     </div>
+    {HERO_IMG_TAG}
   </div>
 </section>
 
@@ -484,6 +506,11 @@ def apply_head_tags(html, path, data, og_image=None, og_type='website'):
     title = data.get('og_title') or data.get('seo_title') or data.get('title') or 'VitalRank'
     desc = (data.get('og_description') or data.get('meta_description')
             or data.get('description') or '')
+    # Pages with no hero image of their own (tools hub, tool pages, legal
+    # pages) used to ship with no og:image at all (Dec 7, 2026 audit B).
+    # Fall back to the existing homepage hero image — no new artwork.
+    if not og_image:
+        og_image = DEFAULT_OG_IMAGE
     lines = ['<link rel="canonical" href="%s%s">' % (SITE_URL, path),
              '<meta property="og:title" content="%s">'
              % htmlmod.escape(str(title), quote=True)]
@@ -690,7 +717,8 @@ def build_jsonld(kind, page_data, sdata, extra=None):
             'itemListElement': [
                 {'@type': 'ListItem', 'position': i + 1,
                  'item': {'@type': 'Service', '@id': SITE_URL + '/services/%s/#service' % slug,
-                          'name': title, 'url': SITE_URL + '/services/%s/' % slug}}
+                          'name': title, 'url': SITE_URL + '/services/%s/' % slug,
+                          'provider': {'@id': org_id}}}
                 for i, (slug, title, _, _) in enumerate(_service_list())
             ],
         })
@@ -731,7 +759,11 @@ def build_jsonld(kind, page_data, sdata, extra=None):
                 {'@type': 'ListItem', 'position': i + 1,
                  'item': {'@type': 'WebApplication',
                           '@id': SITE_URL + '/tools/%s/#tool' % slug,
-                          'name': name, 'url': SITE_URL + '/tools/%s/' % slug}}
+                          'name': name, 'url': SITE_URL + '/tools/%s/' % slug,
+                          'applicationCategory': 'SEO',
+                          'operatingSystem': 'Web browser',
+                          'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+                          'provider': {'@id': org_id}}}
                 for i, (slug, name, _desc) in enumerate(FREE_TOOLS)
             ],
         })
@@ -744,7 +776,10 @@ def build_jsonld(kind, page_data, sdata, extra=None):
                           '@id': SITE_URL + '/blog/%s/#article' % fm['slug'],
                           'headline': fm.get('title'),
                           'url': SITE_URL + '/blog/%s/' % fm['slug'],
-                          'datePublished': fm.get('date')}}
+                          'author': {'@type': 'Person',
+                                     'name': (fm.get('author') or 'Vishesh Talwar').split(',')[0].strip(),
+                                     'url': SITE_URL + '/about-us/'},
+                          'datePublished': _iso_date_str(fm.get('date'))}}
                 for i, fm in enumerate(extra.get('posts', []))
             ],
         })
@@ -762,10 +797,10 @@ def build_jsonld(kind, page_data, sdata, extra=None):
         if fm.get('description'):
             article['description'] = fm['description']
         if fm.get('date'):
-            article['datePublished'] = fm['date']
+            article['datePublished'] = _iso_date_str(fm['date'])
         src = fm.get('_src')
         if src and os.path.exists(src):
-            article['dateModified'] = date.fromtimestamp(os.path.getmtime(src)).isoformat()
+            article['dateModified'] = _iso_mtime(src)
         img = _abs_url(fm.get('image'))
         if img:
             article['image'] = img
@@ -872,7 +907,7 @@ def render_post(fm):
     body_html = wrap_article_sections(md_to_html(fm['body_md']))
     body_indented = '\n'.join(('      ' + ln) if ln.strip() else ln for ln in body_html.split('\n'))
     meta = '<meta name="description" content="%s">' % htmlmod.escape(fm['description'], quote=True)
-    hero = '<img class="hero-bg" src="%s" alt="%s">' % (
+    hero = '<img class="post-hero-img" src="%s" alt="%s">' % (
         htmlmod.escape(fm['image'], quote=True), htmlmod.escape(fm.get('image_alt', ''), quote=True))
     if fm.get('seo_title'):
         out = PRE_TITLE + '<title>' + htmlmod.escape(str(fm['seo_title'])) + '</title>'
@@ -890,11 +925,10 @@ def render_post(fm):
     faq_html = ''
     faqs = parse_faqs_field(fm.get('faqs'))
     if faqs:
-        parts = ['\n    <section class="post-faq reveal">\n      <h2>Frequently Asked Questions</h2>']
+        parts = ['\n    <section class="post-faq reveal">\n      <div class="faq-sec">\n      <h2>Frequently Asked Questions</h2>']
         for f in faqs:
-            parts.append('      <h3>' + htmlmod.escape(f['q']) + '</h3>')
-            parts.append('      <p>' + htmlmod.escape(f['a']) + '</p>')
-        parts.append('    </section>')
+            parts.append('      <details class="faq-item"><summary>' + htmlmod.escape(f['q']) + '</summary><p>' + htmlmod.escape(f['a']) + '</p></details>')
+        parts.append('      </div>\n    </section>')
         faq_html = '\n'.join(parts)
     tools_items = ''.join(
         '<li><a href="/tools/%s/">%s</a> \u2014 %s</li>\n      '
@@ -909,16 +943,15 @@ def render_index(posts):
     cards = []
     for fm in posts:
         cards.append(
-            '      <a class="blog-card reveal" href="/blog/%s/">\n'
+            '      <a class="blog-card reveal" href="/blog/%s/" aria-label="%s">\n'
             '        <img src="%s" alt="%s">\n'
             '        <span class="date-pill">%s</span>\n'
-            '        <span class="card-title">%s</span>\n'
             '      </a>' % (
                 fm['slug'],
+                htmlmod.escape(fm['title'], quote=True),
                 htmlmod.escape(fm['image'], quote=True),
                 htmlmod.escape(fm.get('card_alt', fm.get('image_alt', '')), quote=True),
-                display_date(fm['date_obj']),
-                htmlmod.escape(fm['title'])))
+                display_date(fm['date_obj'])))
     return INDEX_PRE + '\n'.join(cards) + '\n    ' + INDEX_POST
 
 PAGE_MAP = {
@@ -1272,7 +1305,10 @@ def add_lazy(html):
     """Below-fold images load lazily (hero, header logo and client logos stay eager)."""
     def one(m):
         tag = m.group(0)
-        if 'loading=' in tag or 'hero-bg' in tag or '/clients/' in tag or 'logo' in tag:
+        # CMS <template> tags ({{...}} placeholders) must never be touched:
+        # add_lazy once re-added loading="lazy" to the client-logo template,
+        # which would have reintroduced the blurred-logo bug for new logos.
+        if 'loading=' in tag or '{{' in tag or 'hero-bg' in tag or '/clients/' in tag or 'logo' in tag:
             return tag
         return tag[:-1] + ' loading="lazy" decoding="async">'
     return re.sub(r'<img[^>]+>', one, html)

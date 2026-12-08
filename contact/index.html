@@ -85,6 +85,7 @@
     <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
   </div>
 </header>
+<main>
 <section class="hero tall-dark" style="min-height:72svh">
   <!-- cms:img:hero_image --><img class="hero-bg" src="/assets/img/contact-hero.webp" alt="Business meeting" width="1920" height="1280" srcset="/assets/img/contact-hero-1200.webp 1200w, /assets/img/contact-hero.webp 1920w" sizes="(max-width: 720px) 100vw, 1920px"><!-- /cms -->
   <div class="hero-inner">
@@ -112,16 +113,24 @@
         <input type="hidden" name="form-name" value="contact">
         <p style="display:none"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="form-row">
-          <!-- cms:a:form_name_ph:placeholder --><input type="text" name="name" placeholder="Your name" aria-label="Your name" required><!-- /cms -->
-          <!-- cms:a:form_email_ph:placeholder --><input type="email" name="email" placeholder="Your email" aria-label="Your email" required><!-- /cms -->
+          <div>
+            <label for="cf-name">Your name</label>
+            <!-- cms:a:form_name_ph:placeholder --><input type="text" id="cf-name" name="name" placeholder="Your name" aria-label="Your name" required><!-- /cms -->
+          </div>
+          <div>
+            <label for="cf-email">Your email</label>
+            <!-- cms:a:form_email_ph:placeholder --><input type="email" id="cf-email" name="email" placeholder="Your email" aria-label="Your email" required><!-- /cms -->
+          </div>
         </div>
-        <!-- cms:a:form_msg_ph:placeholder --><textarea name="message" placeholder="How can we help?" aria-label="How can we help?" required></textarea><!-- /cms -->
+        <label for="cf-message">Your message</label>
+        <!-- cms:a:form_msg_ph:placeholder --><textarea id="cf-message" name="message" placeholder="How can we help?" aria-label="How can we help?" required></textarea><!-- /cms -->
         <p style="margin-top:24px"><button class="btn btn-solid" type="submit"><!-- cms:s:form_button -->Send message<!-- /cms --></button></p>
       </form>
       <div class="form-note" id="form-note"><!-- cms:t:form_note -->Thanks for reaching out! Your message has been sent — we'll get back to you soon.<!-- /cms --></div>
     </div>
   </div>
 </section>
+</main>
 <div class="band" style="padding-bottom:24px">
   <section class="cta-band">
     <h2 class="reveal"><!-- cms:s:site.cta_title -->Ready to transform your business?<!-- /cms --></h2>
@@ -131,7 +140,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <!-- cms:img:site.logo_white --><img src="/assets/logo-white.svg" alt="VitalRank" width="740" height="99"><!-- /cms -->
-          <p><!-- cms:t:site.footer_text -->Industry-leading consulting firm with innovative solutions<!-- /cms --></p>
+          <p><!-- cms:t:site.footer_text -->An AI-powered SEO agency for AI-driven SEO &amp; digital services<!-- /cms --></p>
           <div class="social">
 <!-- cms:list:site.social -->
 <template>
@@ -152,25 +161,12 @@
 <a href="/services/">Services</a><!-- /cms -->
 </div>
         <div class="footer-col">
-<h3><!-- cms:s:site.footer_col2_title -->Pages<!-- /cms --></h3>
+<h3><!-- cms:s:site.footer_col2_title -->Explore<!-- /cms --></h3>
 <!-- cms:list:site.footer_col2 -->
 <template>
-<a href="{{url}}">{{label}}</a>
-</template><a href="/tools/">Free SEO Tools</a>
-<a href="/tools/faq-schema-generator/">FAQ Schema Generator</a>
-<a href="/tools/geo-question-keyword-generator/">GEO Question Keyword Generator</a>
-<a href="/tools/ai-citation-score/">AI Citation Score</a>
-<a href="/tools/voice-search-checker/">Voice Search Checker</a>
-<a href="/tools/meta-title-description-checker/">Meta Title &amp; Description Checker</a>
-<a href="/tools/ai-crawler-checker/">AI Crawler Checker</a>
-<a href="/tools/llms-txt-generator/">llms.txt Generator</a>
-<a href="/tools/ai-overview-readiness-checker/">AI Overview Readiness Checker</a>
-<a href="/tools/seo-roi-calculator/">SEO ROI Calculator</a>
-<a href="/blog/">Blog</a>
-<a href="/contact/">Contact</a>
-<a href="/privacy-policy/">Privacy Policy</a>
-<a href="/terms-of-service/">Terms of Service</a>
-<a href="/cookie-policy/">Cookie Policy</a><!-- /cms -->
+<a class="btn btn-outline-w footer-btn" href="{{url}}">{{label}}</a>
+</template><a class="btn btn-outline-w footer-btn" href="/tools/">Free SEO Tools</a>
+<a class="btn btn-outline-w footer-btn" href="/blog/">Blog</a><!-- /cms -->
 </div>
         <div class="footer-col">
 <h3><!-- cms:s:site.footer_col3_title -->Services<!-- /cms --></h3>
@@ -187,6 +183,7 @@
       </div>
       <div class="footer-bottom">
         <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
 <template>

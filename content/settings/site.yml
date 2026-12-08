@@ -1,6 +1,6 @@
 site_name: VitalRank
 tagline: AI-Driven SEO & Digital Services
-footer_text: Industry-leading consulting firm with innovative solutions
+footer_text: An AI-powered SEO agency for AI-driven SEO & digital services
 logo: /assets/logo.svg
 logo_alt: VitalRank
 logo_white: /assets/logo-white.svg
@@ -44,38 +44,12 @@ footer_col1:
   label: About Us
 - url: /services/
   label: Services
-footer_col2_title: Pages
+footer_col2_title: Explore
 footer_col2:
 - url: /tools/
   label: Free SEO Tools
-- url: /tools/faq-schema-generator/
-  label: FAQ Schema Generator
-- url: /tools/geo-question-keyword-generator/
-  label: GEO Question Keyword Generator
-- url: /tools/ai-citation-score/
-  label: AI Citation Score
-- url: /tools/voice-search-checker/
-  label: Voice Search Checker
-- url: /tools/meta-title-description-checker/
-  label: Meta Title & Description Checker
-- url: /tools/ai-crawler-checker/
-  label: AI Crawler Checker
-- url: /tools/llms-txt-generator/
-  label: llms.txt Generator
-- url: /tools/ai-overview-readiness-checker/
-  label: AI Overview Readiness Checker
-- url: /tools/seo-roi-calculator/
-  label: SEO ROI Calculator
 - url: /blog/
   label: Blog
-- url: /contact/
-  label: Contact
-- url: /privacy-policy/
-  label: Privacy Policy
-- url: /terms-of-service/
-  label: Terms of Service
-- url: /cookie-policy/
-  label: Cookie Policy
 footer_col3_title: Services
 footer_col3:
 - url: /services/seo-consulting-services/
