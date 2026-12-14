@@ -1,13 +1,14 @@
-seo_title: AI-Powered SEO Agency | VitalRank
-meta_description: VitalRank is an AI-powered SEO agency helping businesses rank higher, win AI search visibility, and turn organic traffic into revenue.
-og_title: AI-Powered SEO Agency | VitalRank
+seo_title: AI SEO Agency | AI-Powered SEO Services | VitalRank
+meta_description: VitalRank is an AI SEO agency helping businesses rank higher, win AI search visibility, and turn organic traffic into revenue.
+og_title: AI SEO Agency | AI-Powered SEO Services | VitalRank
 og_description: Advanced SEO consulting services, AI-driven SEO strategies, and digital
   growth solutions.
-hero_title: AI-powered SEO Agency
+hero_title: AI SEO Agency
 hero_title_line2: AI-Driven SEO & Digital Services
-hero_subtitle: VitalRank is an AI-powered SEO agency and your trusted partner for advanced SEO consulting services,
+hero_subtitle: VitalRank is an AI SEO agency and your trusted partner for advanced SEO consulting services,
   AI-driven SEO strategies, and digital growth solutions. Your rankings improve, your traffic grows,
   and your ROI goes up with data driven SEO, GEO, AEO, and AI led strategies built for modern search engines.
+og_image: /assets/img/og-card.jpg
 hero_image: /assets/img/home-hero-blur.webp
 hero_image_alt: SEO analytics dashboards with rising search rankings and AI search network
 hero_btn1: Contact Us
@@ -64,7 +65,8 @@ approach_title: Innovative approach to consulting
 approach_lead: At VitalRank, SEO is not guesswork. You get human expertise combined with
   [AI powered analysis](/services/seo-consulting-services/) and [strategies](/services/) aligned with search intent, algorithms,
   and business outcomes. Every decision is backed by data, testing, and continuous
-  optimization.
+  optimization. VitalRank is an AI SEO agency based in East Windsor, New Jersey,
+  serving businesses across New Jersey and New York.
 approach_points:
 - text: A long-term partnership built around your goals
 - text: You get actionable plans to achieve your goals
@@ -75,7 +77,7 @@ banner_link: Read our story
 why_label: Why choose us
 why_title: Delivering value to our clients
 why_lead: VitalRank partners with growth focused businesses that want more than rankings.
-  You get [SEO strategies](/services/) built on 6+ years of hands-on work.
+  You get [SEO strategies](/services/) built on 6+ years of hands-on work. You track keywords, traffic, and next actions in your own client dashboard with live data — never a static slide deck.
 why_cards:
 - url: /about-us/
   icon: <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -132,7 +134,7 @@ commit_label: Our commitment
 commit_title: Real Results. Ethical SEO. Long Term Growth.
 commit_lead: VitalRank is committed to delivering sustainable SEO growth using ethical,
   future ready strategies. Your brand stays visible across [traditional search](/services/technical-seo-services/), [AI answers](/services/seo-consulting-services/), and evolving
-  search experiences — with quality, transparency, and measurable impact. And because we explain every step in plain language, you always know what is happening with your growth.
+  search experiences — with quality, transparency, and measurable impact. And because we explain every step in plain language, you always know what is happening with your growth. Want a first estimate before we talk? Run your numbers through our free [SEO ROI calculator](/tools/seo-roi-calculator/) — it forecasts revenue, ROI %, and a break-even month from your own traffic or keyword targets.
 commit_btn: Request an audit
 testi_label: Testimonials
 testi_title: What Our Clients Say
@@ -155,7 +157,15 @@ faqs:
 - q: How much does SEO cost?
   a: SEO costs depend on the scope of the work. Most clients work with us on a monthly retainer,
     and we tailor the scope and price after a quick audit of your site. There is no fixed package
-    price — request an audit through the contact page and we will send a tailored proposal.
+    price — request an audit through the contact page and we will send a tailored proposal. You can also forecast the return first with our free SEO ROI calculator on this site.
+- q: Do you require a long-term contract?
+  a: No long lock-in. Engagements run on a monthly retainer, scoped after a quick audit of your site, and the
+    scope can scale up or down as your priorities change. The aim is a long-term partnership you choose to
+    continue, not a contract you are locked into.
+- q: How is reporting handled?
+  a: You get your own client dashboard with live data — keywords, traffic, movers, and recommended next
+    actions — instead of a static slide deck once a month. Audits are delivered the same way, as a live
+    dashboard you can check any time, with plain-language notes on what changed and what happens next.
 - q: What is GEO and AEO?
   a: GEO (generative engine optimization) is getting your brand cited in AI answers from ChatGPT,
     Perplexity and Google AI Overviews. AEO (answer engine optimization) is optimizing your content

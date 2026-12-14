@@ -40,6 +40,11 @@ faqs:
 - q: Do you work with our developers?
   a: Yes. Every recommendation comes as a clear, prioritized implementation plan your developers can execute, and
     we validate the fixes once they are live so nothing is left half-done.
+- q: How much do technical SEO services cost?
+  a: It depends on the size of your site and how much is actually broken — a focused audit of a small site is
+    a different job from crawl, indexing, and Core Web Vitals work across thousands of pages. We start with
+    the audit, prioritize every fix by impact, and quote the scope from what we find, usually as a monthly
+    retainer for ongoing work.
 ---
 
 ## Technical Foundations That Power Performance, Visibility, and Scale
@@ -61,7 +66,7 @@ Search engines can efficiently crawl and index your pages, with robots.txt, XML 
 Your website is optimized for mobile first indexing, ensuring strong performance, usability, and rankings on mobile devices.
 
 ### Structured Data & Schema
-[Schema markup](https://schema.org) is implemented to enhance your search visibility, rich results, and AI driven [answer engine](/services/seo-consulting-services/) understanding. Generate FAQ schema free with our [FAQ Schema Generator](/tools/faq-schema-generator/). Check whether your pages are structured for AI Overviews with our free [AI Overview Readiness Checker](/tools/ai-overview-readiness-checker/), and generate an [llms.txt](/tools/llms-txt-generator/) to help AI crawlers understand your site.
+[Schema markup](https://schema.org) is implemented to enhance your search visibility, rich results, and AI driven [answer engine](/services/seo-consulting-services/) understanding. Generate FAQ schema free with our [FAQ Schema Generator](/tools/faq-schema-generator/). Check whether your pages are structured for AI Overviews with our free [AI Overview Readiness Checker](/tools/ai-overview-readiness-checker/), and generate an [llms.txt](/tools/llms-txt-generator/) to help AI crawlers understand your site. Titles and metas get the same treatment — check yours free with our [meta title and description checker](/tools/meta-title-description-checker/).
 
 ### AI Driven Technical Insights
 AI powered tools identify patterns, forecast issues, and prioritize your technical fixes for maximum impact. For the full picture, see [how to get cited by ChatGPT and Google AI Overviews](/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/).

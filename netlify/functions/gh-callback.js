@@ -1,5 +1,10 @@
 // Decap CMS GitHub OAuth: step 2 — exchange the code for a token and hand it
 // to the CMS popup via postMessage. Mapped to /api/callback via netlify.toml.
+//
+// ADMIN ALLOWLIST (Vishesh, 2026-12-11): only these GitHub usernames may sign
+// in to /admin/. After the token exchange we ask GitHub who the token belongs
+// to and refuse anyone else — so a stranger who signs in with GitHub never
+// reaches the CMS. Add a username here to grant someone access later.
 function parseCookies(header) {
   const out = {};
   for (const part of (header || '').split(';')) {
@@ -51,6 +56,19 @@ exports.handler = async (event) => {
     if (!tokenData.access_token) {
       const msg = tokenData.error_description || tokenData.error || 'Token exchange failed';
       return { statusCode: 200, headers: noStore, body: page(`authorization:github:error:${JSON.stringify({ message: msg })}`) };
+    }
+    // Admin allowlist: verify who this token belongs to before handing it out.
+    const ALLOWED_GITHUB_USERS = ['vtalwar9'];
+    let username = null;
+    try {
+      const userRes = await fetch('https://api.github.com/user', {
+        headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${tokenData.access_token}`, 'User-Agent': 'vitalrank-cms-auth' },
+      });
+      const userData = await userRes.json();
+      username = userData && userData.login ? String(userData.login) : null;
+    } catch (e) { username = null; }
+    if (!username || !ALLOWED_GITHUB_USERS.map((u) => u.toLowerCase()).includes(username.toLowerCase())) {
+      return { statusCode: 200, headers: noStore, body: page(`authorization:github:error:${JSON.stringify({ message: 'Access denied: only the site owner can sign in to this admin panel.' })}`) };
     }
     const payload = JSON.stringify({ token: tokenData.access_token, provider: 'github' });
     return { statusCode: 200, headers: noStore, body: page(`authorization:github:success:${payload}`) };

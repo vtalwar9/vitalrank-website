@@ -82,19 +82,6 @@ collections:
       - label: Icon SVG code
         name: icon
         widget: text
-    - label: Footer column 1 title
-      name: footer_col1_title
-      widget: string
-    - label: Footer column 1 links
-      name: footer_col1
-      widget: list
-      fields:
-      - label: Label
-        name: label
-        widget: string
-      - label: URL
-        name: url
-        widget: string
     - label: Footer column 2 title
       name: footer_col2_title
       widget: string
@@ -730,6 +717,16 @@ collections:
     - label: Blog intro
       name: blog_lead
       widget: text
+    - label: FAQs
+      name: faqs
+      widget: list
+      fields:
+      - label: Question
+        name: q
+        widget: string
+      - label: Answer
+        name: a
+        widget: text
   - name: tools
     label: Free SEO Tools
     file: content/pages/tools.yml

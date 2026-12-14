@@ -67,7 +67,7 @@ Do these in order.
 
 **1. Let the crawlers in.** ChatGPT can only recommend pages it can read. If your robots.txt blocks GPTBot or OAI-SearchBot, ChatGPT cannot fetch your site at all — check yours in seconds with our free [AI Crawler Checker](/tools/ai-crawler-checker/). The same citation rules that apply to websites in general apply here too; we covered them in [How to Get Cited by ChatGPT and Google AI Overviews](/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/).
 
-**2. Say plainly what you do and where.** Your website should state, on one page each: what you do, how pricing works, and which towns you serve. No clever wording, no missing service area. AI systems lift clear facts, and a page that never names the towns it serves will not be the one the AI picks for those towns.
+**2. Say plainly what you do and where.** Your website should state, on one page each: what you do, how pricing works, and which towns you serve. No clever wording, no missing service area. AI systems lift clear facts, and a page that never names the towns it serves will not be the one the AI picks for those towns. The same plain wording is what voice assistants read aloud — test a page free with our [voice search checker](/tools/voice-search-checker/).
 
 **3. Claim your listings — all five of them.** Your Google Business Profile, Bing Places, Yelp, Apple Business, and ChatGPT Business Hub, with the same name, address, phone, hours, and services everywhere. If any is unclaimed or wrong, fix that first: for Google, our [local SEO services](/services/local-seo-services/) cover profile optimization and listings. For ChatGPT, Business Hub is new — see the next section.
 

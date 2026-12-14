@@ -40,6 +40,11 @@ faqs:
   a: Early visibility gains often appear within the first few months, while consistent lead flow typically builds
     over 4 to 6 months as authority and content depth grow. Timelines depend on how competitive your market is —
     we forecast from data, not promises.
+- q: How much do B2B SEO services cost?
+  a: It depends on how competitive your market is, how much content depth your buyers need before they shortlist
+    a vendor, and how much of the work is strategy versus execution. Most B2B clients work with us on a monthly
+    retainer, and we scope and price the program after an audit of your site and market, rather than selling a
+    fixed package.
 ---
 
 ## SEO Solutions That Drive Leads and Revenue for B2B Companies
@@ -70,7 +75,7 @@ AI tools analyze GA4 and Google Search Console data to spot trends, forecast opp
 - Companies aiming to improve brand authority and market share
 - Businesses targeting enterprise clients or long sales cycles
 ## Our B2B SEO Approach
-Research-driven strategies combined with AI insights optimize B2B websites for lead generation and authority building. Every initiative is designed to align with your business goals and maximize ROI.
+Research-driven strategies combined with AI insights optimize B2B websites for lead generation and authority building. Every initiative is designed to align with your business goals and maximize ROI. You can model the return before we start with our free [SEO ROI calculator](/tools/seo-roi-calculator/).
 
 ## Why Choose VitalRank for B2B SEO
 ### Expert B2B SEO Team

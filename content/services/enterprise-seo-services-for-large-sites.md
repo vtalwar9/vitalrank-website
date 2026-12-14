@@ -40,6 +40,11 @@ faqs:
 - q: How is enterprise SEO reported?
   a: With dashboards and reporting built for stakeholders — GA4 and Google Search Console data rolled up by market,
     location, or business unit, focused on ROI rather than vanity metrics.
+- q: How much do enterprise SEO services cost?
+  a: Enterprise pricing scales with scope — how many pages, locations, and markets are in play, whether a
+    migration is involved, and how much implementation support your team needs. Engagements run on a monthly
+    retainer, and we scope and price the program after an audit of your site and markets, so the quote matches
+    the work rather than a fixed package.
 ---
 
 ## Scalable Solutions for Large Businesses
@@ -52,7 +57,7 @@ You get traditional rankings, [AI search visibility](/blog/how-to-get-cited-by-c
 Your website is optimized for multiple regions and languages, so your content reaches global audiences while adhering to local search requirements.
 
 ### Multi-location SEO
-You get location-specific optimization so each business location ranks effectively in [local search](/services/local-seo-services/), with brand consistency maintained across all pages.
+You get location-specific optimization so each business location ranks effectively in [local search](/services/local-seo-services/), with brand consistency maintained across all pages. Location pages also feed AI recommendations — see [what makes ChatGPT recommend a local business](/blog/will-chatgpt-recommend-your-business-local-ai-search/).
 
 ### Technical SEO for Large Websites
 Your [technical challenges](/services/technical-seo-services/) unique to enterprise sites are addressed — audited with Screaming Frog across site architecture, crawlability, indexing, and performance — so search engines can efficiently understand and rank your pages.
@@ -86,7 +91,7 @@ SEO solutions that grow alongside your business, supporting new markets and prod
 Leveraging advanced tools to forecast trends, identify opportunities, and improve campaign efficiency.
 
 ### ROI-Focused Approach
-Every recommendation is designed to increase visibility, traffic, and conversions for measurable results.
+Every recommendation is designed to increase visibility, traffic, and conversions for measurable results. Model the numbers first with our free [ROI calculator for SEO](/tools/seo-roi-calculator/).
 
 ## What You Can Expect
 - Customized enterprise strategies

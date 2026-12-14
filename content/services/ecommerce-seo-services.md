@@ -40,6 +40,11 @@ faqs:
 - q: How do you measure ecommerce SEO success?
   a: By revenue-focused metrics — organic conversions, product page rankings, and category visibility — reported
     clearly through GA4, not just sessions and impressions.
+- q: How much do ecommerce SEO services cost?
+  a: It depends on your catalog size, your platform, and how competitive your product categories are — a small
+    store needs a different scope from a large catalog with faceted navigation and thousands of product pages.
+    Most stores work with us on a monthly retainer, scoped and priced after an audit of your store, so the
+    quote reflects the work your catalog actually needs.
 ---
 
 ## Drive Traffic, Sales, and Visibility for Your Online Store
@@ -52,7 +57,7 @@ Technical optimization, product content strategy, and AI insights combine to gro
 You get high-value, purchase-intent keywords for your products, categories, and brand to drive qualified traffic that converts.
 
 ### On-Page & Product Page Optimization
-Your product titles, descriptions, images, and metadata are optimized to improve rankings, usability, and conversion rates.
+Your product titles, descriptions, images, and metadata are optimized to improve rankings, usability, and conversion rates. Check a product title free with our [title and meta description checker](/tools/meta-title-description-checker/) before it goes live.
 
 ### Technical SEO for Ecommerce
 Your ecommerce-specific [technical challenges](/services/technical-seo-services/) — site speed, crawlability, faceted navigation, canonicalization, and structured data — are addressed, with Google Search Console and Merchant Center data guiding every fix, to maximize search engine visibility.
@@ -61,7 +66,7 @@ Your ecommerce-specific [technical challenges](/services/technical-seo-services/
 [SEO-friendly content](/services/seo-consulting-services/) is created to attract, educate, and convert your shoppers while supporting long-tail keyword opportunities and brand authority.
 
 ### AI-Powered Insights & Analytics
-AI-driven tools forecast trends, analyze buyer behavior, and prioritize SEO actions that deliver the best ROI for your online store. Your products also need to surface in AI answers — see [how to get cited by ChatGPT and Google AI Overviews](/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/).
+AI-driven tools forecast trends, analyze buyer behavior, and prioritize SEO actions that deliver the best ROI for your online store. Forecast the return first with our free [SEO ROI calculator](/tools/seo-roi-calculator/) — revenue, ROI %, and break-even month from your own numbers. Your products also need to surface in AI answers — see [how to get cited by ChatGPT and Google AI Overviews](/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/).
 
 ### Link Building & Authority Growth
 Your ecommerce site’s authority is strengthened through strategic outreach, product promotions, and white-hat link building.

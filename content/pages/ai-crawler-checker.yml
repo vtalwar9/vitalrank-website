@@ -7,7 +7,7 @@ hero_title: Free AI Crawler Checker
 hero_subtitle: Check whether AI crawlers can access your site — free, in your browser.
 tool_label: Free tool
 tool_title: Can AI crawlers reach your site?
-intro_text: Enter your domain or a page URL and this tool reads your robots.txt and reports, crawler by crawler, whether GPTBot, ChatGPT, Perplexity, Claude, and Google's AI crawlers are allowed or blocked. Crawler access is the first step — if OAI-SearchBot cannot fetch your pages, ChatGPT cannot read or cite them. If the site blocks direct reading, paste your robots.txt instead. It is the same crawler-access check we run in our [technical SEO](/services/technical-seo-services/) audits, and it pairs with the [llms.txt generator](/tools/llms-txt-generator/) once access is open. See all [free SEO tools](/tools/). Crawler access is only the first step — the rest of the playbook is in [how to get cited by ChatGPT and Google AI Overviews](/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/).
+intro_text: Enter your domain or a page URL and this tool reads your robots.txt and reports, crawler by crawler, whether GPTBot, ChatGPT, Perplexity, Claude, and Google's AI crawlers are allowed or blocked. Crawler access is the first step — if OAI-SearchBot cannot fetch your pages, ChatGPT cannot read or cite them. GPTBot is a different crawler — it collects pages for AI training, while OAI-SearchBot feeds ChatGPT search citations and ChatGPT-User visits pages when a user asks. If the site blocks direct reading, paste your robots.txt instead. It is the same crawler-access check we run in our [technical SEO](/services/technical-seo-services/) audits, and it pairs with the [llms.txt generator](/tools/llms-txt-generator/) once access is open. See all [free SEO tools](/tools/). Crawler access is only the first step — the rest of the playbook is in [how to get cited by ChatGPT and Google AI Overviews](/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/). Local businesses face the local version of the same question — [whether ChatGPT will recommend your business](/blog/will-chatgpt-recommend-your-business-local-ai-search/) to nearby customers.
 how_title: How to use it
 how_text: '1. Enter your domain or a page URL and click Check robots.txt. 2. You get one row per AI crawler — allowed or blocked — plus the raw robots.txt. 3. If the fetch is blocked, paste your robots.txt into the box and click Check pasted robots.txt.'
 method_title: How this tool works
@@ -28,6 +28,9 @@ qa:
     one line and 'Allow: /' on the next. That allows it to fetch your whole
     site. Add the same for ChatGPT-User if you want ChatGPT to visit pages
     when users ask.
+- q: Should I block GPTBot?
+  a: >-
+    It depends on what you want to stop. GPTBot collects pages for AI training — blocking it in robots.txt tells OpenAI not to use your content for training, and it does not remove your site from ChatGPT search. ChatGPT search citations come from OAI-SearchBot, and ChatGPT-User visits a page when a user asks ChatGPT to open it. If you want ChatGPT to find and cite your pages, keep OAI-SearchBot and ChatGPT-User allowed, whatever you decide about GPTBot.
 faqs:
 - q: How do I use the AI crawler checker?
   a: Enter your domain or a page URL and click Check robots.txt. You get one row per AI crawler — allowed or blocked — plus the raw robots.txt. If the fetch is blocked, paste your robots.txt into the box and click Check pasted robots.txt.
@@ -36,6 +39,9 @@ faqs:
 - q: How do I allow OAI-SearchBot in robots.txt?
   a: >-
     Add a group for it in your robots.txt — 'User-agent: OAI-SearchBot' on one line and 'Allow: /' on the next. That allows it to fetch your whole site. Add the same for ChatGPT-User if you want ChatGPT to visit pages when users ask.
+- q: Should I block GPTBot?
+  a: >-
+    It depends on what you want to stop. GPTBot collects pages for AI training — blocking it in robots.txt tells OpenAI not to use your content for training, and it does not remove your site from ChatGPT search. ChatGPT search citations come from OAI-SearchBot, and ChatGPT-User visits a page when a user asks ChatGPT to open it. If you want ChatGPT to find and cite your pages, keep OAI-SearchBot and ChatGPT-User allowed, whatever you decide about GPTBot.
 - q: Can this tool check if ChatGPT mentions my brand?
   a: >-
     No — that needs live checks against ChatGPT itself, which no free browser tool can do. This tool checks the step before that: whether ChatGPT's crawlers can reach your site at all.

@@ -1,16 +1,16 @@
-seo_title: AI-Powered SEO Services | VitalRank
-meta_description: 'Explore VitalRank''s SEO services: SEO consulting, technical SEO
+seo_title: AI SEO Services | VitalRank
+meta_description: 'Explore VitalRank''s AI SEO services: SEO consulting, technical SEO
   audits, enterprise SEO, B2B SEO, local SEO, and ecommerce SEO.'
-og_title: AI-Powered SEO Services That Drive Real Growth | VitalRank
+og_title: AI SEO Services That Drive Real Growth | VitalRank
 og_description: Explore VitalRank's SEO services — consulting, technical, enterprise,
   B2B, local, and ecommerce SEO.
-hero_title: AI-Powered SEO Services That Drive Real Growth
-hero_subtitle: Comprehensive SEO services to help your business grow organically.
+hero_title: AI SEO Services That Drive Real Growth
+hero_subtitle: VitalRank's AI SEO services help your business rank on Google and get cited in AI answers like ChatGPT and AI Overviews — SEO consulting, technical SEO, local, ecommerce, B2B and enterprise SEO, measured by traffic and conversions, not vanity metrics.
 hero_image: /assets/img/services-hero.webp
 hero_image_alt: Consultant writing on a whiteboard
 services_label: Our services
-services_title: We offer a wide range of services
-services_intro: "VitalRank's SEO services are built for how people search today — on Google, in AI Overviews, and inside tools like ChatGPT. Every engagement starts with a [technical audit](/services/technical-seo-services/) and a keyword strategy mapped to revenue, then moves into the specialist work your site actually needs: [SEO consulting](/services/seo-consulting-services/), [technical SEO](/services/technical-seo-services/), [enterprise SEO for large websites](/services/enterprise-seo-services-for-large-sites/), [local SEO that wins the map pack](/services/local-seo-services/), [ecommerce SEO that sells](/services/ecommerce-seo-services/), and [B2B SEO built for long sales cycles](/services/b2b-seo-services/). Layered on top is [GEO and AEO](/services/seo-consulting-services/) — optimizing your brand to be cited by AI answers, not just ranked by blue links. No generic packages and no vanity metrics: you get a prioritized roadmap, transparent reporting, and SEO services measured by rankings, traffic, and conversions that matter to your business. Looking for a quick win first? Try our [free SEO tools](/tools/) — including a [FAQ schema generator](/tools/faq-schema-generator/), a [GEO question keyword generator](/tools/geo-question-keyword-generator/) and an [AI citation score](/tools/ai-citation-score/)."
+services_title: Explore our AI SEO services
+services_intro: "VitalRank's SEO services are built for how people search today — on Google, in AI Overviews, and inside tools like ChatGPT. Every engagement starts with a [technical audit](/services/technical-seo-services/) and a keyword strategy mapped to revenue, then moves into the specialist work your site actually needs: [SEO consulting](/services/seo-consulting-services/), [technical SEO](/services/technical-seo-services/), [enterprise SEO for large websites](/services/enterprise-seo-services-for-large-sites/), [local SEO that wins the map pack](/services/local-seo-services/), [ecommerce SEO that sells](/services/ecommerce-seo-services/), and [B2B SEO built for long sales cycles](/services/b2b-seo-services/). Layered on top is [GEO and AEO](/services/seo-consulting-services/) — optimizing your brand to be cited by AI answers, not just ranked by blue links. No generic packages and no vanity metrics: you get a prioritized roadmap, transparent reporting, and SEO services measured by rankings, traffic, and conversions that matter to your business. Looking for a quick win first? Try our [free SEO tools](/tools/) — including a [FAQ schema generator](/tools/faq-schema-generator/), a [GEO question keyword generator](/tools/geo-question-keyword-generator/) and an [AI citation score](/tools/ai-citation-score/). Who these services are for: local businesses that need to show up on the map, ecommerce stores that need product and category pages to sell, B2B teams with long sales cycles, and large websites with thousands of pages. Whatever the size, the approach stays the same \u2014 audit first, then a plan built around your pages, your market, and the searches your customers actually make. And because search now includes AI answers, every service is checked against how AI Overviews and ChatGPT read and cite your pages, not just how Google ranks them."
 service_cards:
 - url: /services/seo-consulting-services/
   image: /assets/img/home-service-card-seo-consulting.webp
@@ -36,3 +36,16 @@ service_cards:
   image: /assets/img/service-card-ecommerce-seo.webp
   image_alt: Ecommerce SEO optimization
   title: Ecommerce SEO Services That Convert
+faqs:
+- q: What AI SEO services does VitalRank offer?
+  a: Six core services — SEO consulting, technical SEO, enterprise SEO for large websites, local SEO, ecommerce SEO, and B2B SEO. Every engagement also covers how your brand shows up in AI answers, so the same work that improves your Google rankings also helps you get cited by ChatGPT and Google AI Overviews.
+- q: Which service is right for my business?
+  a: It depends on how your customers find you. Local businesses that need calls and map visibility start with local SEO. Online stores start with ecommerce SEO. B2B teams with long sales cycles start with B2B SEO and consulting. Large websites with thousands of pages usually need technical and enterprise work first. Every engagement begins with an audit, so the recommendation comes from your data, not a package.
+- q: How are AI SEO services different from traditional SEO?
+  a: Traditional SEO focuses on ranking blue links on Google. AI SEO services do that plus the work that gets your brand cited inside AI-generated answers — clear, structured content, entity signals, schema markup, and pages that answer real questions directly. Search now happens in both places, so we optimize for both.
+- q: How much do your SEO services cost?
+  a: There is no fixed package price, because the right scope depends on your site, your market, and how much work the audit finds. A local business competing in one city needs far less than an ecommerce store or a large website. After the audit you get a prioritized plan and a clear quote before any work starts.
+- q: How long before we see results?
+  a: SEO is not instant, and anyone who guarantees rankings is guessing. Technical fixes and clearer pages can move impressions within the first few weeks, while meaningful traffic and conversion growth usually builds over a few months of consistent work. You get transparent reporting throughout, so you can see what is moving and why.
+- q: Where is VitalRank based, and who do you work with?
+  a: VitalRank is based in East Windsor, New Jersey, and serves businesses across New Jersey and New York — local companies that need to win the map pack, ecommerce stores, B2B teams, and larger websites that need senior-level strategy without hiring in-house.

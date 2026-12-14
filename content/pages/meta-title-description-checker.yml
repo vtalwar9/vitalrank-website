@@ -20,6 +20,11 @@ faqs:
   a: Paste a title and meta description — or enter a page URL and click Fetch from URL — then click Check title & description. You get character counts, estimated pixel widths, warnings, and a Google preview for desktop and mobile.
 - q: What is the ideal title length?
   a: Aim for 30 to 60 characters. Google cuts titles off at about 600 pixels on desktop, which is roughly 60 characters — wider letters reach the cut-off sooner.
+- q: Why does Google rewrite my title tag?
+  a: Google rewrites titles when yours does not match the search well — too long and cut off, stuffed with
+    repeated keywords, missing the words the searcher used, or boilerplate that says nothing about the page.
+    It then builds a title from your headings and page text instead. A short, specific title that matches the
+    page and the search is the one Google is most likely to keep.
 - q: What is the ideal meta description length?
   a: Aim for 70 to 155 characters. Google does not use the meta description for ranking, but a clear description gets more clicks — and Google may rewrite it with text from your page.
 - q: Are the suggested title ideas written by AI?

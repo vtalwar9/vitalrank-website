@@ -1,13 +1,26 @@
-seo_title: Blog | VitalRank | AI-Driven SEO & Digital Services
+seo_title: AI Search & SEO Insights Blog | VitalRank
 meta_description: SEO insights from VitalRank — practical thinking on technical SEO, GEO,
   AEO, and AI search strategy to help your business grow in modern search.
-og_title: Blog | VitalRank
+og_title: AI Search & SEO Insights | VitalRank
 og_description: SEO insights, strategy, and digital growth topics from the VitalRank
   team.
-hero_title: Our blog
+hero_title: AI Search & SEO Insights
 hero_subtitle: Explore insights and stay ahead with SEO best practices from our consultants.
 blog_label: Blog posts
-blog_title: Our blog
+blog_title: AI Search & SEO Insights
 blog_subtitle: Explore insights<br>and stay ahead
-blog_lead: Our blog features insights from our team of consultants, who share their
-  best practices on a wide range of topics.
+blog_lead: "Our blog features insights from our team of consultants, who share their best practices on a wide range of topics. The focus is practical: how to get cited by ChatGPT and Google AI Overviews, how local businesses get recommended in AI search, and the technical SEO behind both — crawlability, structured data, and pages that answer real questions clearly. Everything here is written from work we actually do for clients, with honest notes on what AI search can and cannot guarantee. New posts appear here as we publish them, and the free tools on this site cover the same topics in a hands-on way — check a page’s AI citation signals, test its voice search readiness, or generate the FAQ schema these posts recommend. If a topic would help your business, tell us through the contact page — reader questions often become the next post."
+faqs:
+- q: What topics does the VitalRank blog cover?
+  a: Practical AI search and SEO topics from work we actually do — how to get cited by ChatGPT and Google AI
+    Overviews, how local businesses get recommended in AI search, and the technical SEO behind both, from
+    crawlability to structured data.
+- q: How often do you publish new posts?
+  a: New posts appear here as we publish them. We would rather post when we have something tested and useful
+    than fill the blog on a schedule.
+- q: Can I suggest a topic?
+  a: Yes. If a topic would help your business, tell us through the contact page — reader questions often
+    become the next post.
+- q: Are there free tools to go with the posts?
+  a: Yes. The free SEO tools on this site cover the same topics in a hands-on way — check a page's AI citation
+    signals, test its voice search readiness, or generate the FAQ schema these posts recommend.

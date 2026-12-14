@@ -42,6 +42,11 @@ faqs:
   a: Quick technical and on-page wins can show movement within weeks, while competitive keyword gains typically
     build over 3 to 6 months of consistent execution. We set expectations from data and realistic forecasting, not
     guarantees.
+- q: How much do SEO consulting services cost?
+  a: It depends on the scope — strategy and roadmapping alone, or consulting with hands-on implementation
+    support layered in, and how large and complex your site is. Most clients work with us on a monthly
+    retainer, and we set the scope and price after a quick audit of your site, so you get a tailored quote
+    rather than a fixed package price.
 ---
 
 ## Strategic Consulting Built for Long Term Growth
@@ -55,7 +60,7 @@ Before you start, forecast the return with our [free SEO ROI calculator](/tools/
 You get a customized strategy built around your business goals, industry, and competition. This includes keyword planning, intent mapping, and prioritization for maximum impact.
 
 ### Website & Content Analysis
-Your site structure, content quality, [internal linking](/services/technical-seo-services/), and search intent alignment are reviewed to identify gaps and growth opportunities.
+Your site structure, content quality, [internal linking](/services/technical-seo-services/), and search intent alignment are reviewed to identify gaps and growth opportunities. Even titles and meta descriptions are checked line by line — try our free [meta title checker](/tools/meta-title-description-checker/) on your own pages.
 
 ### Technical SEO Guidance
 From crawlability and indexing to [Core Web Vitals](/services/technical-seo-services/) and mobile performance, your team gets clear technical recommendations to implement confidently.
@@ -64,7 +69,7 @@ From crawlability and indexing to [Core Web Vitals](/services/technical-seo-serv
 Your competitors are analyzed to uncover keyword opportunities, content gaps, and ranking advantages you can capitalize on.
 
 ### AI Driven Insights
-AI powered tools and forecasting models predict performance, identify trends, and optimize faster for you.
+AI powered tools and forecasting models predict performance, identify trends, and optimize faster for you. That includes spoken search — check whether your content is written for voice answers with our free [voice search readiness checker](/tools/voice-search-checker/).
 
 ## Who This Service Is For
 - Businesses needing expert direction

@@ -24,9 +24,11 @@ how_text: '1. Add a question and its answer — one pair per row. 2. Click Gener
 note_text: "This tool builds real, valid FAQPage JSON-LD from the questions and
   answers you enter — you can verify the output yourself in Google's Rich
   Results Test. It does not guarantee rich results or AI citations. Google
-  stopped showing FAQ rich results for most websites in August 2023 — only
-  government and well-known authority sites still see them — but valid schema
-  still helps Google and AI answers understand your content."
+  restricted FAQ rich results to government and well-known authority sites in
+  August 2023, then removed them entirely on May 7, 2026 — no website gets
+  FAQ rich results on Google anymore. Valid schema still helps Bing and AI
+  answers understand your content, and keeps your questions and answers
+  machine-readable."
 method_title: How this tool works
 method_text: The generator runs entirely in your browser. Add your questions and answers, and it builds standard FAQPage JSON-LD from exactly what you typed — nothing is sent to a server, and no AI model is involved.
 cta_title: "Schema is just the start — want your whole site structured for Google and AI answers?"
@@ -44,9 +46,9 @@ qa:
     clearly, so Google and AI systems can understand them and use them when
     forming an answer — but it does not guarantee your page will be picked
     or shown. Think of it as making your answers easier to find and reuse,
-    not as a ranking boost. Note that Google stopped showing FAQ rich
-    results for most websites in August 2023, so do not add schema
-    expecting a rich result.
+    not as a ranking boost. Note that Google removed FAQ rich
+    results entirely on May 7, 2026, so do not add schema expecting a rich
+    result — the value now is Bing, AI answers, and machine-readable Q&A.
 faqs:
 - q: How do I use the FAQ schema generator?
   a: Add each question with its answer, click Generate schema, then copy the
@@ -65,13 +67,14 @@ faqs:
     the same questions and answers. The questions in the code must match
     questions visible on the page.
 - q: Does FAQ schema guarantee rich results?
-  a: No — and for most websites it cannot. Google stopped showing FAQ rich
-    results for most websites in August 2023; only government and well-known
-    authority sites still see them. The schema is still worth adding — it helps
-    Google and AI answers understand your questions and answers.
+  a: No — FAQ rich results no longer exist on Google. Google restricted them
+    to government and well-known authority sites in August 2023, then removed
+    them entirely on May 7, 2026. The schema is still worth adding — it helps
+    Bing and AI answers understand your questions and answers, and keeps them
+    machine-readable.
 - q: Is my content sent to a server?
   a: No. The tool runs entirely in your browser. Nothing you type leaves your
     device.
 - q: Does FAQ schema help AI answers?
   a: >-
-    Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer — but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google stopped showing FAQ rich results for most websites in August 2023, so do not add schema expecting a rich result.
+    Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer — but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google removed FAQ rich results entirely on May 7, 2026, so do not add schema expecting a rich result — the value now is Bing, AI answers, and machine-readable Q&A.

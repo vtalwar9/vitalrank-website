@@ -1,10 +1,10 @@
 # VitalRank
 
-> VitalRank is an AI-powered SEO agency helping businesses rank higher, win AI search visibility, and turn organic traffic into revenue. The agency is founder-led by SEO strategist Vishesh Talwar, with 6+ years of experience across agency, in-house, and freelance work, including AI-first search strategy for Lyca Mobile Group in the US market and SEO, GEO, and AEO programs for 30+ clients at Conduit Digital.
+> VitalRank is an AI SEO agency helping businesses rank higher, win AI search visibility, and turn organic traffic into revenue. The agency is founder-led by SEO strategist Vishesh Talwar, with 6+ years of experience across agency, in-house, and freelance work, including AI-first search strategy for Lyca Mobile Group in the US market and SEO, GEO, and AEO programs for 30+ clients at Conduit Digital.
 
 ## Services
 
-- [AI-Powered SEO Services](https://www.vitalrankdigital.com/services/): Explore VitalRank's SEO services: SEO consulting, technical SEO audits, enterprise SEO, B2B SEO, local SEO, and ecommerce SEO.
+- [AI SEO Services](https://www.vitalrankdigital.com/services/): Explore VitalRank's AI SEO services: SEO consulting, technical SEO audits, enterprise SEO, B2B SEO, local SEO, and ecommerce SEO.
 - [SEO Consulting Services for Growth](https://www.vitalrankdigital.com/services/seo-consulting-services/): Expert SEO consulting services to boost rankings, traffic, and conversions. Get data driven strategies, audits, and growth focused SEO solutions.
 - [Technical SEO Services & Audits](https://www.vitalrankdigital.com/services/technical-seo-services/): Technical SEO services to fix crawl issues, site speed, mobile SEO, and indexing. Improve performance with AI driven technical SEO audits.
 - [Enterprise SEO Services for Large Sites](https://www.vitalrankdigital.com/services/enterprise-seo-services-for-large-sites/): Scalable enterprise SEO services for complex websites. Improve visibility with international SEO, multi location SEO, and AI powered strategies.
@@ -14,23 +14,28 @@
 
 ## Free SEO Tools
 
-- [Free SEO Tools](https://www.vitalrankdigital.com/tools/): Free SEO tools from VitalRank — FAQ schema, GEO questions, AI citation and overview scores, voice search, meta titles, robots.txt, and llms.txt. Free, in-browser, no sign-up.
-- [Free FAQ Schema Generator](https://www.vitalrankdigital.com/tools/faq-schema-generator/): Turn questions and answers into valid FAQPage JSON-LD that helps Google and AI answers understand your content.
-- [GEO Question Keyword Generator](https://www.vitalrankdigital.com/tools/geo-question-keyword-generator/): Turn one seed keyword into the conversational questions people ask AI search.
-- [AI Citation Score](https://www.vitalrankdigital.com/tools/ai-citation-score/): Check whether your content has the signals AI answers cite — direct answers, stats, quotes, freshness. A readiness score, not a verified citation.
-- [Free Voice Search Checker](https://www.vitalrankdigital.com/tools/voice-search-checker/): Check whether your content is written for voice search — conversational language, short sentences, and question answers. A readiness score, not a verified result.
-- [Meta Title & Description Checker](https://www.vitalrankdigital.com/tools/meta-title-description-checker/): Check title and meta description length, estimated pixel width, and a Google search preview for desktop and mobile.
-- [Free AI Crawler Checker](https://www.vitalrankdigital.com/tools/ai-crawler-checker/): Check whether GPTBot, ChatGPT, Perplexity, Claude, and Google AI crawlers can access your site via robots.txt.
-- [Free llms.txt Generator](https://www.vitalrankdigital.com/tools/llms-txt-generator/): Build an llms.txt file that tells AI crawlers what your site is about and which pages to cite.
-- [Free AI Overview Readiness Checker](https://www.vitalrankdigital.com/tools/ai-overview-readiness-checker/): Check whether your content has the structure Google AI Overviews lift — direct answers, headings, short passages, and lists. A readiness score, not a verified appearance.
-- [Free SEO ROI Calculator](https://www.vitalrankdigital.com/tools/seo-roi-calculator/): Forecast SEO revenue, ROI %, and payback month from your traffic or keywords. A forecast, not a guarantee.
+- [Free SEO Tools](https://www.vitalrankdigital.com/tools/): Free SEO tools from VitalRank: FAQ schema, GEO questions, AI citation, overviews, voice search, meta titles, robots.txt, llms.txt, and ROI. In-browser.
+- [Free FAQ Schema Generator](https://www.vitalrankdigital.com/tools/faq-schema-generator/): Free FAQ schema generator: turn questions and answers into valid FAQPage JSON-LD for Google and AI answers. No sign-up, runs in your browser.
+- [GEO Question Keyword Generator](https://www.vitalrankdigital.com/tools/geo-question-keyword-generator/): Free GEO question keyword generator: turn one seed keyword into the questions people ask AI search — best, how, why, cost and near me. No sign-up.
+- [AI Citation Score](https://www.vitalrankdigital.com/tools/ai-citation-score/): Free AI citation score: check your content for the signals AI answers cite — direct answers, stats, quotes, freshness. Readiness score only.
+- [Free Voice Search Checker](https://www.vitalrankdigital.com/tools/voice-search-checker/): Free voice search checker: test your content for voice search — conversational language, short sentences, and question answers. Readiness score only.
+- [Meta Title & Description Checker](https://www.vitalrankdigital.com/tools/meta-title-description-checker/): Free meta title and description checker: character counts, pixel-width estimates, and a Google SERP preview for desktop and mobile. No sign-up.
+- [Free AI Crawler Checker](https://www.vitalrankdigital.com/tools/ai-crawler-checker/): Free AI crawler checker: see whether GPTBot, ChatGPT, Perplexity, Claude, and Google AI crawlers can access your site. Checks robots.txt, no sign-up.
+- [Free llms.txt Generator](https://www.vitalrankdigital.com/tools/llms-txt-generator/): Free llms.txt generator: build an llms.txt file that tells AI crawlers what your site is about and which pages to cite. Copy or download, no sign-up.
+- [Free AI Overview Readiness Checker](https://www.vitalrankdigital.com/tools/ai-overview-readiness-checker/): Free AI Overview readiness checker: check if your content has the structure Google AI Overviews lift — direct answers, headings, lists. Readiness score only.
+- [Free SEO ROI Calculator](https://www.vitalrankdigital.com/tools/seo-roi-calculator/): Free SEO ROI calculator: forecast revenue, ROI % and payback month from your traffic or keyword targets. In-browser, no sign-up.
 
 ## Company
 
-- [About VitalRank](https://www.vitalrankdigital.com/about-us/): Learn about VitalRank — the AI-powered SEO agency led by strategist Vishesh Talwar. Our journey, values, approach, and results across client programs.
+- [About VitalRank](https://www.vitalrankdigital.com/about-us/): Learn about VitalRank — the AI SEO agency led by strategist Vishesh Talwar. Our journey, values, approach, and results across client programs.
 - [Contact VitalRank](https://www.vitalrankdigital.com/contact/): Contact VitalRank to request an SEO audit or consultation. Tell us about your website and goals — get a clear, data-driven plan for organic growth.
-- [Blog](https://www.vitalrankdigital.com/blog/): Explore insights from the VitalRank team — SEO best practices, strategy, and digital growth topics.
+- [Blog](https://www.vitalrankdigital.com/blog/): SEO insights from VitalRank — practical thinking on technical SEO, GEO, AEO, and AI search strategy to help your business grow in modern search.
+
+## Areas Served
+
+VitalRank is based in East Windsor, NJ, and serves businesses across New Jersey and New York, including East Windsor, Hightstown, Cranbury, Princeton, West Windsor, Plainsboro, Robbinsville, Hamilton Township, Monroe Township, South Brunswick, Trenton, Freehold, and New York City.
 
 ## Blog
 
-- [Creating a Culture of Consistent Learning](https://www.vitalrankdigital.com/blog/creating-a-culture-of-consistent-learning-and-growth/): Discover how to build a culture of continuous learning that empowers employees and drives organizational innovation.
+- [Will ChatGPT Recommend Your Business?](https://www.vitalrankdigital.com/blog/will-chatgpt-recommend-your-business-local-ai-search/): Will ChatGPT recommend your business? Learn how AI picks local businesses, run a 10-prompt self-test, and fix the 6 things that matter.
+- [How to Get Cited by ChatGPT and Google AI Overviews](https://www.vitalrankdigital.com/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/): Learn how to get cited by ChatGPT and Google AI Overviews — clear answers, FAQ schema, and crawler-friendly pages. Honest steps, no guarantees.
