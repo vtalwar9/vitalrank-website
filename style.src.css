@@ -332,12 +332,12 @@ h2.section-title{font-size:clamp(34px,4.4vw,54px);margin-bottom:20px}
 .form-card input:focus,.form-card textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(51,153,254,.14)}
 .form-note{display:none;margin-top:18px;background:#e7f6ec;color:#1c7a3d;border-radius:16px;padding:16px 22px;font-weight:500}
 /* Embedded form in CTA band (Vishesh, 2026-12-14, reminder 46) */
-.cta-band.has-form{background:#0A1B3D;text-align:left}
+.cta-band.has-form{background:var(--blue);text-align:left} /* same blue as every page footer band (Vishesh, 2026-12-14: footer colour differed, navy logo A invisible on navy) */
 .cta-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .cta-band.has-form h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:18px}
 .cta-form-copy p{color:rgba(255,255,255,.88);font-size:17px;max-width:440px}
 .cta-form-points{list-style:none;margin-top:22px}
-.cta-form-points li{color:#7db9ff;font-weight:600;margin-bottom:10px}
+.cta-form-points li{color:#fff;font-weight:600;margin-bottom:10px}
 .cta-form-points li::before{content:"•  "}
 .embedded-form{background:#fff;border-radius:20px;padding:32px;text-align:left}
 .embedded-form label{display:block;font-weight:600;margin:0 0 8px;color:var(--ink)}
