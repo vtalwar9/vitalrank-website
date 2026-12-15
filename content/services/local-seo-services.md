@@ -65,6 +65,25 @@ faqs:
 - q: "Which areas do you serve?"
   a: >-
     East Windsor and Central New Jersey first — Princeton, Cranbury, Trenton, Hamilton and the surrounding towns — plus North Jersey SEO work and New York City. That includes local SEO services NJ businesses ask for from an SEO agency Princeton NJ owners can meet in person, and New Jersey local SEO for multi-location brands. SEO in Trenton and SEO in Hamilton are covered from our East Windsor base.
+- q: "Do you work with businesses in Princeton, NJ?"
+  a: >-
+    Yes — Princeton is one of our core areas, about 20 minutes from our East Windsor base. If you are comparing
+    an SEO company Princeton, NJ businesses can actually meet in person against a large out-of-state firm, the
+    difference is who does the work. Our SEO services for Princeton businesses cover Google Business Profile
+    optimization, citations, reviews and local pages, and you deal directly with a senior SEO consultant.
+    Princeton, NJ clients get the same founder-led attention as everyone else — no account-manager handoffs.
+- q: "Do you serve Jersey City and Hoboken?"
+  a: >-
+    Yes. Jersey City local SEO services are some of the most competitive in the state, because you are up against
+    both local rivals and Manhattan firms crossing the river. Hoboken SEO has the same challenge in a smaller,
+    denser market — reviews, accurate listings and a complete Google Business Profile decide who shows in the map
+    pack. If you are choosing an SEO company in Jersey City or Hoboken, ask how they will report calls and
+    directions, not just rankings.
+- q: "Are you based in East Windsor, NJ?"
+  a: >-
+    Yes, VitalRank is based in East Windsor, NJ, in the heart of Central New Jersey. Businesses searching for
+    SEO in East Windsor, NJ usually want someone local who knows the Princeton–Trenton corridor and can meet in
+    person — that is exactly how we work, with senior, founder-led local SEO rather than a call centre.
 area_served:
 - East Windsor, NJ
 - Hightstown, NJ
@@ -150,6 +169,8 @@ As a local SEO agency based in East Windsor, VitalRank is the SEO company near m
 Start with a [local SEO audit](/services/seo-audit-services/) of your profile, citations and local pages, and you will see exactly which fixes matter first. Whether customers search for local SEO near me or compare SEO agencies NJ firms recommend, the businesses that win are the ones with accurate listings, genuine reviews and pages that answer local questions clearly.
 
 VitalRank is an NJ SEO local company based in East Windsor — a small business SEO company NJ owners can actually reach, senior enough that you always deal with the founder. We provide search engine optimization New Jersey businesses use to win calls across Central and North Jersey, including Princeton and Trenton, without handing your account to a call centre.
+
+North Jersey is covered too, from Jersey City and Hoboken across the Hudson-facing towns to Montclair. Businesses in Montclair looking for search engine optimization experts usually need the same foundations as everywhere else — a complete Google Business Profile, consistent citations, genuine reviews and service pages that name the areas served — applied consistently, with reporting that shows calls, not just rankings.
 
 ## Related services
 - [B2B SEO Services & Consulting](/services/b2b-seo-services/) — qualified leads for long B2B sales cycles.
