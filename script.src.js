@@ -82,9 +82,26 @@
     }
     if (counters.length) {
       if ('IntersectionObserver' in window) {
+        /* Mobile smoothness (Vishesh, 2026-12-14): numbers appeared loaded
+           instantly instead of counting smoothly. Causes: threshold 0.5 on
+           small screens fires late/unevenly, and the final value was visible
+           before the animation started. Fix: zero the value up front (no
+           flash of the final number), trigger earlier with rootMargin, and
+           start on the next frame so the count is seen from 0. */
+        counters.forEach(function(c){
+          var m = c.textContent.trim().match(/^([^\d]*)(\d+)([\s\S]*)$/);
+          if (m) { c.dataset.countFinal = c.textContent.trim(); c.textContent = m[1] + '0' + m[3]; }
+        });
         var cio = new IntersectionObserver(function(es){
-          es.forEach(function(e){ if (e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); } });
-        }, {threshold: 0.5});
+          es.forEach(function(e){
+            if (e.isIntersecting){
+              cio.unobserve(e.target);
+              var el = e.target;
+              if (el.dataset.countFinal) el.textContent = el.dataset.countFinal;
+              requestAnimationFrame(function(){ animateCount(el); });
+            }
+          });
+        }, {threshold: 0.35, rootMargin: '0px 0px -8% 0px'});
         counters.forEach(function(c){ cio.observe(c); });
       } else {
         counters.forEach(animateCount);
