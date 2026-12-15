@@ -41,3 +41,6 @@ faqs:
   a: At the root of your site, so it loads at yoursite.com/llms.txt. Most static hosts and CMS platforms let you upload a plain text file to the root.
 - q: Is my input sent to a server?
   a: No. The file is generated entirely in your browser. Nothing you type leaves your device.
+- q: "Where can I see llms.txt examples?"
+  a: >-
+    Our own site publishes one — open vitalrankdigital.com/llms.txt to see a real example with sections for services, tools and blog posts. Most llms.txt examples follow the same shape — site name, one-line description, then grouped links with short notes. This llms.txt file generator builds that structure for your pages in seconds.

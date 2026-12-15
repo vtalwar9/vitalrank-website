@@ -1,7 +1,7 @@
 title: Free AI Overview Readiness Checker
-seo_title: Free AI Overview Readiness Checker | VitalRank
+seo_title: Free AI Overview Checker | VitalRank
 meta_description: "Free AI Overview readiness checker: check if your content has the structure Google AI Overviews lift — direct answers, headings, lists. Readiness score only."
-og_title: Free AI Overview Readiness Checker | VitalRank
+og_title: Free AI Overview Checker | VitalRank
 og_description: Free AI Overview readiness checker — is your content structured so Google AI Overviews can lift it? A readiness score only.
 hero_title: Free AI Overview Readiness Checker
 hero_subtitle: Check whether your content is structured for Google AI Overviews — free, in your browser.
@@ -38,3 +38,6 @@ faqs:
   a: The citation score checks whether AI answers have a reason to cite your content — quotes, statistics, and depth. This checker looks at whether your content is structured so an Overview can lift it — an answer-first intro, question headings, short passages, and lists.
 - q: Is my content sent to a server?
   a: No. The tool runs entirely in your browser. Nothing you type leaves your device.
+- q: "Is this an AI Overview rank checker?"
+  a: >-
+    No. An AI Overview rank checker would claim to verify your position inside AI Overviews, which Google personalizes and rotates — no free tool can honestly report that. This is an AI Overview checking tool for readiness — it scores whether your page structure is the kind Google lifts. Think of it as a Google AI Overview checking tool for the signals you control.

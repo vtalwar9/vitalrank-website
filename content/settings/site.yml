@@ -56,6 +56,10 @@ footer_col3:
   label: Ecommerce SEO Services That Convert
 - url: /services/b2b-seo-services/
   label: B2B SEO Services & Consulting
+- url: /services/geo-aeo-services/
+  label: GEO & AEO Services to Get Cited by AI
+- url: /services/seo-audit-services/
+  label: SEO Audit Services With a Live Dashboard
 footer_copyright: © 2026 VitalRank. All rights reserved.
 contact_info:
 - label: Email

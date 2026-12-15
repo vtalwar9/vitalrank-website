@@ -1,7 +1,7 @@
 title: Meta Title & Description Checker
-seo_title: Meta Title & Description Checker | VitalRank
+seo_title: Free Meta Title & Description Checker | VitalRank
 meta_description: "Free meta title and description checker: character counts, pixel-width estimates, and a Google SERP preview for desktop and mobile. No sign-up."
-og_title: Meta Title & Description Checker | VitalRank
+og_title: Free Meta Title & Description Checker | VitalRank
 og_description: Free meta title and description checker — character counts, pixel widths, and a Google preview. No sign-up.
 hero_title: Meta Title & Description Checker
 hero_subtitle: Check your title and meta description the way Google shows them — free, in your browser.
@@ -35,3 +35,11 @@ faqs:
   a: No, they are estimates. Google renders titles in a proportional font, so a title full of wide letters (like W and M) is cut off sooner than one full of narrow letters (like i and l). The character count is exact; the pixel width is a close estimate.
 - q: Is my content sent to a server?
   a: No. The checks run entirely in your browser. If you use Fetch from URL, your browser reads the page directly — nothing is stored.
+- q: What are meta tags best practices?
+  a: One unique title (30 to 60 characters) and one unique meta description (140 to 160 characters) per page, written for the searcher first and the keyword second. This page doubles as a meta tag checker and a meta description length checker, so you can test both against those limits before publishing.
+- q: "What is an SEO title?"
+  a: >-
+    An SEO title is the title tag search engines show as the clickable headline in results. What is the SEO title versus the page heading? The title tag lives in the code and speaks to searchers, while the H1 sits on the page — they should agree, but they do not have to match word for word. This checker also works as a meta title length checker, so you can see exactly where Google would cut yours off.
+- q: "What are meta keywords in SEO?"
+  a: >-
+    What are meta keywords SEO tags? They are an old meta tag where sites once listed target keywords. Google has ignored it for years, so how to use meta keywords for SEO today is simple — do not bother. This page is not a meta keywords checker for that tag; it checks the two tags that still matter, your title and meta description.

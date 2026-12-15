@@ -81,3 +81,9 @@ faqs:
 - q: How to rank in ChatGPT?
   a: >-
     ChatGPT does not have rankings the way Google does — it answers from pages its search crawlers can read and from its training data. To be findable, make sure your pages are crawlable, answer real questions directly, and keep your content current and specific. Being cited depends on whether the answer trusts your page for that question, and no one can guarantee a mention.
+- q: "Is this an AI citation generator?"
+  a: >-
+    No — and that distinction matters. An AI citation generator would imply a tool can make AI systems cite you, which none can promise. This tool scores whether your content has the signals AI answers look for when choosing sources, so you can fix the gaps honestly.
+- q: "Does this tool do AI citation tracking?"
+  a: >-
+    No. AI citation tracking would mean monitoring live answers across ChatGPT, Perplexity and AI Overviews over time, which no free browser tool can verify. This checker measures readiness — the signals in your text today — and labels it as exactly that.
