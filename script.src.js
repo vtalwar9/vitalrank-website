@@ -31,11 +31,13 @@
         size();
         window.addEventListener('resize', size);
         for (var i = 0; i < N; i++) ps.push({x: Math.random(), y: Math.random(), r: Math.random()*1.7+0.5, vx: (Math.random()-.5)*.0009, vy: (Math.random()-.5)*.0009, a: Math.random()*.45+.12});
+        var cvRect = null;
+        hero.addEventListener('pointerenter', function(){ cvRect = cv.getBoundingClientRect(); }, {passive: true});
         hero.addEventListener('pointermove', function(e){
-          var r = cv.getBoundingClientRect();
-          mx = (e.clientX - r.left) / r.width; my = (e.clientY - r.top) / r.height;
+          if (!cvRect) cvRect = cv.getBoundingClientRect();
+          mx = (e.clientX - cvRect.left) / cvRect.width; my = (e.clientY - cvRect.top) / cvRect.height;
         }, {passive: true});
-        hero.addEventListener('pointerleave', function(){ mx = -999; my = -999; });
+        hero.addEventListener('pointerleave', function(){ mx = -999; my = -999; cvRect = null; });
         function frame(){
           if (!running) return;
           ctx.clearRect(0, 0, W, H);
@@ -61,59 +63,61 @@
     }
 
     // 3. Count-up on stat values (existing .fc-value content, unchanged claims).
+    /* Dec 15, 2026 fix (Vishesh video): About counters showed half numbers
+       (0+, 2+, 4%+) jerky on scroll. Causes: each counter triggered
+       separately as it crossed the threshold, 1800ms ease-in-out crawled
+       at the start, and the final value was restored then re-zeroed
+       (flash). Fix: all counters in a group start together once, one
+       shared rAF clock, 1300ms ease-out, final text parsed once and never
+       flashed, tabular numbers so width does not jitter. Reduced motion:
+       final values stay, no zeroing, no animation. */
     var counters = document.querySelectorAll('.fc-value, .stat-num');
-    function animateCount(el){
-      var m = el.textContent.trim().match(/^([^\d]*)(\d+)([\s\S]*)$/);
-      if (!m) return;
-      /* About stats (.stat-num, e.g. 300%+) use a slower ease-in-out so the
-         big numbers don't shoot up at the start — ease-out cubic hits ~58%
-         in the first quarter, which reads as "too fast" (Vishesh, 2026-12-07).
-         Homepage .fc-value keeps the 1200ms ease-out it already had. */
-      var isStat = el.classList && el.classList.contains('stat-num');
-      var pre = m[1], num = parseInt(m[2], 10), suf = m[3], t0 = null, dur = isStat ? 1800 : 1200;
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function animateGroup(els){
+      var items = [];
+      els.forEach(function(el){
+        var m = (el.dataset.countFinal || el.textContent).trim().match(/^([^\d]*)(\d+)([\s\S]*)$/);
+        if (m) items.push({el: el, pre: m[1], num: parseInt(m[2], 10), suf: m[3], final: el.dataset.countFinal});
+      });
+      if (!items.length) return;
+      var dur = 1300, t0 = null;
       function tick(t){
         if (!t0) t0 = t;
         var k = Math.min((t - t0) / dur, 1);
-        var e = isStat ? (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2) : 1 - Math.pow(1 - k, 3);
-        el.textContent = pre + Math.round(num * e) + suf;
+        var e = 1 - Math.pow(1 - k, 3);
+        items.forEach(function(it){
+          it.el.textContent = k < 1 ? it.pre + Math.round(it.num * e) + it.suf : it.final;
+        });
         if (k < 1) requestAnimationFrame(tick);
       }
       requestAnimationFrame(tick);
     }
-    if (counters.length) {
+    if (counters.length && !reduceMotion) {
+      counters.forEach(function(c){
+        var m = c.textContent.trim().match(/^([^\d]*)(\d+)([\s\S]*)$/);
+        if (m) { c.dataset.countFinal = c.textContent.trim(); c.textContent = m[1] + '0' + m[3]; }
+      });
       if ('IntersectionObserver' in window) {
-        /* Mobile smoothness (Vishesh, 2026-12-14): numbers appeared loaded
-           instantly instead of counting smoothly. Causes: threshold 0.5 on
-           small screens fires late/unevenly, and the final value was visible
-           before the animation started. Fix: zero the value up front (no
-           flash of the final number), trigger earlier with rootMargin, and
-           start on the next frame so the count is seen from 0. */
-        counters.forEach(function(c){
-          var m = c.textContent.trim().match(/^([^\d]*)(\d+)([\s\S]*)$/);
-          if (m) { c.dataset.countFinal = c.textContent.trim(); c.textContent = m[1] + '0' + m[3]; }
-        });
+        var done = false;
         var cio = new IntersectionObserver(function(es){
-          es.forEach(function(e){
-            if (e.isIntersecting){
-              cio.unobserve(e.target);
-              var el = e.target;
-              if (el.dataset.countFinal) el.textContent = el.dataset.countFinal;
-              requestAnimationFrame(function(){ animateCount(el); });
-            }
-          });
-        }, {threshold: 0.35, rootMargin: '0px 0px -8% 0px'});
+          if (done || !es.some(function(e){ return e.isIntersecting; })) return;
+          done = true;
+          cio.disconnect();
+          animateGroup(counters);
+        }, {threshold: 0.2, rootMargin: '0px 0px -5% 0px'});
         counters.forEach(function(c){ cio.observe(c); });
       } else {
-        counters.forEach(animateCount);
+        animateGroup(counters);
       }
     }
 
     // 4. Magnetic buttons in page heroes (fine pointers only).
     if (window.matchMedia('(pointer:fine)').matches) {
       document.querySelectorAll('.hero .btn').forEach(function(btn){
+        var cx = 0, cy = 0;
+        btn.addEventListener('pointerenter', function(){ var r = btn.getBoundingClientRect(); cx = r.left + r.width/2; cy = r.top + r.height/2; });
         btn.addEventListener('pointermove', function(e){
-          var r = btn.getBoundingClientRect();
-          btn.style.transform = 'translate(' + ((e.clientX - (r.left + r.width/2)) * .22) + 'px,' + ((e.clientY - (r.top + r.height/2)) * .22) + 'px)';
+          btn.style.transform = 'translate(' + ((e.clientX - cx) * .22) + 'px,' + ((e.clientY - cy) * .22) + 'px)';
         });
         btn.addEventListener('pointerleave', function(){ btn.style.transform = ''; });
       });
@@ -176,6 +180,90 @@
     runParallax();
   }
 
+
+  // Device field for contact form emails (Vishesh Dec 15): hidden
+  // input[name=device] set at submit, e.g. "Mobile (Safari on iOS, 390px)".
+  function deviceInfo(){
+    var ua = navigator.userAgent || '';
+    var w = window.innerWidth || screen.width || 0;
+    var type = 'Desktop';
+    if (/iPad|Tablet|PlayBook|Silk/i.test(ua) || (/Android/i.test(ua) && !/Mobile/i.test(ua)) || (w >= 768 && w <= 1024 && 'ontouchstart' in window)) type = 'Tablet';
+    else if (/Mobi|iPhone|iPod|Android|Windows Phone/i.test(ua) || w < 768) type = 'Mobile';
+    var os = /iPhone|iPad|iPod/i.test(ua) ? 'iOS' : /Android/i.test(ua) ? 'Android' : /Windows/i.test(ua) ? 'Windows' : /Macintosh|Mac OS/i.test(ua) ? 'macOS' : /Linux/i.test(ua) ? 'Linux' : 'Unknown OS';
+    var browser = /Edg\//i.test(ua) ? 'Edge' : /OPR\/|Opera/i.test(ua) ? 'Opera' : /Firefox\//i.test(ua) ? 'Firefox' : /Chrome\/|CriOS/i.test(ua) ? 'Chrome' : /Safari\//i.test(ua) ? 'Safari' : 'Unknown browser';
+    return type + ' (' + browser + ' on ' + os + ', ' + w + 'px)';
+  }
+  // Automatic attribution fields for contact form emails (Vishesh
+  // Dec 15): page URL, referrer, UTM parameters, visitor local time,
+  // browser language, and landing page (first page seen on this site
+  // this session). First-touch referrer/UTMs are kept in sessionStorage
+  // so they survive navigation to the form page. No IP or location.
+  function sessionGet(k){
+    try { return window.sessionStorage.getItem(k) || ''; } catch (e) { return ''; }
+  }
+  function sessionSet(k, v){
+    try { window.sessionStorage.setItem(k, v); } catch (e) {}
+  }
+  function currentUtm(){
+    var params;
+    try { params = new URLSearchParams(window.location.search); }
+    catch (e) { return ''; }
+    var parts = [];
+    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content']
+      .forEach(function(k){
+        var v = params.get(k);
+        if (v) parts.push(k + '=' + v);
+      });
+    return parts.join(', ');
+  }
+  function externalReferrer(){
+    var ref = document.referrer || '';
+    if (!ref) return '';
+    try {
+      return new URL(ref).hostname === window.location.hostname ? '' : ref;
+    } catch (e) { return ref; }
+  }
+  (function captureAttribution(){
+    if (!sessionGet('vr_landing_page')) {
+      sessionSet('vr_landing_page', window.location.href);
+    }
+    var utm = currentUtm();
+    if (utm && !sessionGet('vr_utm')) sessionSet('vr_utm', utm);
+    var ref = externalReferrer();
+    if (ref && !sessionGet('vr_referrer')) sessionSet('vr_referrer', ref);
+  })();
+  function submittedTime(){
+    var now = new Date();
+    function pad(n){ return (n < 10 ? '0' : '') + n; }
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; }
+    catch (e) {}
+    var off = -now.getTimezoneOffset();
+    var sign = off < 0 ? '-' : '+';
+    var abs = Math.abs(off);
+    var offset = 'UTC' + sign + pad(Math.floor(abs / 60)) + ':' + pad(abs % 60);
+    return now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' +
+      pad(now.getDate()) + ' ' + pad(now.getHours()) + ':' +
+      pad(now.getMinutes()) + ':' + pad(now.getSeconds()) +
+      (tz ? ' ' + tz : '') + ' (' + offset + ')';
+  }
+  function setTrackingFields(f){
+    var values = {
+      device: deviceInfo(),
+      page_url: window.location.href,
+      referrer: sessionGet('vr_referrer') || externalReferrer() || 'Direct',
+      utm_parameters: currentUtm() || sessionGet('vr_utm') || 'None',
+      submitted_time: submittedTime(),
+      language: navigator.language || 'Unknown',
+      landing_page_first_page_seen:
+        sessionGet('vr_landing_page') || window.location.href
+    };
+    Object.keys(values).forEach(function(name){
+      var input = f.querySelector('input[name="' + name + '"]');
+      if (input) input.value = values[name];
+    });
+  }
+
   // Contact form — submits to Netlify Forms (free), shows confirmation
   var form = document.getElementById('contact-form');
   if (form) {
@@ -183,6 +271,7 @@
       ev.preventDefault();
       var note = document.getElementById('form-note');
       var btn = form.querySelector('button[type="submit"]');
+      setTrackingFields(form);
       var data = new FormData(form);
       if (btn) btn.disabled = true;
       fetch('/', {
@@ -193,7 +282,7 @@
         if (!res.ok) throw new Error('send failed');
         if (note) note.style.display = 'block';
         form.querySelectorAll('input,textarea').forEach(function(f){
-          if (f.name !== 'form-name' && f.name !== 'bot-field') f.value = '';
+          if (f.type !== 'hidden' && f.name !== 'bot-field') f.value = '';
         });
         if (note) note.scrollIntoView({behavior:'smooth', block:'center'});
       }).catch(function(){
@@ -217,6 +306,7 @@
       ev.preventDefault();
       var note = eform.querySelector('.form-note');
       var btn = eform.querySelector('button[type="submit"]');
+      setTrackingFields(eform);
       if (btn) btn.disabled = true;
       fetch('/', {
         method: 'POST',
@@ -313,29 +403,35 @@
   var prog = document.createElement('div'); prog.id = 'scroll-progress'; prog.setAttribute('aria-hidden', 'true');
   document.body.appendChild(prog);
   var progTick = false;
+  var progMax = 0;
+  function measureProg(){ var h = document.documentElement; progMax = h.scrollHeight - h.clientHeight; }
   function setProg(){
-    var h = document.documentElement;
-    var max = h.scrollHeight - h.clientHeight;
-    prog.style.transform = 'scaleX(' + (max > 0 ? (window.scrollY / max) : 0) + ')';
+    prog.style.transform = 'scaleX(' + (progMax > 0 ? (window.scrollY / progMax) : 0) + ')';
     progTick = false;
   }
+  measureProg(); window.addEventListener('resize', measureProg); window.addEventListener('load', measureProg);
   window.addEventListener('scroll', function(){ if (!progTick) { requestAnimationFrame(setProg); progTick = true; } }, {passive:true});
   setProg();
 
   if (!reduceMotion && window.matchMedia('(pointer:fine)').matches) {
     // CTA band spotlight follows the cursor
     document.querySelectorAll('.cta-band').forEach(function(band){
+      var br = null;
+      band.addEventListener('pointerenter', function(){ br = band.getBoundingClientRect(); }, {passive:true});
       band.addEventListener('pointermove', function(e){
-        var r = band.getBoundingClientRect();
-        band.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
-        band.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+        if (!br) br = band.getBoundingClientRect();
+        band.style.setProperty('--mx', ((e.clientX - br.left) / br.width * 100) + '%');
+        band.style.setProperty('--my', ((e.clientY - br.top) / br.height * 100) + '%');
       }, {passive:true});
+      band.addEventListener('pointerleave', function(){ br = null; });
     });
     // Gentle 3D tilt on photo cards (after they have revealed)
     document.querySelectorAll('.photo-card').forEach(function(card){
+      var cr = null;
+      card.addEventListener('pointerenter', function(){ cr = card.getBoundingClientRect(); });
       card.addEventListener('pointermove', function(e){
         if (card.classList.contains('reveal') && !card.classList.contains('visible')) return;
-        var r = card.getBoundingClientRect();
+        var r = cr || (cr = card.getBoundingClientRect());
         var rx = ((e.clientY - r.top) / r.height - .5) * -7;
         var ry = ((e.clientX - r.left) / r.width - .5) * 7;
         card.classList.add('tilting'); card.classList.remove('tilt-off');
@@ -370,8 +466,8 @@
       demo.classList.add('live');
       var pitch = 76;
       function measure(){ pitch = vr.offsetHeight + 6; }
-      measure();
-      window.addEventListener('resize', measure);
+      requestAnimationFrame(measure);
+      window.addEventListener('resize', function(){ requestAnimationFrame(measure); });
       var paused = false, inView = true, elapsed = 0, lastTs = null, lastChars = -1;
       demo.addEventListener('pointerenter', function(){ paused = true; });
       demo.addEventListener('pointerleave', function(){ paused = false; });
@@ -429,8 +525,10 @@
       if (Math.abs(dtx - dcx) > 0.002 || Math.abs(dty - dcy) > 0.002) draf = requestAnimationFrame(dloop);
       else draf = null;
     }
+    var hdRect = null;
+    heroDemo.addEventListener('pointerenter', function(){ hdRect = heroDemo.getBoundingClientRect(); });
     heroDemo.addEventListener('pointermove', function(e){
-      var r = heroDemo.getBoundingClientRect();
+      var r = hdRect || (hdRect = heroDemo.getBoundingClientRect());
       dtx = ((e.clientX - r.left) / r.width - 0.5) * 2;
       dty = ((e.clientY - r.top) / r.height - 0.5) * 2;
       if (!draf) draf = requestAnimationFrame(dloop);
@@ -470,21 +568,27 @@
         h1.replaceChild(frag, node);
       });
     }
-    var gx = 0, gy = 0, graf = null;
+    var gx = 0, gy = 0, graf = null, heroRect = null, wordCenters = null;
+    function cacheGlow(){
+      heroRect = heroHome.getBoundingClientRect();
+      wordCenters = words.map(function(s){ var r = s.getBoundingClientRect();
+        return {x: r.left + r.width/2 - heroRect.left, y: r.top + r.height/2 - heroRect.top}; });
+    }
     function gloop(){
       graf = null;
       glow.style.transform = 'translate(' + gx + 'px,' + gy + 'px)';
-      words.forEach(function(s){
-        var r = s.getBoundingClientRect();
-        var d = Math.hypot(gx + heroHome.getBoundingClientRect().left - (r.left + r.width / 2),
-                           gy + heroHome.getBoundingClientRect().top - (r.top + r.height / 2));
+      if (!wordCenters) return;
+      words.forEach(function(s, i){
+        var d = Math.hypot(gx - wordCenters[i].x, gy - wordCenters[i].y);
         s.classList.toggle('flip', d < 95);
         s.classList.toggle('near', d >= 95 && d < 185);
       });
     }
+    heroHome.addEventListener('pointerenter', cacheGlow);
+    window.addEventListener('resize', function(){ heroRect = null; wordCenters = null; });
     heroHome.addEventListener('pointermove', function(e){
-      var r = heroHome.getBoundingClientRect();
-      gx = e.clientX - r.left; gy = e.clientY - r.top;
+      if (!heroRect) cacheGlow();
+      gx = e.clientX - heroRect.left; gy = e.clientY - heroRect.top;
       glow.classList.add('on');
       if (!graf) graf = requestAnimationFrame(gloop);
     });
@@ -504,7 +608,7 @@
         if (raf) return;
         raf = requestAnimationFrame(function(){
           raf = null;
-          var r = card.getBoundingClientRect();
+          var r = card._tiltRect || (card._tiltRect = card.getBoundingClientRect());
           var px = (e.clientX - r.left) / r.width - 0.5;
           var py = (e.clientY - r.top) / r.height - 0.5;
           card.classList.add('tilting');
@@ -515,6 +619,7 @@
       card.addEventListener('pointerleave', function(){
         card.classList.remove('tilting');
         card.style.transform = '';
+        card._tiltRect = null;
       });
     });
   }

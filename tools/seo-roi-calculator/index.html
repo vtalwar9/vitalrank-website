@@ -10,6 +10,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
@@ -129,50 +130,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I use the SEO ROI calculator?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pick New site or Existing site, choose a value from each dropdown, and click Calculate ROI. You get current and projected revenue, ROI %, and a break-even month \u2014 plus every step of the math, so you can check it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do you calculate SEO ROI?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Take the extra revenue SEO brings in, subtract what SEO costs, divide by the cost, and multiply by 100. In symbols: (extra revenue \u2212 SEO cost) \u00f7 SEO cost \u00d7 100. This calculator does that for you from your own traffic or keyword numbers."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "What is the SEO ROI formula?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "ROI % = (revenue from SEO \u2212 cost of SEO) \u00f7 cost of SEO \u00d7 100. Use extra revenue \u2014 the revenue SEO adds on top of what you already earn \u2014 not total revenue. If you know your gross margin, apply it first so ROI reflects profit, not just sales."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a good SEO ROI?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on your industry. First Page Sage's published client data shows 3-year averages from 317% for eCommerce to 702% for B2B SaaS and 1,389% for real estate \u2014 and 748% for its thought-leadership SEO tier. Those are one agency's client averages, not a market median, so use them as a rough guide and judge your own campaign on your own numbers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does SEO take to pay for itself?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Break-even often lands around month 4\u20137 for a well-run campaign, though it varies widely \u2014 First Page Sage's industry data runs from 5 months (construction) to 14 months (legal services). Meaningful ROI usually takes 6\u201318 months. This calculator estimates your break-even month from your own numbers using a 12-month ramp; it is an estimate, not a promise."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is SEO worth it?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on your numbers: if the extra revenue from organic traffic comfortably covers the cost over a year, it usually is \u2014 especially because organic traffic keeps working after you stop paying per click. Run your own figures through this calculator, and compare with what the same budget would buy in paid ads."
           }
         },
         {
@@ -193,34 +154,10 @@
         },
         {
           "@type": "Question",
-          "name": "Is SEO better than PPC?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For the long term, usually yes: SEO keeps bringing traffic after you stop paying, while PPC stops the moment you stop spending \u2014 First Page Sage's data puts B2B SEO at 748% over three years against 36% for B2B PPC over a comparable window. PPC still wins for speed and testing. Most businesses run both: PPC for fast results, SEO for compounding returns."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do you measure SEO ROI?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Compare the revenue from organic traffic against what the SEO work cost over the same period. This calculator estimates that from your traffic, conversion rate and average order value \u2014 then track the real numbers in Google Analytics and Search Console once the work is live."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is my input sent to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The calculation runs entirely in your browser. Nothing you pick leaves your device."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How to measure SEO ROI?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Compare the extra revenue organic search brings against what SEO costs, over the same period. How to measure SEO ROI honestly means using revenue, not traffic alone \u2014 this calculator shows every step, and the same math works as an enterprise SEO ROI calculator when you enter large-site numbers."
+            "text": "No. The traffic, conversion, and cost values you select are calculated in your browser and are not uploaded."
           }
         },
         {
@@ -292,7 +229,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section tool-intro-sec">
   <div class="container">
     <div class="label reveal"><!-- cms:s:tool_label -->Free tool<!-- /cms --></div>
     <h2 class="section-title reveal"><!-- cms:s:tool_title -->What will SEO return for you?<!-- /cms --></h2>
@@ -450,6 +387,10 @@
         <div class="roi-row"><span class="roi-label">Break-even month</span><span class="roi-value" id="roi-breakeven">–</span></div>
         <h3 style="margin-top:28px">How the numbers work</h3>
         <div class="tool-output" id="roi-steps"></div>
+        <div class="roi-summary" id="roi-summary" aria-live="polite">
+          <h3>Summary</h3>
+          <p id="roi-summary-text"></p>
+        </div>
         <p class="tool-note" id="roi-cost-note" style="display:none">Add a monthly SEO cost to see ROI % and break-even — revenue is shown without it.</p>
         <div class="tool-actions">
           <button class="btn btn-solid" type="button" id="roi-copy">Copy report</button>
@@ -483,6 +424,14 @@
     
     
 
+    
+    
+    
+    
+    
+    
+    
+    
     
     
     
@@ -673,7 +622,15 @@
         
         
         
-        <div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How do I use the SEO ROI calculator?</summary><p>Pick New site or Existing site, choose a value from each dropdown, and click Calculate ROI. You get current and projected revenue, ROI %, and a break-even month — plus every step of the math, so you can check it.</p></details><details class="faq-item"><summary>How do you calculate SEO ROI?</summary><p>Take the extra revenue SEO brings in, subtract what SEO costs, divide by the cost, and multiply by 100. In symbols: (extra revenue − SEO cost) ÷ SEO cost × 100. This calculator does that for you from your own traffic or keyword numbers.</p></details><details class="faq-item"><summary>What is the SEO ROI formula?</summary><p>ROI % = (revenue from SEO − cost of SEO) ÷ cost of SEO × 100. Use extra revenue — the revenue SEO adds on top of what you already earn — not total revenue. If you know your gross margin, apply it first so ROI reflects profit, not just sales.</p></details><details class="faq-item"><summary>What is a good SEO ROI?</summary><p>It depends on your industry. First Page Sage&#x27;s published client data shows 3-year averages from 317% for eCommerce to 702% for B2B SaaS and 1,389% for real estate — and 748% for its thought-leadership SEO tier. Those are one agency&#x27;s client averages, not a market median, so use them as a rough guide and judge your own campaign on your own numbers.</p></details><details class="faq-item"><summary>How long does SEO take to pay for itself?</summary><p>Break-even often lands around month 4–7 for a well-run campaign, though it varies widely — First Page Sage&#x27;s industry data runs from 5 months (construction) to 14 months (legal services). Meaningful ROI usually takes 6–18 months. This calculator estimates your break-even month from your own numbers using a 12-month ramp; it is an estimate, not a promise.</p></details><details class="faq-item"><summary>Is SEO worth it?</summary><p>It depends on your numbers: if the extra revenue from organic traffic comfortably covers the cost over a year, it usually is — especially because organic traffic keeps working after you stop paying per click. Run your own figures through this calculator, and compare with what the same budget would buy in paid ads.</p></details><details class="faq-item"><summary>How do I track SEO revenue in GA4?</summary><p>In GA4, use the Traffic acquisition report filtered to Organic Search, and set up conversions with a value — ecommerce revenue or a value per lead. Tie revenue to the organic channel, not to all traffic, and compare against the period before SEO work started.</p></details><details class="faq-item"><summary>What should I include in SEO costs?</summary><p>Include everything SEO costs you: agency fees or staff time, tools, and content production. Do not include unrelated marketing spend. Undercounting costs inflates ROI — if you leave out team time, the return looks bigger than it is.</p></details><details class="faq-item"><summary>Is SEO better than PPC?</summary><p>For the long term, usually yes: SEO keeps bringing traffic after you stop paying, while PPC stops the moment you stop spending — First Page Sage&#x27;s data puts B2B SEO at 748% over three years against 36% for B2B PPC over a comparable window. PPC still wins for speed and testing. Most businesses run both: PPC for fast results, SEO for compounding returns.</p></details><details class="faq-item"><summary>How do you measure SEO ROI?</summary><p>Compare the revenue from organic traffic against what the SEO work cost over the same period. This calculator estimates that from your traffic, conversion rate and average order value — then track the real numbers in Google Analytics and Search Console once the work is live.</p></details><details class="faq-item"><summary>Is my input sent to a server?</summary><p>No. The calculation runs entirely in your browser. Nothing you pick leaves your device.</p></details><details class="faq-item"><summary>How to measure SEO ROI?</summary><p>Compare the extra revenue organic search brings against what SEO costs, over the same period. How to measure SEO ROI honestly means using revenue, not traffic alone — this calculator shows every step, and the same math works as an enterprise SEO ROI calculator when you enter large-site numbers.</p></details><details class="faq-item"><summary>How to forecast SEO growth?</summary><p>Start from current traffic or target keywords, apply realistic click-through rates, and model revenue over 12 months with conservative growth. How to forecast SEO growth credibly means showing assumptions, which is why this tool prints its math — use it for an SEO ROI forecast before committing budget, and track the real numbers in your dashboard after, where SEO report dashboard ROI figures replace estimates.</p></details></div>
+        
+        
+        
+        
+        
+        
+        
+        
+        <div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>What is the SEO ROI formula?</summary><p>ROI % = (revenue from SEO − cost of SEO) ÷ cost of SEO × 100. Use extra revenue — the revenue SEO adds on top of what you already earn — not total revenue. If you know your gross margin, apply it first so ROI reflects profit, not just sales.</p></details><details class="faq-item"><summary>How do I track SEO revenue in GA4?</summary><p>In GA4, use the Traffic acquisition report filtered to Organic Search, and set up conversions with a value — ecommerce revenue or a value per lead. Tie revenue to the organic channel, not to all traffic, and compare against the period before SEO work started.</p></details><details class="faq-item"><summary>What should I include in SEO costs?</summary><p>Include everything SEO costs you: agency fees or staff time, tools, and content production. Do not include unrelated marketing spend. Undercounting costs inflates ROI — if you leave out team time, the return looks bigger than it is.</p></details><details class="faq-item"><summary>Is my input sent to a server?</summary><p>No. The traffic, conversion, and cost values you select are calculated in your browser and are not uploaded.</p></details><details class="faq-item"><summary>How to forecast SEO growth?</summary><p>Start from current traffic or target keywords, apply realistic click-through rates, and model revenue over 12 months with conservative growth. How to forecast SEO growth credibly means showing assumptions, which is why this tool prints its math — use it for an SEO ROI forecast before committing budget, and track the real numbers in your dashboard after, where SEO report dashboard ROI figures replace estimates.</p></details></div>
     <!-- tool-rating:start -->
     <section class="tool-rating reveal" aria-label="Rate this tool">
       <h2 class="section-title">Rate this tool</h2>
@@ -705,6 +662,22 @@
       </ul>
     </div>
 
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     
     
     
@@ -937,7 +910,7 @@
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2027 Vital Rank Digital. All rights reserved.<!-- /cms --></p>
         <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
@@ -976,6 +949,7 @@
   var msgEl = document.getElementById('roi-msg');
   var resultsEl = document.getElementById('roi-results');
   var stepsEl = document.getElementById('roi-steps');
+  var summaryTextEl = document.getElementById('roi-summary-text');
   var costNoteEl = document.getElementById('roi-cost-note');
   var curRevEl = document.getElementById('roi-cur-rev');
   var projVisitsEl = document.getElementById('roi-proj-visits');
@@ -1015,13 +989,13 @@
     }
     var pre = m[1], num = parseFloat(m[2].replace(/,/g, '')), suf = m[3];
     var isPct = suf.charAt(0) === '%';
-    var isMoney = pre.indexOf('$') !== -1;
     var run = (el._tweenRun || 0) + 1;
     el._tweenRun = run;
     var t0 = null, dur = 1200;
     function fmt(v) {
-      if (isMoney) { return '$' + Math.round(v).toLocaleString('en-US'); }
-      if (isPct) { return (Math.round(v * 10) / 10) + '%'; }
+      /* Number only — pre/suf already carry the $ and % signs, so
+         adding them here would print $$69,000 / 3350%%. */
+      if (isPct) { return String(Math.round(v * 10) / 10); }
       return Math.round(v).toLocaleString('en-US');
     }
     function tick(ts) {
@@ -1036,6 +1010,42 @@
   function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
   function whole(n) { return Math.round(n).toLocaleString('en-US'); }
   function pct1(n) { return (Math.round(n * 10) / 10) + '%'; }
+  function ratioMoney(n) {
+    var rounded = n >= 10 ? Math.round(n * 10) / 10 : Math.round(n * 100) / 100;
+    return '$' + rounded.toLocaleString('en-US', {minimumFractionDigits: n >= 10 ? 1 : 2, maximumFractionDigits: n >= 10 ? 1 : 2});
+  }
+  function buildSummary(o) {
+    var parts = [];
+    if (o.mode === 'new') {
+      parts.push('In simple words: your new site could go from $0 to about ' + money(o.projRev) + ' a month in revenue once the target keywords reach the position you picked.');
+    } else {
+      parts.push('In simple words: your site could go from about ' + money(o.curRev) + ' to about ' + money(o.projRev) + ' a month in revenue if organic traffic grows by ' + Math.round(o.growth) + '%.');
+    }
+    if (o.extra > 0) {
+      parts.push('That is about ' + money(o.extra) + ' extra a month, or about ' + money(o.extra * 12) + ' extra over a full year at that level.');
+    } else {
+      parts.push('At these numbers, there is no extra revenue yet, so there is no return to measure.');
+    }
+    if (o.costKnown) {
+      var basis = o.marginKnown ? 'extra profit' : 'extra revenue';
+      if (o.extraProfit > 0) {
+        parts.push('With SEO costing ' + money(o.cost) + ' a month, the forecast is roughly ' + ratioMoney(o.extraProfit / o.cost) + ' in ' + basis + ' for every $1 of SEO cost at full projection.');
+      } else {
+        parts.push('With SEO costing ' + money(o.cost) + ' a month, these numbers do not cover the cost.');
+      }
+      if (o.breakeven === 'No break-even at these numbers') {
+        parts.push('There is no break-even month at these numbers.');
+      } else if (o.breakeven === 'Beyond 24 months') {
+        parts.push('Break-even would take more than 24 months on the 12-month ramp used here.');
+      } else {
+        parts.push('On a gradual 12-month ramp, break-even is estimated in ' + o.breakeven.toLowerCase() + '.');
+      }
+    } else {
+      parts.push('Add a monthly SEO cost above to see ROI % and the break-even month.');
+    }
+    parts.push('This is a forecast, not a guarantee — real results depend on competition, rankings, and how well visitors convert.');
+    return parts.join(' ');
+  }
   function selNum(el) { var v = parseFloat(el.value); return isFinite(v) ? v : NaN; }
   function optNum(el) { return el.value === '' ? NaN : selNum(el); }
   var modeToggleEl = document.getElementById('roi-mode-toggle');
@@ -1127,6 +1137,12 @@
       steps.push('No monthly SEO cost entered, so ROI % and break-even are not shown — add a cost to see them.');
     }
     steps.push('Assumptions: Assumes 1,000 average monthly searches per keyword; CTR from Backlinko (about 4 million Google results); traffic ramps linearly over 12 months; this is a forecast, not a guarantee.');
+    var summaryText = buildSummary({
+      mode: mode, growth: growth, curRev: curRev, projRev: projRev,
+      extra: extra, extraProfit: extraProfit, cost: cost,
+      costKnown: costKnown, marginKnown: marginKnown, breakeven: breakeven
+    });
+    summaryTextEl.textContent = summaryText;
     tweenText(curRevEl, money(curRev));
     tweenText(projVisitsEl, whole(projVisits));
     tweenText(projConvEl, whole(projConv));
@@ -1159,6 +1175,9 @@
     lines.push('');
     lines.push('How the numbers work:');
     steps.forEach(function (s) { lines.push('- ' + s); });
+    lines.push('');
+    lines.push('Summary:');
+    lines.push(summaryText);
     lines.push('');
     lines.push('This is a forecast from the numbers you picked, not a measurement or a guarantee. SEO results vary by competition, budget, and starting position — no tool can promise a return.');
     lastReport = lines.join('\n');

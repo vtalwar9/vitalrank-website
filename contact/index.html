@@ -10,6 +10,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
@@ -150,7 +151,7 @@
 </header>
 <main>
 <section class="hero tall-dark" style="min-height:72svh">
-  <!-- cms:img:hero_image --><img class="hero-bg" src="/assets/img/contact-hero.webp" alt="Business meeting" width="1920" height="1280" srcset="/assets/img/contact-hero-1200.webp 1200w, /assets/img/contact-hero.webp 1920w" sizes="(max-width: 720px) 100vw, 1920px"><!-- /cms -->
+  <!-- cms:img:hero_image --><img class="hero-bg" src="/assets/img/contact-hero.webp" alt="Business meeting" width="1920" height="1280" srcset="/assets/img/contact-hero-1200.webp 1200w, /assets/img/contact-hero.webp 1920w" sizes="(max-width: 720px) 100vw, 1920px" fetchpriority="high" loading="eager"><!-- /cms -->
   <div class="hero-inner">
     <div class="container">
       <div class="hero-center">
@@ -160,7 +161,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section contact-sec">
   <div class="container center">
     <div class="label center reveal"><!-- cms:s:contact_label -->Contact us<!-- /cms --></div>
     <h2 class="section-title reveal"><!-- cms:s:contact_title -->How to reach us<!-- /cms --></h2>
@@ -174,6 +175,14 @@
     <div class="form-card reveal" style="text-align:left">
       <form id="contact-form" name="contact" method="post" action="/contact/" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="contact">
+        <input type="hidden" name="source" value="Contact Us page">
+        <input type="hidden" name="device" value="">
+        <input type="hidden" name="page_url" value="">
+        <input type="hidden" name="referrer" value="">
+        <input type="hidden" name="utm_parameters" value="">
+        <input type="hidden" name="submitted_time" value="">
+        <input type="hidden" name="language" value="">
+        <input type="hidden" name="landing_page_first_page_seen" value="">
         <p style="display:none"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="form-row">
           <div>
@@ -238,7 +247,7 @@
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2027 Vital Rank Digital. All rights reserved.<!-- /cms --></p>
         <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->

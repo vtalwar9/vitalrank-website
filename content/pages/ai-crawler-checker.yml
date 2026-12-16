@@ -32,16 +32,6 @@ qa:
   a: >-
     It depends on what you want to stop. GPTBot collects pages for AI training — blocking it in robots.txt tells OpenAI not to use your content for training, and it does not remove your site from ChatGPT search. ChatGPT search citations come from OAI-SearchBot, and ChatGPT-User visits a page when a user asks ChatGPT to open it. If you want ChatGPT to find and cite your pages, keep OAI-SearchBot and ChatGPT-User allowed, whatever you decide about GPTBot.
 faqs:
-- q: How do I use the AI crawler checker?
-  a: Enter your domain or a page URL and click Check robots.txt. You get one row per AI crawler — allowed or blocked — plus the raw robots.txt. If the fetch is blocked, paste your robots.txt into the box and click Check pasted robots.txt.
-- q: Does ChatGPT crawl my website?
-  a: Only if your robots.txt allows its crawlers. ChatGPT search uses OAI-SearchBot to find pages and ChatGPT-User to visit them when someone asks — if either is blocked, ChatGPT cannot read or cite your pages. Check both rows above.
-- q: How do I allow OAI-SearchBot in robots.txt?
-  a: >-
-    Add a group for it in your robots.txt — 'User-agent: OAI-SearchBot' on one line and 'Allow: /' on the next. That allows it to fetch your whole site. Add the same for ChatGPT-User if you want ChatGPT to visit pages when users ask.
-- q: Should I block GPTBot?
-  a: >-
-    It depends on what you want to stop. GPTBot collects pages for AI training — blocking it in robots.txt tells OpenAI not to use your content for training, and it does not remove your site from ChatGPT search. ChatGPT search citations come from OAI-SearchBot, and ChatGPT-User visits a page when a user asks ChatGPT to open it. If you want ChatGPT to find and cite your pages, keep OAI-SearchBot and ChatGPT-User allowed, whatever you decide about GPTBot.
 - q: Can this tool check if ChatGPT mentions my brand?
   a: >-
     No — that needs live checks against ChatGPT itself, which no free browser tool can do. This tool checks the step before that: whether ChatGPT's crawlers can reach your site at all.
@@ -50,7 +40,7 @@ faqs:
 - q: What if my site has no robots.txt?
   a: Then every crawler is allowed by default. The tool says so and shows all seven crawlers as allowed.
 - q: Is my URL sent to a server?
-  a: No. The check runs entirely in your browser — the fetch goes directly from your browser to the site, and nothing is stored.
+  a: "No. Your browser requests the site's robots.txt directly and the rules are checked locally; the URL is not stored by this tool."
 - q: "What does this AI crawler diagnostic tool check?"
   a: >-
     It reads your robots.txt and reports, crawler by crawler, whether GPTBot, OAI-SearchBot, PerplexityBot and others are allowed or blocked. As an AI crawler diagnostic tool it answers one question well — can AI systems reach your site at all?

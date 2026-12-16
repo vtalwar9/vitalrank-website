@@ -16,8 +16,6 @@ note_text: Pixel widths are estimates — Google uses a proportional font, so th
 cta_title: "Titles and metas decide the click — want every page on your site written to rank?"
 cta_button: "Improve My Titles & Metas"
 faqs:
-- q: How do I use the meta title and description checker?
-  a: Paste a title and meta description — or enter a page URL and click Fetch from URL — then click Check title & description. You get character counts, estimated pixel widths, warnings, and a Google preview for desktop and mobile.
 - q: What is the ideal title length?
   a: Aim for 30 to 60 characters. Google cuts titles off at about 600 pixels on desktop, which is roughly 60 characters — wider letters reach the cut-off sooner.
 - q: Why does Google rewrite my title tag?
@@ -34,7 +32,7 @@ faqs:
 - q: Are pixel widths exact?
   a: No, they are estimates. Google renders titles in a proportional font, so a title full of wide letters (like W and M) is cut off sooner than one full of narrow letters (like i and l). The character count is exact; the pixel width is a close estimate.
 - q: Is my content sent to a server?
-  a: No. The checks run entirely in your browser. If you use Fetch from URL, your browser reads the page directly — nothing is stored.
+  a: "No. Your title and description are measured locally in your browser. Fetch from URL reads that public page directly from your browser, and nothing is stored."
 - q: What are meta tags best practices?
   a: One unique title (30 to 60 characters) and one unique meta description (140 to 160 characters) per page, written for the searcher first and the keyword second. This page doubles as a meta tag checker and a meta description length checker, so you can test both against those limits before publishing.
 - q: "What is an SEO title?"

@@ -61,7 +61,7 @@ faqs:
 - q: "How to choose the best keywords for SEO?"
   a: >-
     How to choose best keywords for SEO comes down to intent — pick keywords where intent matches a page you have, competition is realistic, and the traffic can convert. How to find the right keywords for SEO is mostly prioritization — the best terms are the ones closest to a buying decision that you can genuinely win.
-- q: "What is long tail keywords in SEO?"
+- q: "What are long-tail keywords in SEO?"
   a: >-
     Long-tail keywords are longer, specific searches — three or more words — with lower volume but clearer intent. They convert better and are easier to rank for, and they are exactly the questions AI answers lift, which is why we map them to FAQ and supporting content.
 - q: "Can SEO keywords be phrases?"
@@ -70,6 +70,12 @@ faqs:
 - q: "How do you integrate SEO into your content?"
   a: >-
     Brief content from keyword and question research first, answer the main question in the opening lines, use clear headings, and link to the service pages that convert. How do you integrate SEO into your content without stuffing? Write for the reader, then check the page covers the terms and questions searchers actually use.
+summary_box: "SEO consulting gives you a senior strategist's roadmap for rankings, traffic and conversions, without hiring a full-time SEO lead."
+key_takeaways:
+- text: "A clear priority list instead of random tactics"
+- text: "Guidance for launches, migrations and growth phases"
+- text: "AI search visibility planned alongside Google rankings"
+- text: "Progress you can track, not just reports you file away"
 ---
 
 ## Strategic Consulting Built for Long Term Growth

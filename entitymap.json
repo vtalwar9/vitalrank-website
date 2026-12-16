@@ -1,0 +1,154 @@
+{
+  "entity": {
+    "alternateName": "Vital Rank Digital",
+    "areaServed": [
+      "New Jersey",
+      "New York",
+      "East Windsor, NJ",
+      "Hightstown, NJ",
+      "Cranbury, NJ",
+      "Princeton, NJ",
+      "West Windsor, NJ",
+      "Plainsboro, NJ",
+      "Robbinsville, NJ",
+      "Hamilton Township, NJ",
+      "Monroe Township, NJ",
+      "South Brunswick, NJ",
+      "Trenton, NJ",
+      "Freehold, NJ",
+      "New York City, NY"
+    ],
+    "contactPoint": {
+      "email": "vishesh@vitalrankdigital.com",
+      "type": "ContactPoint",
+      "url": "https://www.vitalrankdigital.com/contact/"
+    },
+    "description": "VitalRank is an AI SEO agency in East Windsor, NJ serving New Jersey and New York. Rank higher on Google and get cited in AI answers.",
+    "founder": {
+      "id": "https://www.vitalrankdigital.com/about-us/#vishesh-talwar",
+      "jobTitle": "Founder and SEO Strategist",
+      "name": "Vishesh Talwar",
+      "sameAs": [
+        "https://www.linkedin.com/in/vishesh-talwar-3766651b9"
+      ],
+      "type": "Person"
+    },
+    "id": "https://www.vitalrankdigital.com/#organization",
+    "knowsAbout": [
+      "AI SEO",
+      "Technical SEO",
+      "Local SEO",
+      "Ecommerce SEO",
+      "B2B SEO",
+      "Enterprise SEO",
+      "SEO Consulting",
+      "SEO Audits",
+      "Generative Engine Optimization (GEO)",
+      "Answer Engine Optimization (AEO)"
+    ],
+    "name": "VitalRank",
+    "type": "Organization",
+    "url": "https://www.vitalrankdigital.com/"
+  },
+  "machineReadable": {
+    "llmsTxt": "https://www.vitalrankdigital.com/llms.txt",
+    "robotsTxt": "https://www.vitalrankdigital.com/robots.txt",
+    "sitemap": "https://www.vitalrankdigital.com/page-sitemap.xml"
+  },
+  "pages": [
+    {
+      "name": "About VitalRank",
+      "url": "https://www.vitalrankdigital.com/about-us/"
+    },
+    {
+      "name": "Contact VitalRank",
+      "url": "https://www.vitalrankdigital.com/contact/"
+    },
+    {
+      "name": "Blog",
+      "url": "https://www.vitalrankdigital.com/blog/"
+    }
+  ],
+  "services": [
+    {
+      "name": "AI SEO Services",
+      "url": "https://www.vitalrankdigital.com/services/"
+    },
+    {
+      "name": "SEO Consulting Services",
+      "url": "https://www.vitalrankdigital.com/services/seo-consulting-services/"
+    },
+    {
+      "name": "Technical SEO Services",
+      "url": "https://www.vitalrankdigital.com/services/technical-seo-services/"
+    },
+    {
+      "name": "Enterprise SEO Services",
+      "url": "https://www.vitalrankdigital.com/services/enterprise-seo-services-for-large-sites/"
+    },
+    {
+      "name": "B2B SEO Services",
+      "url": "https://www.vitalrankdigital.com/services/b2b-seo-services/"
+    },
+    {
+      "name": "Local SEO Services",
+      "url": "https://www.vitalrankdigital.com/services/local-seo-services/"
+    },
+    {
+      "name": "Ecommerce SEO Services",
+      "url": "https://www.vitalrankdigital.com/services/ecommerce-seo-services/"
+    },
+    {
+      "name": "GEO & AEO Services",
+      "url": "https://www.vitalrankdigital.com/services/geo-aeo-services/"
+    },
+    {
+      "name": "SEO Audit Services",
+      "url": "https://www.vitalrankdigital.com/services/seo-audit-services/"
+    }
+  ],
+  "tools": [
+    {
+      "name": "Free SEO Tools",
+      "url": "https://www.vitalrankdigital.com/tools/"
+    },
+    {
+      "name": "Free FAQ Schema Generator",
+      "url": "https://www.vitalrankdigital.com/tools/faq-schema-generator/"
+    },
+    {
+      "name": "GEO Question Keyword Generator",
+      "url": "https://www.vitalrankdigital.com/tools/geo-question-keyword-generator/"
+    },
+    {
+      "name": "AI Citation Score",
+      "url": "https://www.vitalrankdigital.com/tools/ai-citation-score/"
+    },
+    {
+      "name": "Free Voice Search Checker",
+      "url": "https://www.vitalrankdigital.com/tools/voice-search-checker/"
+    },
+    {
+      "name": "Meta Title & Description Checker",
+      "url": "https://www.vitalrankdigital.com/tools/meta-title-description-checker/"
+    },
+    {
+      "name": "Free AI Crawler Checker",
+      "url": "https://www.vitalrankdigital.com/tools/ai-crawler-checker/"
+    },
+    {
+      "name": "Free llms.txt Generator",
+      "url": "https://www.vitalrankdigital.com/tools/llms-txt-generator/"
+    },
+    {
+      "name": "Free AI Overview Readiness Checker",
+      "url": "https://www.vitalrankdigital.com/tools/ai-overview-readiness-checker/"
+    },
+    {
+      "name": "Free SEO ROI Calculator",
+      "url": "https://www.vitalrankdigital.com/tools/seo-roi-calculator/"
+    }
+  ],
+  "updated": "2026-12-15",
+  "version": "1.0"
+}

@@ -16,8 +16,6 @@ sidebar_points:
 - text: Clear entity signals — who you are, what you do, where you serve
 - text: Schema markup that matches your visible content exactly
 - text: Crawler access checked for GPTBot, PerplexityBot and Google
-- text: Honest readiness reporting — no invented citation guarantees
-sidebar_cta_title: Get Started With GEO & AEO
 sidebar_cta_text: Request a GEO and AEO consultation and see how AI answers describe your brand today.
 faqs:
 - q: What is generative engine optimization (GEO)?
@@ -49,6 +47,12 @@ faqs:
 - q: "What is SEO visibility?"
   a: >-
     SEO visibility is how often and how prominently your brand shows up across search — rankings, map pack, featured snippets and AI answer citations combined. Rankings alone no longer describe it, which is why we report visibility across Google and AI surfaces together.
+summary_box: "GEO and AEO make your brand the source AI answers cite in ChatGPT, Perplexity and Google AI Overviews, in one combined program."
+key_takeaways:
+- text: "Pages restructured so AI can lift and quote them"
+- text: "Entity and schema signals that match your visible content"
+- text: "Crawler access checked for the major AI bots"
+- text: "Honest readiness reporting, with no citation guarantees"
 ---
 
 ## Get Cited Where Customers Now Ask Questions

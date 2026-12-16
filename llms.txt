@@ -41,3 +41,7 @@ VitalRank is based in East Windsor, NJ, and serves businesses across New Jersey 
 
 - [Will ChatGPT Recommend Your Business?](https://www.vitalrankdigital.com/blog/will-chatgpt-recommend-your-business-local-ai-search/): Will ChatGPT recommend your business? Learn how AI picks local businesses, run a 10-prompt self-test, and fix the 6 things that matter.
 - [How to Get Cited by ChatGPT and Google AI Overviews](https://www.vitalrankdigital.com/blog/how-to-get-cited-by-chatgpt-and-google-ai-overviews/): Learn how to get cited by ChatGPT and Google AI Overviews — clear answers, FAQ schema, and crawler-friendly pages. Honest steps, no guarantees.
+
+## Entity Map
+
+- [VitalRank Entity Map](https://www.vitalrankdigital.com/entitymap.json): Machine-readable entity data for VitalRank: founder, services, tools, areas served, and contact.

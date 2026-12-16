@@ -10,6 +10,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
@@ -129,30 +130,6 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I use the llms.txt generator?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Enter your site name, a one-line description, and your key pages \u2014 one per line as 'Page title | https://example.com/page' \u2014 then click Generate llms.txt, copy it or download it, and save it as llms.txt at your site root."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is llms.txt?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A markdown file at the root of a site that tells AI crawlers what the site is about and which pages matter, in a format language models can read easily. It starts with the site name, a one-line description, then sections of links."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Google use llms.txt?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Google has not said that it uses llms.txt for Search or AI Overviews. The file is a proposed convention for AI crawlers in general \u2014 some AI systems read it, some do not. It costs nothing to add, but it is not a ranking factor and not a Google requirement."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Does llms.txt help with Google AI Mode?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -172,7 +149,7 @@
           "name": "Is my input sent to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The file is generated entirely in your browser. Nothing you type leaves your device."
+            "text": "No. Your site name, description, and page list stay in your browser while the llms.txt file is generated for copy or download."
           }
         },
         {
@@ -244,7 +221,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section tool-intro-sec">
   <div class="container">
     <div class="label reveal"><!-- cms:s:tool_label -->Free tool<!-- /cms --></div>
     <h2 class="section-title reveal"><!-- cms:s:tool_title -->Write your llms.txt in seconds<!-- /cms --></h2>
@@ -300,6 +277,12 @@
     
     
 
+    
+    
+    
+    
+    
+    
     
     
     
@@ -482,7 +465,13 @@
         
         
         
-        <div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How do I use the llms.txt generator?</summary><p>Enter your site name, a one-line description, and your key pages — one per line as &#x27;Page title | https://example.com/page&#x27; — then click Generate llms.txt, copy it or download it, and save it as llms.txt at your site root.</p></details><details class="faq-item"><summary>What is llms.txt?</summary><p>A markdown file at the root of a site that tells AI crawlers what the site is about and which pages matter, in a format language models can read easily. It starts with the site name, a one-line description, then sections of links.</p></details><details class="faq-item"><summary>Does Google use llms.txt?</summary><p>Google has not said that it uses llms.txt for Search or AI Overviews. The file is a proposed convention for AI crawlers in general — some AI systems read it, some do not. It costs nothing to add, but it is not a ranking factor and not a Google requirement.</p></details><details class="faq-item"><summary>Does llms.txt help with Google AI Mode?</summary><p>There is no public statement from Google that AI Mode reads llms.txt. The file may help AI systems that do read it understand your site, but do not expect it to change AI Mode results on its own.</p></details><details class="faq-item"><summary>Where do I put the file?</summary><p>At the root of your site, so it loads at yoursite.com/llms.txt. Most static hosts and CMS platforms let you upload a plain text file to the root.</p></details><details class="faq-item"><summary>Is my input sent to a server?</summary><p>No. The file is generated entirely in your browser. Nothing you type leaves your device.</p></details><details class="faq-item"><summary>Where can I see llms.txt examples?</summary><p>Our own site publishes one — open vitalrankdigital.com/llms.txt to see a real example with sections for services, tools and blog posts. Most llms.txt examples follow the same shape — site name, one-line description, then grouped links with short notes. This llms.txt file generator builds that structure for your pages in seconds.</p></details></div>
+        
+        
+        
+        
+        
+        
+        <div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>Does llms.txt help with Google AI Mode?</summary><p>There is no public statement from Google that AI Mode reads llms.txt. The file may help AI systems that do read it understand your site, but do not expect it to change AI Mode results on its own.</p></details><details class="faq-item"><summary>Where do I put the file?</summary><p>At the root of your site, so it loads at yoursite.com/llms.txt. Most static hosts and CMS platforms let you upload a plain text file to the root.</p></details><details class="faq-item"><summary>Is my input sent to a server?</summary><p>No. Your site name, description, and page list stay in your browser while the llms.txt file is generated for copy or download.</p></details><details class="faq-item"><summary>Where can I see llms.txt examples?</summary><p>Our own site publishes one — open vitalrankdigital.com/llms.txt to see a real example with sections for services, tools and blog posts. Most llms.txt examples follow the same shape — site name, one-line description, then grouped links with short notes. This llms.txt file generator builds that structure for your pages in seconds.</p></details></div>
     <!-- tool-rating:start -->
     <section class="tool-rating reveal" aria-label="Rate this tool">
       <h2 class="section-title">Rate this tool</h2>
@@ -514,6 +503,18 @@
       </ul>
     </div>
 
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     
     
     
@@ -744,7 +745,7 @@
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2027 Vital Rank Digital. All rights reserved.<!-- /cms --></p>
         <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->

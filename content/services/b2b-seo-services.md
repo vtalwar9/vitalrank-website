@@ -56,6 +56,12 @@ faqs:
 - q: "How to create a winning B2B SEO campaign?"
   a: >-
     Start from buyer intent — map the questions decision-makers ask at each stage, build pages that answer them better than competitors, and measure qualified leads, not sessions. How to create a winning B2B SEO campaign is mostly discipline — fewer, deeper pages aimed at revenue.
+summary_box: "B2B SEO attracts decision-makers through long sales cycles with content and targeting built around qualified leads, not just traffic."
+key_takeaways:
+- text: "Keywords mapped to buying stages, not vanity volume"
+- text: "Authority content decision-makers research with"
+- text: "Lead quality measured alongside rankings"
+- text: "Visibility where buyers compare vendors, including AI answers"
 ---
 
 ## SEO Solutions That Drive Leads and Revenue for B2B Companies

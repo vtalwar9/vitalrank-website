@@ -10,6 +10,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
@@ -129,14 +130,6 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I use the meta title and description checker?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Paste a title and meta description \u2014 or enter a page URL and click Fetch from URL \u2014 then click Check title & description. You get character counts, estimated pixel widths, warnings, and a Google preview for desktop and mobile."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "What is the ideal title length?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -188,7 +181,7 @@
           "name": "Is my content sent to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The checks run entirely in your browser. If you use Fetch from URL, your browser reads the page directly \u2014 nothing is stored."
+            "text": "No. Your title and description are measured locally in your browser. Fetch from URL reads that public page directly from your browser, and nothing is stored."
           }
         },
         {
@@ -276,7 +269,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section tool-intro-sec">
   <div class="container">
     <div class="label reveal"><!-- cms:s:tool_label -->Free tool<!-- /cms --></div>
     <h2 class="section-title reveal"><!-- cms:s:tool_title -->Will Google cut your title off?<!-- /cms --></h2>
@@ -439,7 +432,13 @@
         
         
         
-        <div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How do I use the meta title and description checker?</summary><p>Paste a title and meta description — or enter a page URL and click Fetch from URL — then click Check title &amp; description. You get character counts, estimated pixel widths, warnings, and a Google preview for desktop and mobile.</p></details><details class="faq-item"><summary>What is the ideal title length?</summary><p>Aim for 30 to 60 characters. Google cuts titles off at about 600 pixels on desktop, which is roughly 60 characters — wider letters reach the cut-off sooner.</p></details><details class="faq-item"><summary>Why does Google rewrite my title tag?</summary><p>Google rewrites titles when yours does not match the search well — too long and cut off, stuffed with repeated keywords, missing the words the searcher used, or boilerplate that says nothing about the page. It then builds a title from your headings and page text instead. A short, specific title that matches the page and the search is the one Google is most likely to keep.</p></details><details class="faq-item"><summary>What is the ideal meta description length?</summary><p>Aim for 70 to 155 characters. Google does not use the meta description for ranking, but a clear description gets more clicks — and Google may rewrite it with text from your page.</p></details><details class="faq-item"><summary>Are the suggested title ideas written by AI?</summary><p>No. The suggestions are formula-based variations built from the title and description you enter — number-led, question, year, and shorter variants. No AI model or API runs behind them. Treat them as starting points, then edit and check the length above.</p></details><details class="faq-item"><summary>Does my title matter for Google AI Overviews?</summary><p>Your title does not decide whether Google shows your page in an AI Overview — that depends on the page&#x27;s content and structure, which the AI Overview readiness checker measures. But a clear title helps Google understand what the page is about, and it is what people click in normal results.</p></details><details class="faq-item"><summary>Are pixel widths exact?</summary><p>No, they are estimates. Google renders titles in a proportional font, so a title full of wide letters (like W and M) is cut off sooner than one full of narrow letters (like i and l). The character count is exact; the pixel width is a close estimate.</p></details><details class="faq-item"><summary>Is my content sent to a server?</summary><p>No. The checks run entirely in your browser. If you use Fetch from URL, your browser reads the page directly — nothing is stored.</p></details><details class="faq-item"><summary>What are meta tags best practices?</summary><p>One unique title (30 to 60 characters) and one unique meta description (140 to 160 characters) per page, written for the searcher first and the keyword second. This page doubles as a meta tag checker and a meta description length checker, so you can test both against those limits before publishing.</p></details><details class="faq-item"><summary>What is an SEO title?</summary><p>An SEO title is the title tag search engines show as the clickable headline in results. What is the SEO title versus the page heading? The title tag lives in the code and speaks to searchers, while the H1 sits on the page — they should agree, but they do not have to match word for word. This checker also works as a meta title length checker, so you can see exactly where Google would cut yours off.</p></details><details class="faq-item"><summary>What are meta keywords in SEO?</summary><p>What are meta keywords SEO tags? They are an old meta tag where sites once listed target keywords. Google has ignored it for years, so how to use meta keywords for SEO today is simple — do not bother. This page is not a meta keywords checker for that tag; it checks the two tags that still matter, your title and meta description.</p></details></div>
+        
+        
+        
+        
+        
+        
+        <div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>What is the ideal title length?</summary><p>Aim for 30 to 60 characters. Google cuts titles off at about 600 pixels on desktop, which is roughly 60 characters — wider letters reach the cut-off sooner.</p></details><details class="faq-item"><summary>Why does Google rewrite my title tag?</summary><p>Google rewrites titles when yours does not match the search well — too long and cut off, stuffed with repeated keywords, missing the words the searcher used, or boilerplate that says nothing about the page. It then builds a title from your headings and page text instead. A short, specific title that matches the page and the search is the one Google is most likely to keep.</p></details><details class="faq-item"><summary>What is the ideal meta description length?</summary><p>Aim for 70 to 155 characters. Google does not use the meta description for ranking, but a clear description gets more clicks — and Google may rewrite it with text from your page.</p></details><details class="faq-item"><summary>Are the suggested title ideas written by AI?</summary><p>No. The suggestions are formula-based variations built from the title and description you enter — number-led, question, year, and shorter variants. No AI model or API runs behind them. Treat them as starting points, then edit and check the length above.</p></details><details class="faq-item"><summary>Does my title matter for Google AI Overviews?</summary><p>Your title does not decide whether Google shows your page in an AI Overview — that depends on the page&#x27;s content and structure, which the AI Overview readiness checker measures. But a clear title helps Google understand what the page is about, and it is what people click in normal results.</p></details><details class="faq-item"><summary>Are pixel widths exact?</summary><p>No, they are estimates. Google renders titles in a proportional font, so a title full of wide letters (like W and M) is cut off sooner than one full of narrow letters (like i and l). The character count is exact; the pixel width is a close estimate.</p></details><details class="faq-item"><summary>Is my content sent to a server?</summary><p>No. Your title and description are measured locally in your browser. Fetch from URL reads that public page directly from your browser, and nothing is stored.</p></details><details class="faq-item"><summary>What are meta tags best practices?</summary><p>One unique title (30 to 60 characters) and one unique meta description (140 to 160 characters) per page, written for the searcher first and the keyword second. This page doubles as a meta tag checker and a meta description length checker, so you can test both against those limits before publishing.</p></details><details class="faq-item"><summary>What is an SEO title?</summary><p>An SEO title is the title tag search engines show as the clickable headline in results. What is the SEO title versus the page heading? The title tag lives in the code and speaks to searchers, while the H1 sits on the page — they should agree, but they do not have to match word for word. This checker also works as a meta title length checker, so you can see exactly where Google would cut yours off.</p></details><details class="faq-item"><summary>What are meta keywords in SEO?</summary><p>What are meta keywords SEO tags? They are an old meta tag where sites once listed target keywords. Google has ignored it for years, so how to use meta keywords for SEO today is simple — do not bother. This page is not a meta keywords checker for that tag; it checks the two tags that still matter, your title and meta description.</p></details></div>
     <!-- tool-rating:start -->
     <section class="tool-rating reveal" aria-label="Rate this tool">
       <h2 class="section-title">Rate this tool</h2>
@@ -471,6 +470,18 @@
       </ul>
     </div>
 
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     
     
     
@@ -701,7 +712,7 @@
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2027 Vital Rank Digital. All rights reserved.<!-- /cms --></p>
         <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->

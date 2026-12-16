@@ -53,14 +53,6 @@ qa:
   a: >-
     Rich snippets can lift click-through rate by making your result stand out, but they are not a direct ranking factor — and Google removed FAQ rich results in May 2026. Schema still helps search engines and AI systems understand your content, which is where the value sits today.
 faqs:
-- q: How do I use the FAQ schema generator?
-  a: Add each question with its answer, click Generate schema, then copy the
-    JSON-LD into the head of your page and test it in Google's Rich Results
-    Test.
-- q: What is FAQ schema?
-  a: FAQ schema is FAQPage structured data in JSON-LD format. It tells Google
-    that a page contains a list of questions and answers, so Google and AI
-    answers can understand them and use them when answering questions.
 - q: Is the JSON-LD from this tool valid?
   a: Yes — the tool builds standard FAQPage JSON-LD from the questions and
     answers you enter. You can verify any output yourself by pasting it into
@@ -76,11 +68,4 @@ faqs:
     Bing and AI answers understand your questions and answers, and keeps them
     machine-readable.
 - q: Is my content sent to a server?
-  a: No. The tool runs entirely in your browser. Nothing you type leaves your
-    device.
-- q: Does FAQ schema help AI answers?
-  a: >-
-    Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer — but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google removed FAQ rich results entirely on May 7, 2026, so do not add schema expecting a rich result — the value now is Bing, AI answers, and machine-readable Q&A.
-- q: "What is schema as it relates to SEO?"
-  a: >-
-    Schema is structured data markup that labels what your content is — a question and answer, a product, a business — so search engines and AI systems understand it without guessing. What is schema as it relates to SEO rankings? It does not rank you by itself, but it helps Google and AI answers read, trust and cite your pages correctly.
+  a: "No. The questions and answers you type stay in this browser tab while the JSON-LD is assembled on your device."

@@ -122,7 +122,7 @@ CHROME_CTA_FOOTER = """
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2027 Vital Rank Digital. All rights reserved.<!-- /cms --></p>
         <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->
@@ -198,6 +198,7 @@ MID_TEMPLATE = """
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -239,18 +240,19 @@ INDEX_PRE = """<!DOCTYPE html>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
 <!-- chrome:header -->
 
-<section class="section" style="padding-top:150px">
+<section class="section blog-sec" style="padding-top:150px">
   <div class="container center">
     <div class="label center reveal"><!-- cms:s:blog_label -->Blog posts<!-- /cms --></div>
     <h1 class="section-title reveal"><!-- cms:s:blog_title -->Our blog<!-- /cms --></h1>
     <h2 class="reveal" style="font-size:clamp(22px,2.6vw,30px);font-weight:600;margin-bottom:14px"><!-- cms:h:blog_subtitle -->Explore insights<br>and stay ahead<!-- /cms --></h2>
-    <p class="lead reveal"><!-- cms:mi:blog_lead -->Our blog features insights from our team of consultants, who share their best practices on a wide range of topics.<!-- /cms --></p>
+    <p class="lead reveal"><!-- cms:mi:blog_lead -->Practical SEO and AI search insights from Vishesh Talwar, founder of VitalRank, sharing what works in Google and AI answers right now.<!-- /cms --></p>
     <div class="blog-list" style="text-align:left">
 """
 INDEX_POST = """</div>
@@ -273,6 +275,15 @@ def inline_md(text):
     text = re.sub(r'(?<!\*)\*([^\*\n]+)\*(?!\*)', r'<em>\1</em>', text)
     text = re.sub(r'`([^`\n]+)`', r'<code>\1</code>', text)
     text = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', text)
+    return text
+
+def plain_md(text):
+    """Inline markdown -> plain words (for FAQPage schema, so the schema
+    text matches the visible FAQ wording exactly, link markup aside)."""
+    text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', str(text))
+    text = re.sub(r'\*\*(.+?)\*\*', r'\1', text)
+    text = re.sub(r'(?<!\*)\*([^\*\n]+)\*(?!\*)', r'\1', text)
+    text = re.sub(r'`([^`\n]+)`', r'\1', text)
     return text
 
 def md_to_html(md, ul_class=None):
@@ -782,7 +793,7 @@ def build_jsonld(kind, page_data, sdata, extra=None):
                 '@type': 'FAQPage', '@id': page_url + '#faq',
                 'mainEntity': [
                     {'@type': 'Question', 'name': f['q'],
-                     'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}}
+                     'acceptedAnswer': {'@type': 'Answer', 'text': plain_md(f['a'])}}
                     for f in faqs],
             })
     elif kind == 'tools':
@@ -845,7 +856,7 @@ def build_jsonld(kind, page_data, sdata, extra=None):
                 '@type': 'FAQPage', '@id': page_url + '#faq',
                 'mainEntity': [
                     {'@type': 'Question', 'name': f['q'],
-                     'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}}
+                     'acceptedAnswer': {'@type': 'Answer', 'text': plain_md(f['a'])}}
                     for f in faqs],
             })
     if kind in ('tool', 'tools', 'home', 'blog', 'services'):
@@ -860,7 +871,7 @@ def build_jsonld(kind, page_data, sdata, extra=None):
                 '@type': 'FAQPage', '@id': page_url + '#faq',
                 'mainEntity': [
                     {'@type': 'Question', 'name': f['q'],
-                     'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}}
+                     'acceptedAnswer': {'@type': 'Answer', 'text': plain_md(f['a'])}}
                     for f in faqs],
             })
     if kind == 'tool':
@@ -939,6 +950,35 @@ def wrap_article_sections(body_html):
     return '\n'.join(out)
 
 
+def render_summary_box(fm):
+    """Summary Box + Key Takeaways (Dec 15, 2026, reminder 55): a concise
+    direct answer plus 3-4 takeaways at the top of service/blog content,
+    so readers and AI systems get the page's main answer immediately.
+    Content lives in frontmatter (summary_box / key_takeaways); service
+    files use a YAML list of {text}, blog posts a ' ;; '-joined line
+    (their frontmatter parser is line-based, like faqs)."""
+    summary = str(fm.get('summary_box') or '').strip()
+    if not summary:
+        return ''
+    raw = fm.get('key_takeaways') or []
+    if isinstance(raw, str):
+        takes = [t.strip() for t in raw.split(';;') if t.strip()]
+    else:
+        takes = []
+        for t in raw:
+            if isinstance(t, dict):
+                t = t.get('text') or ''
+            if str(t).strip():
+                takes.append(str(t).strip())
+    items = ''.join('<li>%s</li>' % htmlmod.escape(t) for t in takes)
+    takes_html = ('<p class="summary-takes-title">Key takeaways</p>'
+                  '<ul class="summary-takes">%s</ul>' % items) if items else ''
+    return ('<aside class="summary-box" aria-label="Summary">'
+            '<p class="summary-label">In short</p>'
+            '<p class="summary-text">%s</p>%s</aside>'
+            % (htmlmod.escape(summary), takes_html))
+
+
 def render_post(fm):
     body_html = wrap_article_sections(md_to_html(fm['body_md']))
     body_indented = '\n'.join(('      ' + ln) if ln.strip() else ln for ln in body_html.split('\n'))
@@ -961,7 +1001,7 @@ def render_post(fm):
     faq_html = ''
     faqs = parse_faqs_field(fm.get('faqs'))
     if faqs:
-        parts = ['\n    <section class="post-faq reveal">\n      <div class="faq-sec">\n      <h2>Frequently Asked Questions</h2>']
+        parts = ['\n    <section class="post-faq reveal">\n      <div class="faq-sec">\n      <div class="label reveal">FAQs</div>\n      <h2>Frequently Asked Questions</h2>']
         for f in faqs:
             parts.append('      <details class="faq-item"><summary>' + htmlmod.escape(f['q']) + '</summary><p>' + htmlmod.escape(f['a']) + '</p></details>')
         parts.append('      </div>\n    </section>')
@@ -969,7 +1009,10 @@ def render_post(fm):
     tools_items = tools_section_items(sum(ord(c) for c in fm['slug']))
     tools_html = ('\n    <div class="other-tools">\n    <h2 class="section-title reveal" style="margin-top:64px">Check our tools</h2>\n'
                   '    <ul class="other-tools-list reveal">\n      ' + tools_items + '</ul>\n    </div>')
-    out += mid + '<article class="article-single">\n' + body_indented + '\n    </article>' + faq_html + author_box + tools_html + POST_ARTICLE
+    summary_html = render_summary_box(fm)
+    if summary_html:
+        summary_html = '      ' + summary_html + '\n'
+    out += mid + '<article class="article-single">\n' + summary_html + body_indented + '\n    </article>' + faq_html + author_box + tools_html + POST_ARTICLE
     return out
 
 def render_index(posts):
@@ -1299,6 +1342,11 @@ def build_llms_txt(posts):
     lines += ['', '## Blog', '']
     for fm in posts:
         lines.append(one(fm['title'], '/blog/%s/' % fm['slug'], fm.get('description', '')))
+    # Entity map (Dec 15, 2026, reminder 54): machine-readable entity data,
+    # linked here so AI crawlers can discover it.
+    lines += ['', '## Entity Map', '',
+              one('VitalRank Entity Map', '/entitymap.json',
+                  'Machine-readable entity data for VitalRank: founder, services, tools, areas served, and contact.')]
     open(os.path.join(ROOT, 'llms.txt'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
     print('wrote llms.txt (%d blog posts)' % len(posts))
 
@@ -1321,12 +1369,12 @@ def regenerate_tool_faqs(html, kind, page_data):
     if anchor not in html:
         print('  WARNING: no related-links anchor; visible FAQs left as-is')
         return html
-    html = re.sub(r'<div class="faq-sec">.*?</div>', '', html, count=1, flags=re.S)
+    html = re.sub(r'<div class="faq-sec">.*?</details>\s*</div>', '', html, count=1, flags=re.S)
     items = ''.join(
         '<details class="faq-item"><summary>%s</summary><p>%s</p></details>'
         % (htmlmod.escape(str(f['q'])), htmlmod.escape(str(f['a'])))
         for f in faqs)
-    section = ('<div class="faq-sec"><h2>Frequently Asked Questions</h2>'
+    section = ('<div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2>'
                + items + '</div>')
     i = html.find(anchor)
     return html[:i] + section + '\n    ' + html[i:]
@@ -1357,12 +1405,13 @@ def render_home_faqs(html, kind, page_data):
         return html
     items = ''.join(
         '<details class="faq-item"><summary>%s</summary><p>%s</p></details>'
-        % (htmlmod.escape(str(f['q'])), htmlmod.escape(str(f['a'])))
+        % (htmlmod.escape(str(f['q'])), inline_md(str(f['a'])))
         for f in faqs)
     # padding-top:0 — the blog section above already ends with full section
     # padding, so a second 76px here was a 152px double gap (Vishesh, Dec 8).
     section = ('<section class="section home-faq-sec" style="padding-top:0">\n  <div class="container">\n    '
-               '<div class="faq-sec"><h2>Frequently Asked Questions</h2>'
+               '<div class="faq-sec"><div class="label reveal">FAQs</div>'
+               '<h2>Frequently Asked Questions</h2>'
                + items + '</div>\n  </div>\n</section>')
     for anchor in ('<!-- CTA + FOOTER -->',
                    '<div class="band" style="padding-bottom:24px">'):
@@ -1393,7 +1442,7 @@ def render_blog_faqs(html, blog_data):
     # padding-top:0 — the post-list section above already ends with full
     # section padding (same double-gap fix as the homepage FAQ section).
     section = ('<section class="section blog-faq-sec" style="padding-top:0">\n  <div class="container">\n    '
-               '<div class="faq-sec"><h2>Frequently Asked Questions</h2>'
+               '<div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2>'
                + items + '</div>\n  </div>\n</section>')
     anchor = '<div class="band" style="padding-bottom:24px">'
     if anchor in html:
@@ -1421,7 +1470,7 @@ def render_services_faqs(html, kind, page_data):
         % (htmlmod.escape(str(f['q'])), htmlmod.escape(str(f['a'])))
         for f in faqs)
     section = ('<section class="section services-faq-sec" style="padding-top:0">\n  <div class="container">\n    '
-               '<div class="faq-sec"><h2>Frequently Asked Questions</h2>'
+               '<div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2>'
                + items + '</div>\n  </div>\n</section>')
     anchor = '<div class="band" style="padding-bottom:24px">'
     if anchor in html:
@@ -1535,7 +1584,7 @@ def render_service_tools(html, slug):
     items = tools_section_items(sum(ord(c) for c in slug))
     section = ('<div class="other-tools">\n    <h2 class="section-title reveal" style="margin-top:64px">Check our tools as well</h2>\n'
                '    <ul class="other-tools-list reveal">\n      ' + items + '</ul>\n    </div>')
-    m = re.search(r'<div class="faq-sec">.*?</div>', html, flags=re.S)
+    m = re.search(r'<div class="faq-sec">.*?</details>\s*</div>', html, flags=re.S)
     if m:
         i = m.end()
         return html[:i] + '\n    ' + section + html[i:]
@@ -1595,7 +1644,7 @@ def render_tool_rating(html, kind, rel):
         '      </form>\n'
         '    </section>\n'
         '    <!-- tool-rating:end -->') % (slug, stars)
-    m = re.search(r'<div class="faq-sec">.*?</div>', html, flags=re.S)
+    m = re.search(r'<div class="faq-sec">.*?</details>\s*</div>', html, flags=re.S)
     if m:
         i = m.end()
         return html[:i] + '\n    ' + section + html[i:]
@@ -1631,6 +1680,13 @@ def render_embedded_form(html, form_name, source):
         'data-netlify="true" netlify-honeypot="bot-field">\n'
         '        <input type="hidden" name="form-name" value="%s">\n'
         '        <input type="hidden" name="source" value="%s">\n'
+        '        <input type="hidden" name="device" value="">\n'
+        '        <input type="hidden" name="page_url" value="">\n'
+        '        <input type="hidden" name="referrer" value="">\n'
+        '        <input type="hidden" name="utm_parameters" value="">\n'
+        '        <input type="hidden" name="submitted_time" value="">\n'
+        '        <input type="hidden" name="language" value="">\n'
+        '        <input type="hidden" name="landing_page_first_page_seen" value="">\n'
         '        <p style="display:none"><label>Don\'t fill this out: '
         '<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>\n'
         '        <label for="ef-name-%s">Your name</label>\n'
@@ -1661,6 +1717,31 @@ def render_embedded_form(html, form_name, source):
     return html
 
 
+def render_contact_source(html):
+    """Contact page form: hidden source field like embedded forms
+    (Vishesh Dec 15) so submission email shows Contact Us page source."""
+    if 'name="source" value="Contact Us page"' not in html:
+        html = html.replace(
+            '<input type="hidden" name="form-name" value="contact">',
+            '<input type="hidden" name="form-name" value="contact">\n'
+            '        <input type="hidden" name="source" value="Contact Us page">',1)
+    # Automatic attribution fields (Vishesh Dec 15), filled by script.js
+    # at submit: device, page URL, referrer, UTMs, local time, language,
+    # and landing page (first page seen on this site this session).
+    anchor = ('<input type="hidden" name="device" value="">'
+              if 'name="device"' in html else
+              '<input type="hidden" name="source" value="Contact Us page">')
+    for field in ('device', 'page_url', 'referrer', 'utm_parameters',
+                  'submitted_time', 'language',
+                  'landing_page_first_page_seen'):
+        if 'name="%s"' % field not in html:
+            html = html.replace(
+                anchor,
+                anchor + '\n        <input type="hidden" name="%s" value="">' % field, 1)
+            anchor = '<input type="hidden" name="%s" value="">' % field
+    return html
+
+
 def build_page(rel, content_path, sdata, posts):
     html_path = os.path.join(ROOT, rel)
     if not os.path.exists(html_path):
@@ -1678,13 +1759,37 @@ def build_page(rel, content_path, sdata, posts):
     html = render_tool_cta(html, PAGE_KIND[rel], page_data)
     if PAGE_KIND[rel] == 'home':
         html = render_embedded_form(html, 'contact-home', 'Homepage')
+    if PAGE_KIND[rel] == 'contact':
+        html = render_contact_source(html)
     html = apply_meta(html, page_data)
     html = apply_schema(html, PAGE_KIND[rel], page_data, sdata,
                         {'path': _url_path(rel), 'posts': posts})
     html = apply_head_tags(html, _url_path(rel), page_data,
                            og_image=page_data.get('og_image') or page_data.get('hero_image'), og_type='website')
-    open(html_path, 'w', encoding='utf-8').write(add_srcset(add_img_dims(add_lazy(html))))
+    open(html_path, 'w', encoding='utf-8').write(add_perf_hints(add_srcset(add_img_dims(add_lazy(html)))))
     print('built %s' % rel)
+
+def add_perf_hints(html):
+    """LCP hints (Dec 15, 2026 PageSpeed): hero/post-hero images and the
+    first client logo (homepage LCP candidate) get fetchpriority=high and
+    stay eager; heading font (700) preloaded alongside body 500. Idempotent."""
+    if 'figtree-700.woff2" as="font"' not in html and 'figtree-500.woff2' in html:
+        html = html.replace(
+            '<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>',
+            '<link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>\n'
+            '<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>', 1)
+    def hero_one(m):
+        tag = m.group(0)
+        if 'fetchpriority=' in tag or '{{' in tag:
+            return tag
+        return tag[:-1] + ' fetchpriority="high" loading="eager">'
+    html = re.sub(r'<img[^>]+class="(?:hero-bg|post-hero-img)"[^>]*>', hero_one, html)
+    # first client logo only (homepage marquee LCP candidate)
+    m = re.search(r'<img src="/assets/clients/[^"]+"[^>]*>', html)
+    if m and 'fetchpriority=' not in m.group(0):
+        html = html[:m.start()] + m.group(0)[:-1] + ' fetchpriority="high" loading="eager">' + html[m.end():]
+    return html
+
 
 _IMG_DIM_CACHE = {}
 def add_lazy(html):
@@ -1769,6 +1874,26 @@ def add_srcset(html):
         return tag[:-1] + ' srcset="%s" sizes="%s">' % (', '.join(parts), sizes)
     return re.sub(r'<img [^>]*>', one, html)
 
+def render_sidebar_cta_title(html, fm):
+    """Keep the sidebar CTA heading in sync with frontmatter.
+
+    A missing/empty sidebar_cta_title removes the whole heading element
+    (no empty heading gap above the CTA text/button); a title added back
+    later re-inserts it before the CTA text. Idempotent either way.
+    """
+    pattern = (r'[ \t]*<h2 class="sidebar-h">'
+               r'<!-- cms:s:sidebar_cta_title -->.*?<!-- /cms --></h2>\n?')
+    title = str(fm.get('sidebar_cta_title') or '').strip()
+    if not title:
+        return re.sub(pattern, '', html, count=1, flags=re.S)
+    if re.search(pattern, html, flags=re.S):
+        return html  # apply_markers already refreshed the text
+    heading = ('        <h2 class="sidebar-h"><!-- cms:s:sidebar_cta_title -->'
+               + htmlmod.escape(title, quote=False) + '<!-- /cms --></h2>\n')
+    return re.sub(r'([ \t]*<p class="cta-strong">)',
+                  lambda m: heading + m.group(1), html, count=1)
+
+
 def build_service(md_path, sdata, posts):
     fm, body = load_service_md(md_path)
     slug = os.path.splitext(os.path.basename(md_path))[0]
@@ -1780,7 +1905,16 @@ def build_service(md_path, sdata, posts):
     html = open(html_path, encoding='utf-8').read()
     html = inject_chrome(html, sdata, posts)
     html = apply_markers(html, page_data, sdata, posts)
-    html = re.sub(r'<div class="faq-sec">.*?</div>', '', html, flags=re.S)
+    html = render_sidebar_cta_title(html, fm)
+    # Summary Box (reminder 55): strip any previous copy, then insert the
+    # current frontmatter version at the top of the detail content,
+    # directly below the hero/H1.
+    html = re.sub(r'<aside class="summary-box".*?</aside>', '', html, flags=re.S)
+    summary_html = render_summary_box(fm)
+    if summary_html and '<div class="detail-content">' in html:
+        html = html.replace('<div class="detail-content">',
+                            '<div class="detail-content">\n' + summary_html, 1)
+    html = re.sub(r'<div class="faq-sec">.*?</details>\s*</div>', '', html, flags=re.S)
     faqs = [f for f in (fm.get('faqs') or [])
             if isinstance(f, dict) and f.get('q') and f.get('a')]
     if faqs:
@@ -1788,7 +1922,7 @@ def build_service(md_path, sdata, posts):
             '<details class="faq-item"><summary>%s</summary><p>%s</p></details>'
             % (htmlmod.escape(str(f['q'])), htmlmod.escape(str(f['a'])))
             for f in faqs)
-        section = ('<div class="faq-sec"><h2>Frequently Asked Questions</h2>'
+        section = ('<div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2>'
                    + items + '</div>')
         anchor = html.find('cms:m:body')
         close = html.find('<!-- /cms -->', anchor)
@@ -1804,7 +1938,7 @@ def build_service(md_path, sdata, posts):
                         {'path': '/services/%s/' % slug})
     html = apply_head_tags(html, '/services/%s/' % slug, fm,
                            og_image=fm.get('image'), og_type='website')
-    open(html_path, 'w', encoding='utf-8').write(add_srcset(add_img_dims(add_lazy(html))))
+    open(html_path, 'w', encoding='utf-8').write(add_perf_hints(add_srcset(add_img_dims(add_lazy(html)))))
     print('built services/%s/' % slug)
 
 def main():
@@ -1830,7 +1964,7 @@ def main():
                             {'path': '/blog/%s/' % fm['slug'], 'fm': fm})
         html = apply_head_tags(html, '/blog/%s/' % fm['slug'], dict(fm),
                                og_image=fm.get('image'), og_type='article')
-        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(add_srcset(add_img_dims(add_lazy(html))))
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(add_perf_hints(add_srcset(add_img_dims(add_lazy(html)))))
         print('wrote blog/%s/index.html' % fm['slug'])
 
     blog_data = load_yaml_file(os.path.join(ROOT, 'content', 'pages', 'blog.yml'))
@@ -1842,7 +1976,7 @@ def main():
                         {'path': '/blog/', 'posts': posts})
     html = apply_head_tags(html, '/blog/', blog_data,
                            og_image=home_data.get('hero_image'), og_type='website')
-    open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(add_srcset(add_img_dims(add_lazy(html))))
+    open(os.path.join(ROOT, 'blog', 'index.html'), 'w', encoding='utf-8').write(add_perf_hints(add_srcset(add_img_dims(add_lazy(html)))))
     print('wrote blog/index.html (%d posts)' % len(posts))
 
     build_sitemap(posts)

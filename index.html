@@ -10,6 +10,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
@@ -306,7 +307,7 @@
 <!-- cms:list:client_logos -->
 <template>
 <span class="client-logo"><img data-src="{{image}}" alt="{{name}}" decoding="async"></span>
-</template><span class="client-logo"><img src="/assets/clients/raj-jewels.png" alt="Raj Jewels" decoding="async" width="230" height="40"></span>
+</template><span class="client-logo"><img src="/assets/clients/raj-jewels.png" alt="Raj Jewels" decoding="async" width="230" height="40" fetchpriority="high" loading="eager"></span>
 <span class="client-logo"><img src="/assets/clients/conduit.png" alt="Conduit" decoding="async" width="160" height="24"></span>
 <span class="client-logo"><img src="/assets/clients/lyca-mobile.png" alt="Lyca Mobile" decoding="async" width="104" height="40"></span>
 <span class="client-logo"><img src="/assets/clients/market248.png" alt="Market248" decoding="async" width="212" height="69"></span>
@@ -326,7 +327,7 @@
     <div class="label reveal"><!-- cms:s:services_label -->Our services<!-- /cms --></div>
     <div class="split-head">
       <h2 class="section-title reveal"><!-- cms:s:services_title -->Boost Your Online Visibility with VitalRank<!-- /cms --></h2>
-      <p class="reveal"><!-- cms:mi:services_intro -->You get comprehensive <a href="/services/seo-consulting-services/"><strong>SEO consulting services</strong></a> to grow your business organically. From <a href="/services/technical-seo-services/">audits</a> to strategy planning, your website performs at its best in search results.<!-- /cms --></p>
+      <p class="reveal"><!-- cms:mi:services_intro -->You get comprehensive <a href="/services/seo-consulting-services/"><strong>SEO consulting services</strong></a> to grow your business organically. From <a href="/services/seo-audit-services/">audits</a> to strategy planning, your website performs at its best in search results.<!-- /cms --></p>
     </div>
     <div class="photo-grid">
 <!-- cms:list:service_cards -->
@@ -337,7 +338,7 @@
   <span class="card-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a>
 </template><a class="photo-card tall reveal" href="/services/seo-consulting-services/">
-  <img src="/assets/img/home-service-card-seo-consulting.webp" alt="SEO consulting session" loading="lazy" decoding="async" width="1200" height="800" srcset="/assets/img/home-service-card-seo-consulting-800.webp 800w, /assets/img/home-service-card-seo-consulting.webp 1200w" sizes="(max-width: 720px) 92vw, 800px">
+  <img src="/assets/img/home-consulting-card.webp" alt="SEO consulting session" loading="lazy" decoding="async" width="1200" height="800" srcset="/assets/img/home-consulting-card-800.webp 800w, /assets/img/home-consulting-card.webp 1200w" sizes="(max-width: 720px) 92vw, 800px">
   <span class="card-title">SEO Consulting Services for Growth</span>
   <span class="card-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a>
@@ -346,9 +347,9 @@
   <span class="card-title">Technical SEO Services &amp; Audits</span>
   <span class="card-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a>
-<a class="photo-card reveal" href="/services/enterprise-seo-services-for-large-sites/">
-  <img src="/assets/img/home-service-card-enterprise-seo.webp" alt="Enterprise SEO consultation" loading="lazy" decoding="async" width="1200" height="800" srcset="/assets/img/home-service-card-enterprise-seo-800.webp 800w, /assets/img/home-service-card-enterprise-seo.webp 1200w" sizes="(max-width: 720px) 92vw, 800px">
-  <span class="card-title">Enterprise SEO Services for Large Sites</span>
+<a class="photo-card reveal" href="/services/b2b-seo-services/">
+  <img src="/assets/img/home-service-card-b2b-seo.webp" alt="B2B SEO strategy meeting" loading="lazy" decoding="async" width="1200" height="800" srcset="/assets/img/home-service-card-b2b-seo-800.webp 800w, /assets/img/home-service-card-b2b-seo.webp 1200w" sizes="(max-width: 720px) 92vw, 800px">
+  <span class="card-title">B2B SEO Services &amp; Consulting</span>
   <span class="card-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
 </a><!-- /cms -->
     </div>
@@ -360,11 +361,11 @@
 </section>
 
 <!-- APPROACH -->
-<section class="section" style="padding-top:0">
+<section class="section approach-sec" style="padding-top:0">
   <div class="container">
     <div class="two-col">
       <div class="img-frame reveal">
-        <!-- cms:img:approach_image --><img src="/assets/img/home-journey-banner.webp" alt="Two business consultants shaking hands across a table" width="1600" height="1067" loading="lazy" decoding="async" srcset="/assets/img/home-journey-banner-1000.webp 1000w, /assets/img/home-journey-banner.webp 1600w" sizes="(max-width: 720px) 92vw, 800px"><!-- /cms -->
+        <!-- cms:img:approach_image --><img src="/assets/img/home-approach.webp" alt="Two business consultants shaking hands across a table" width="1600" height="1067" loading="lazy" decoding="async" srcset="/assets/img/home-approach-1000.webp 1000w, /assets/img/home-approach.webp 1600w" sizes="(max-width: 720px) 92vw, 800px"><!-- /cms -->
         <div class="float-card">
           <div class="fc-label"><!-- cms:s:approach_fc_label -->Sales this month<!-- /cms --></div>
           <div class="fc-value"><!-- cms:s:approach_fc_value -->+30%<!-- /cms --></div>
@@ -399,7 +400,7 @@
 </section>
 
 <!-- WHY CHOOSE US -->
-<section class="section" style="padding-top:0">
+<section class="section why-sec" style="padding-top:0">
   <div class="container center">
     <div class="label center reveal"><!-- cms:s:why_label -->Why choose us<!-- /cms --></div>
     <h2 class="section-title reveal"><!-- cms:s:why_title -->Delivering value to our clients<!-- /cms --></h2>
@@ -413,11 +414,11 @@
   <p>{{text}}</p>
   <span class="arrow-link">{{link_text}} &rarr;</span>
 </a>
-</template><a class="why-card reveal" href="/about-us/">
+</template><a class="why-card reveal" href="/services/geo-aeo-services/">
   <div class="icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div>
   <h3>AI Powered SEO</h3>
   <p>You get advanced AI insights blended with hands on SEO expertise for smarter optimization.</p>
-  <span class="arrow-link">Our track record &rarr;</span>
+  <span class="arrow-link">Our GEO &amp; AEO services &rarr;</span>
 </a>
 <a class="why-card reveal" href="/about-us/">
   <div class="icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div>
@@ -476,7 +477,7 @@
 </div>
 
 <!-- COMMITMENT -->
-<section class="section" style="padding-top:0;padding-bottom:38px">
+<section class="section commit-sec" style="padding-bottom:38px">
   <div class="container">
     <div class="two-col">
       <div class="img-frame reveal">
@@ -601,7 +602,7 @@
   <div class="container center">
     <div class="label center reveal"><!-- cms:s:blog_label -->Our blog<!-- /cms --></div>
     <h2 class="section-title reveal"><!-- cms:s:blog_title -->Explore insights and stay ahead<!-- /cms --></h2>
-    <p class="lead reveal"><!-- cms:t:blog_lead -->The blog features insights from our team of consultants, who share their best practices on a wide range of topics.<!-- /cms --></p>
+    <p class="lead reveal"><!-- cms:t:blog_lead -->Practical SEO and AI search insights from Vishesh Talwar — what is working in Google and AI answers right now, explained in plain language.<!-- /cms --></p>
     <div class="blog-grid" style="text-align:left">
 <!-- cms:posts:recent -->
 <template>
@@ -623,7 +624,7 @@
 
 <section class="section home-faq-sec" style="padding-top:0">
   <div class="container">
-    <div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>What does VitalRank do?</summary><p>VitalRank is a founder-led, AI-powered SEO agency with 6+ years of experience. We help businesses improve search rankings, traffic and revenue with consulting, technical audits, GEO and AEO, SEO audits, local and ecommerce work, and B2B and enterprise programs — plus free tools you can use yourself.</p></details><details class="faq-item"><summary>How long does SEO take to see results?</summary><p>Early movement typically shows in 3 to 6 months, and meaningful, measurable growth usually takes 6 to 12 months — it depends on your competition and starting point. We set expectations from your data, not guarantees.</p></details><details class="faq-item"><summary>How much does SEO cost?</summary><p>SEO costs depend on the scope of the work. Most clients work with us on a monthly retainer, and we tailor the scope and price after a quick audit of your site. We do not sell fixed SEO packages, because affordable SEO means paying only for the work your site actually needs — request an audit through the contact page and we will send a tailored proposal. You can also forecast the return first with our free SEO ROI calculator on this site.</p></details><details class="faq-item"><summary>Do you require a long-term contract?</summary><p>No long lock-in. Engagements run on a monthly retainer, scoped after a quick audit of your site, and the scope can scale up or down as your priorities change. The aim is a long-term partnership you choose to continue, not a contract you are locked into.</p></details><details class="faq-item"><summary>How is reporting handled?</summary><p>You get your own client dashboard with live data — keywords, traffic, movers, and recommended next actions — instead of a static slide deck once a month. Audits are delivered the same way, as a live dashboard you can check any time, with plain-language notes on what changed and what happens next.</p></details><details class="faq-item"><summary>What is GEO and AEO?</summary><p>GEO (generative engine optimization) is getting your brand cited in AI answers from ChatGPT, Perplexity and Google AI Overviews. AEO (answer engine optimization) is optimizing your content for direct answers. VitalRank does both alongside classic SEO.</p></details><details class="faq-item"><summary>Do you work with small businesses?</summary><p>Yes — VitalRank is a founder-led practice working with businesses of every size, from small local businesses to larger companies.</p></details><details class="faq-item"><summary>Is SEO dead?</summary><p>No — SEO is changing, not dying. People still search on Google every day, and now they also ask ChatGPT, Perplexity and Google AI Overviews. The businesses that win are the ones visible in both places, which is exactly what VitalRank optimizes for.</p></details><details class="faq-item"><summary>Why is SEO important?</summary><p>Why SEO is important is simple — it is how customers find you at the exact moment they are looking to buy. Unlike ads, the traffic does not stop when the budget does — good rankings and AI citations keep bringing calls, leads and sales month after month.</p></details><details class="faq-item"><summary>What is an AI SEO company?</summary><p>An AI SEO company optimizes for both Google rankings and AI answers — ChatGPT, Perplexity and Google AI Overviews. If you are asking what is an SEO agency in the AI era, it is a team that does classic technical and content SEO plus the structured, answer-first work that gets your brand cited. VitalRank is built exactly that way, and founder-led.</p></details><details class="faq-item"><summary>How do you choose the best SEO company?</summary><p>Look for transparent reporting, senior people on your account, and honest timelines — no ranking guarantees. The best AI SEO agency for your business is the one that shows its work in live data and explains every step in plain language. That is also how to choose an SEO company in general — ask who will actually do the work, and how you will see progress.</p></details><details class="faq-item"><summary>How is VitalRank different from other AI SEO agencies?</summary><p>Most AI SEO agencies sell packages and hand your account to a junior. VitalRank is founder-led — the strategist who audits your site is the one who builds the plan, and you track keywords, traffic and next actions in your own live dashboard.</p></details><details class="faq-item"><summary>Are you an ethical SEO company?</summary><p>Yes. No bought links, no fake reviews, no doorway pages and no invented numbers. Ethical work takes a little longer to show, but it does not put your site at risk when Google updates its algorithms.</p></details><details class="faq-item"><summary>Why invest in SEO?</summary><p>Because search traffic compounds. Ads stop the day the budget stops, while rankings and AI citations keep bringing calls and leads month after month. For most businesses the question is not why invest in SEO, but how much of the demand in their market they are handing to competitors by waiting.</p></details></div>
+    <div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>What does VitalRank do?</summary><p>VitalRank is a founder-led, AI-powered SEO agency with 6+ years of experience. We help businesses improve search rankings, traffic and revenue with consulting, technical audits, GEO and AEO, SEO audits, local and ecommerce work, and B2B and enterprise programs — plus free tools you can use yourself.</p></details><details class="faq-item"><summary>How long does SEO take to see results?</summary><p>Early movement typically shows in 3 to 6 months, and meaningful, measurable growth usually takes 6 to 12 months — it depends on your competition and starting point. We set expectations from your data, not guarantees.</p></details><details class="faq-item"><summary>How much does SEO cost?</summary><p>SEO costs depend on the scope of the work. Most clients work with us on a monthly retainer, and we tailor the scope and price after a quick audit of your site. We do not sell fixed SEO packages, because affordable SEO means paying only for the work your site actually needs — request an audit through the <a href="/contact/">contact page</a> and we will send a tailored proposal. You can also forecast the return first with our free SEO ROI calculator on this site.</p></details><details class="faq-item"><summary>Do you require a long-term contract?</summary><p>No long lock-in. Engagements run on a monthly retainer, scoped after a quick audit of your site, and the scope can scale up or down as your priorities change. The aim is a long-term partnership you choose to continue, not a contract you are locked into.</p></details><details class="faq-item"><summary>How is reporting handled?</summary><p>You get your own client dashboard with live data — keywords, traffic, movers, and recommended next actions — instead of a static slide deck once a month. Audits are delivered the same way, as a live dashboard you can check any time, with plain-language notes on what changed and what happens next.</p></details><details class="faq-item"><summary>What is GEO and AEO?</summary><p>GEO (generative engine optimization) is getting your brand cited in AI answers from ChatGPT, Perplexity and Google AI Overviews. AEO (answer engine optimization) is optimizing your content for direct answers. VitalRank does both alongside classic SEO.</p></details><details class="faq-item"><summary>Do you work with small businesses?</summary><p>Yes — VitalRank is a founder-led practice working with businesses of every size, from small local businesses to larger companies.</p></details><details class="faq-item"><summary>Is SEO dead?</summary><p>No — SEO is changing, not dying. People still search on Google every day, and now they also ask ChatGPT, Perplexity and Google AI Overviews. The businesses that win are the ones visible in both places, which is exactly what VitalRank optimizes for.</p></details><details class="faq-item"><summary>Why is SEO important?</summary><p>Why SEO is important is simple — it is how customers find you at the exact moment they are looking to buy. Unlike ads, the traffic does not stop when the budget does — good rankings and AI citations keep bringing calls, leads and sales month after month.</p></details><details class="faq-item"><summary>What is an AI SEO company?</summary><p>An AI SEO company optimizes for both Google rankings and AI answers — ChatGPT, Perplexity and Google AI Overviews. If you are asking what is an SEO agency in the AI era, it is a team that does classic technical and content SEO plus the structured, answer-first work that gets your brand cited. VitalRank is built exactly that way, and founder-led.</p></details><details class="faq-item"><summary>How do you choose the best SEO company?</summary><p>Look for transparent reporting, senior people on your account, and honest timelines — no ranking guarantees. The best AI SEO agency for your business is the one that shows its work in live data and explains every step in plain language. That is also how to choose an SEO company in general — ask who will actually do the work, and how you will see progress.</p></details><details class="faq-item"><summary>How is VitalRank different from other AI SEO agencies?</summary><p>Most AI SEO agencies sell packages and hand your account to a junior. VitalRank is founder-led — the strategist who audits your site is the one who builds the plan, and you track keywords, traffic and next actions in your own live dashboard.</p></details><details class="faq-item"><summary>Are you an ethical SEO company?</summary><p>Yes. No bought links, no fake reviews, no doorway pages and no invented numbers. Ethical work takes a little longer to show, but it does not put your site at risk when Google updates its algorithms.</p></details><details class="faq-item"><summary>Why invest in SEO?</summary><p>Because search traffic compounds. Ads stop the day the budget stops, while rankings and AI citations keep bringing calls and leads month after month. For most businesses the question is not why invest in SEO, but how much of the demand in their market they are handing to competitors by waiting.</p></details></div>
   </div>
 </section>
 
@@ -643,6 +644,13 @@
       <form class="embedded-form" name="contact-home" method="post" action="/contact/" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="contact-home">
         <input type="hidden" name="source" value="Homepage">
+        <input type="hidden" name="device" value="">
+        <input type="hidden" name="page_url" value="">
+        <input type="hidden" name="referrer" value="">
+        <input type="hidden" name="utm_parameters" value="">
+        <input type="hidden" name="submitted_time" value="">
+        <input type="hidden" name="language" value="">
+        <input type="hidden" name="landing_page_first_page_seen" value="">
         <p style="display:none"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <label for="ef-name-contact-home">Your name</label>
         <input type="text" id="ef-name-contact-home" name="name" placeholder="Your name" autocomplete="name" required>
@@ -694,7 +702,7 @@
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2027 Vital Rank Digital. All rights reserved.<!-- /cms --></p>
         <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->

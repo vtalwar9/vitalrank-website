@@ -36,12 +36,12 @@ client_logos:
 services_label: Our services
 services_title: Boost Your Online Visibility with VitalRank
 services_intro: You get comprehensive [**SEO consulting services**](/services/seo-consulting-services/) to grow your
-  business organically. From [audits](/services/technical-seo-services/) to strategy planning, your
+  business organically. From [audits](/services/seo-audit-services/) to strategy planning, your
   website performs at its best in search results.
 service_cards:
 - css_class: photo-card tall
   url: /services/seo-consulting-services/
-  image: /assets/img/home-service-card-seo-consulting.webp
+  image: /assets/img/home-consulting-card.webp
   image_alt: SEO consulting session
   title: SEO Consulting Services for Growth
 - css_class: photo-card
@@ -50,13 +50,13 @@ service_cards:
   image_alt: Technical SEO planning on a whiteboard
   title: Technical SEO Services & Audits
 - css_class: photo-card
-  url: /services/enterprise-seo-services-for-large-sites/
-  image: /assets/img/home-service-card-enterprise-seo.webp
-  image_alt: Enterprise SEO consultation
-  title: Enterprise SEO Services for Large Sites
+  url: /services/b2b-seo-services/
+  image: /assets/img/home-service-card-b2b-seo.webp
+  image_alt: B2B SEO strategy meeting
+  title: B2B SEO Services & Consulting
 custom_cta_title: Need customized services?
 custom_cta_btn: Request a personalized service
-approach_image: /assets/img/home-journey-banner.webp
+approach_image: /assets/img/home-approach.webp
 approach_image_alt: Two business consultants shaking hands across a table
 approach_fc_label: Sales this month
 approach_fc_value: +30%
@@ -79,14 +79,14 @@ why_title: Delivering value to our clients
 why_lead: VitalRank partners with growth focused businesses that want more than rankings.
   You get [SEO strategies](/services/) built on 6+ years of hands-on work. You track keywords, traffic, and next actions in your own client dashboard with live data — never a static slide deck. If you are comparing SEO marketing agency options, the difference here is senior, founder-led work instead of handoffs to a junior team.
 why_cards:
-- url: /about-us/
+- url: /services/geo-aeo-services/
   icon: <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor"
     stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path
     d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
   title: AI Powered SEO
   text: You get advanced AI insights blended with hands on SEO expertise for smarter
     optimization.
-  link_text: Our track record
+  link_text: Our GEO & AEO services
 - url: /about-us/
   icon: <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor"
     stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>
@@ -142,8 +142,8 @@ testi_text: Real recommendations from clients and colleagues Vishesh has
   worked with — in-house, agency-side, and as an independent consultant.
 blog_label: Our blog
 blog_title: Explore insights and stay ahead
-blog_lead: The blog features insights from our team of consultants, who share their
-  best practices on a wide range of topics.
+blog_lead: Practical SEO and AI search insights from Vishesh Talwar — what is
+  working in Google and AI answers right now, explained in plain language.
 faqs:
 - q: What does VitalRank do?
   a: VitalRank is a founder-led, AI-powered SEO agency with 6+ years of experience. We help
@@ -156,7 +156,7 @@ faqs:
     from your data, not guarantees.
 - q: How much does SEO cost?
   a: SEO costs depend on the scope of the work. Most clients work with us on a monthly retainer,
-    and we tailor the scope and price after a quick audit of your site. We do not sell fixed SEO packages, because affordable SEO means paying only for the work your site actually needs — request an audit through the contact page and we will send a tailored proposal. You can also forecast the return first with our free SEO ROI calculator on this site.
+    and we tailor the scope and price after a quick audit of your site. We do not sell fixed SEO packages, because affordable SEO means paying only for the work your site actually needs — request an audit through the [contact page](/contact/) and we will send a tailored proposal. You can also forecast the return first with our free SEO ROI calculator on this site.
 - q: Do you require a long-term contract?
   a: No long lock-in. Engagements run on a monthly retainer, scoped after a quick audit of your site, and the
     scope can scale up or down as your priorities change. The aim is a long-term partnership you choose to

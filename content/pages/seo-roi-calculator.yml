@@ -63,41 +63,12 @@ qa:
     PPC over a comparable window. PPC still wins for speed and testing. Most
     businesses run both: PPC for fast results, SEO for compounding returns.
 faqs:
-- q: How do I use the SEO ROI calculator?
-  a: Pick New site or Existing site, choose a value from each dropdown, and click Calculate ROI. You get current and projected revenue, ROI %, and a break-even month — plus every step of the math, so you can check it.
-- q: How do you calculate SEO ROI?
-  a: >-
-    Take the extra revenue SEO brings in, subtract what SEO costs, divide by
-    the cost, and multiply by 100. In symbols: (extra revenue − SEO cost) ÷
-    SEO cost × 100. This calculator does that for you from your own traffic
-    or keyword numbers.
 - q: What is the SEO ROI formula?
   a: >-
     ROI % = (revenue from SEO − cost of SEO) ÷ cost of SEO × 100. Use extra
     revenue — the revenue SEO adds on top of what you already earn — not
     total revenue. If you know your gross margin, apply it first so ROI
     reflects profit, not just sales.
-- q: What is a good SEO ROI?
-  a: >-
-    It depends on your industry. First Page Sage's published client data
-    shows 3-year averages from 317% for eCommerce to 702% for B2B SaaS and
-    1,389% for real estate — and 748% for its thought-leadership SEO tier.
-    Those are one agency's client averages, not a market median, so use them
-    as a rough guide and judge your own campaign on your own numbers.
-- q: How long does SEO take to pay for itself?
-  a: >-
-    Break-even often lands around month 4–7 for a well-run campaign, though
-    it varies widely — First Page Sage's industry data runs from 5 months
-    (construction) to 14 months (legal services). Meaningful ROI usually
-    takes 6–18 months. This calculator estimates your break-even month from
-    your own numbers using a 12-month ramp; it is an estimate, not a promise.
-- q: Is SEO worth it?
-  a: >-
-    It depends on your numbers: if the extra revenue from organic traffic
-    comfortably covers the cost over a year, it usually is — especially
-    because organic traffic keeps working after you stop paying per click.
-    Run your own figures through this calculator, and compare with what the
-    same budget would buy in paid ads.
 - q: How do I track SEO revenue in GA4?
   a: >-
     In GA4, use the Traffic acquisition report filtered to Organic Search,
@@ -110,20 +81,8 @@ faqs:
     content production. Do not include unrelated marketing spend.
     Undercounting costs inflates ROI — if you leave out team time, the
     return looks bigger than it is.
-- q: Is SEO better than PPC?
-  a: >-
-    For the long term, usually yes: SEO keeps bringing traffic after you
-    stop paying, while PPC stops the moment you stop spending — First Page
-    Sage's data puts B2B SEO at 748% over three years against 36% for B2B
-    PPC over a comparable window. PPC still wins for speed and testing. Most
-    businesses run both: PPC for fast results, SEO for compounding returns.
-- q: How do you measure SEO ROI?
-  a: Compare the revenue from organic traffic against what the SEO work cost over the same period. This calculator estimates that from your traffic, conversion rate and average order value — then track the real numbers in Google Analytics and Search Console once the work is live.
 - q: Is my input sent to a server?
-  a: No. The calculation runs entirely in your browser. Nothing you pick leaves your device.
-- q: "How to measure SEO ROI?"
-  a: >-
-    Compare the extra revenue organic search brings against what SEO costs, over the same period. How to measure SEO ROI honestly means using revenue, not traffic alone — this calculator shows every step, and the same math works as an enterprise SEO ROI calculator when you enter large-site numbers.
+  a: "No. The traffic, conversion, and cost values you select are calculated in your browser and are not uploaded."
 - q: "How to forecast SEO growth?"
   a: >-
     Start from current traffic or target keywords, apply realistic click-through rates, and model revenue over 12 months with conservative growth. How to forecast SEO growth credibly means showing assumptions, which is why this tool prints its math — use it for an SEO ROI forecast before committing budget, and track the real numbers in your dashboard after, where SEO report dashboard ROI figures replace estimates.

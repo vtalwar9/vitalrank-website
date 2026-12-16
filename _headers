@@ -4,4 +4,10 @@
   Referrer-Policy: strict-origin-when-cross-origin
 
 /assets/*
+  Cache-Control: public, max-age=2592000
+
+/style.css
+  Cache-Control: public, max-age=604800
+
+/script.js
   Cache-Control: public, max-age=604800

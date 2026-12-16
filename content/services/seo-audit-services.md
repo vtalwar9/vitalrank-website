@@ -44,6 +44,12 @@ faqs:
 - q: "How to track SEO progress after an audit?"
   a: >-
     Watch the metrics tied to money — rankings for target keywords, organic traffic to service pages, calls and leads — in one dashboard. How to track SEO well means comparing against the audit baseline, so every fix shows whether it moved anything.
+summary_box: "An SEO audit shows exactly what is holding your rankings back, delivered as a live dashboard with clear next actions instead of a static slide deck."
+key_takeaways:
+- text: "Technical, content and AI visibility findings in one place"
+- text: "Issues ranked by impact, not dumped as a raw error list"
+- text: "Findings you can track live as fixes ship"
+- text: "A practical action plan, not a deck that goes stale"
 ---
 
 ## Find Out Exactly What Is Holding Your Rankings Back

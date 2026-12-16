@@ -10,6 +10,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/figtree-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
@@ -129,22 +130,6 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I use the FAQ schema generator?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Add each question with its answer, click Generate schema, then copy the JSON-LD into the head of your page and test it in Google's Rich Results Test."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is FAQ schema?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "FAQ schema is FAQPage structured data in JSON-LD format. It tells Google that a page contains a list of questions and answers, so Google and AI answers can understand them and use them when answering questions."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is the JSON-LD from this tool valid?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -172,23 +157,7 @@
           "name": "Is my content sent to a server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The tool runs entirely in your browser. Nothing you type leaves your device."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does FAQ schema help AI answers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer \u2014 but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google removed FAQ rich results entirely on May 7, 2026, so do not add schema expecting a rich result \u2014 the value now is Bing, AI answers, and machine-readable Q&A."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is schema as it relates to SEO?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Schema is structured data markup that labels what your content is \u2014 a question and answer, a product, a business \u2014 so search engines and AI systems understand it without guessing. What is schema as it relates to SEO rankings? It does not rank you by itself, but it helps Google and AI answers read, trust and cite your pages correctly."
+            "text": "No. The questions and answers you type stay in this browser tab while the JSON-LD is assembled on your device."
           }
         }
       ]
@@ -252,7 +221,7 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section tool-intro-sec">
   <div class="container">
     <div class="label reveal"><!-- cms:s:tool_label -->Free tool<!-- /cms --></div>
     <h2 class="section-title reveal"><!-- cms:s:tool_title -->Generate FAQ schema in seconds<!-- /cms --></h2>
@@ -281,6 +250,13 @@
     
     
 
+    
+    
+    
+    
+    
+    
+    
     
     
     
@@ -483,7 +459,14 @@
         
         
         
-        <div class="faq-sec"><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>How do I use the FAQ schema generator?</summary><p>Add each question with its answer, click Generate schema, then copy the JSON-LD into the head of your page and test it in Google&#x27;s Rich Results Test.</p></details><details class="faq-item"><summary>What is FAQ schema?</summary><p>FAQ schema is FAQPage structured data in JSON-LD format. It tells Google that a page contains a list of questions and answers, so Google and AI answers can understand them and use them when answering questions.</p></details><details class="faq-item"><summary>Is the JSON-LD from this tool valid?</summary><p>Yes — the tool builds standard FAQPage JSON-LD from the questions and answers you enter. You can verify any output yourself by pasting it into Google&#x27;s Rich Results Test before you publish it.</p></details><details class="faq-item"><summary>Where do I put the generated code?</summary><p>Paste the script block into the head section of the page that contains the same questions and answers. The questions in the code must match questions visible on the page.</p></details><details class="faq-item"><summary>Does FAQ schema guarantee rich results?</summary><p>No — FAQ rich results no longer exist on Google. Google restricted them to government and well-known authority sites in August 2023, then removed them entirely on May 7, 2026. The schema is still worth adding — it helps Bing and AI answers understand your questions and answers, and keeps them machine-readable.</p></details><details class="faq-item"><summary>Is my content sent to a server?</summary><p>No. The tool runs entirely in your browser. Nothing you type leaves your device.</p></details><details class="faq-item"><summary>Does FAQ schema help AI answers?</summary><p>Yes, in a supporting way. FAQ schema marks your questions and answers clearly, so Google and AI systems can understand them and use them when forming an answer — but it does not guarantee your page will be picked or shown. Think of it as making your answers easier to find and reuse, not as a ranking boost. Note that Google removed FAQ rich results entirely on May 7, 2026, so do not add schema expecting a rich result — the value now is Bing, AI answers, and machine-readable Q&amp;A.</p></details><details class="faq-item"><summary>What is schema as it relates to SEO?</summary><p>Schema is structured data markup that labels what your content is — a question and answer, a product, a business — so search engines and AI systems understand it without guessing. What is schema as it relates to SEO rankings? It does not rank you by itself, but it helps Google and AI answers read, trust and cite your pages correctly.</p></details></div>
+        
+        
+        
+        
+        
+        
+        
+        <div class="faq-sec"><div class="label reveal">FAQs</div><h2>Frequently Asked Questions</h2><details class="faq-item"><summary>Is the JSON-LD from this tool valid?</summary><p>Yes — the tool builds standard FAQPage JSON-LD from the questions and answers you enter. You can verify any output yourself by pasting it into Google&#x27;s Rich Results Test before you publish it.</p></details><details class="faq-item"><summary>Where do I put the generated code?</summary><p>Paste the script block into the head section of the page that contains the same questions and answers. The questions in the code must match questions visible on the page.</p></details><details class="faq-item"><summary>Does FAQ schema guarantee rich results?</summary><p>No — FAQ rich results no longer exist on Google. Google restricted them to government and well-known authority sites in August 2023, then removed them entirely on May 7, 2026. The schema is still worth adding — it helps Bing and AI answers understand your questions and answers, and keeps them machine-readable.</p></details><details class="faq-item"><summary>Is my content sent to a server?</summary><p>No. The questions and answers you type stay in this browser tab while the JSON-LD is assembled on your device.</p></details></div>
     <!-- tool-rating:start -->
     <section class="tool-rating reveal" aria-label="Rate this tool">
       <h2 class="section-title">Rate this tool</h2>
@@ -515,6 +498,20 @@
       </ul>
     </div>
 
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     
     
     
@@ -745,7 +742,7 @@
 </div>
       </div>
       <div class="footer-bottom">
-        <p><!-- cms:s:site.footer_copyright -->© 2026 VitalRank. All rights reserved.<!-- /cms --></p>
+        <p><!-- cms:s:site.footer_copyright -->© 2027 Vital Rank Digital. All rights reserved.<!-- /cms --></p>
         <div class="footer-legal"><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a><a href="/cookie-policy/">Cookie Policy</a></div>
         <div class="footer-contact">
 <!-- cms:list:site.contact_info -->

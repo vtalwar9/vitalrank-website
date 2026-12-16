@@ -12,7 +12,7 @@ tool_title: Does AI have a reason to cite you?
 intro_text: Paste your article or page text below and this tool checks it for the
   signals AI answers look for when they choose what to cite — a direct answer
   up top, statistics, quotable lines, freshness, and clear structure. You get
-  a readiness score plus one fix per signal. Use it before you publish, then
+  a citation-readiness score with one improvement for each signal. Use it before you publish, then
   use the [FAQ schema generator](/tools/faq-schema-generator/) to mark your
   answers up and the [GEO question keyword generator](/tools/geo-question-keyword-generator/)
   to find more questions to answer. See all [free SEO tools](/tools/). The
@@ -56,10 +56,6 @@ qa:
     depends on whether the answer trusts your page for that question, and no
     one can guarantee a mention.
 faqs:
-- q: How do I use the AI citation score?
-  a: Paste your article or page text into the box — or enter a page URL and
-    click Check a URL — add the topic or question it should answer, and click
-    Check my content. You get a readiness score plus one fix per signal.
 - q: What is an AI citation score?
   a: It is a readiness score out of 100 that shows whether your content has
     the signals AI answers look for when they choose what to cite — a direct
@@ -73,14 +69,7 @@ faqs:
     real statistic and one quotable line. Those three signals carry the most
     weight in the score.
 - q: Is my content sent to a server?
-  a: No. The tool runs entirely in your browser. Nothing you type leaves your
-    device.
-- q: How to get cited by AI search engines?
-  a: >-
-    Publish content that answers one clear question per page, with a short direct answer at the top, a real statistic or quote, and a named source. AI answers cite pages that give them something quotable and checkable — a number, a definition, or a step-by-step answer — not pages that repeat the question. This tool scores those signals, but no tool can guarantee a citation: the AI systems do not publish how they choose what to cite.
-- q: How to rank in ChatGPT?
-  a: >-
-    ChatGPT does not have rankings the way Google does — it answers from pages its search crawlers can read and from its training data. To be findable, make sure your pages are crawlable, answer real questions directly, and keep your content current and specific. Being cited depends on whether the answer trusts your page for that question, and no one can guarantee a mention.
+  a: "No. Text you paste is scored locally in your browser. If you check by URL instead, your browser fetches that public page directly."
 - q: "Is this an AI citation generator?"
   a: >-
     No — and that distinction matters. An AI citation generator would imply a tool can make AI systems cite you, which none can promise. This tool scores whether your content has the signals AI answers look for when choosing sources, so you can fix the gaps honestly.

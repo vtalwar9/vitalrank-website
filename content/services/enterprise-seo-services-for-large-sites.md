@@ -17,7 +17,6 @@ sidebar_title: What You Can Expect
 sidebar_points:
 - text: Customized enterprise SEO strategies
 - text: Multi-location and international optimization
-- text: Advanced technical SEO implementation
 - text: AI-driven insights for smarter decisions
 - text: Scalable solutions for long-term growth
 sidebar_cta_title: Get Started With Enterprise SEO
@@ -59,6 +58,12 @@ faqs:
 - q: "Who is the enterprise SEO expert on our account?"
   a: >-
     The founder. As your enterprise SEO expert, Vishesh Talwar designs the strategy and oversees implementation — 6+ years across agency, in-house and freelance SEO, including 90%+ traffic retention through migrations.
+summary_box: "Enterprise SEO scales search visibility across large, complex websites, multiple locations and international markets without losing control of quality."
+key_takeaways:
+- text: "Templates and architecture fixed once, benefits everywhere"
+- text: "Multi-location and international targeting kept consistent"
+- text: "Governance so big teams ship SEO-safe changes"
+- text: "Google rankings and AI visibility grown together"
 ---
 
 ## Scalable Solutions for Large Businesses
